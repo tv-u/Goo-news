@@ -1,6 +1,14 @@
 [
     {
         "category": "World",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "content": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+        "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
         "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
         "content": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
         "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fc3a/live/37446e00-f0be-11f1-99b6-a35a62fa4264.jpg",
@@ -9,35 +17,19 @@
     },
     {
         "category": "World",
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "content": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-        "published": "Sat, 05 Dec 2026 10:59:40 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+        "title": "Watch: What we know about attack on Pakistan mine",
+        "content": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
+        "published": "Sat, 05 Dec 2026 22:59:01 GMT",
+        "source_link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "Man Utd game goes ahead after fan protest blocked team bus",
-        "content": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg",
-        "published": "Sat, 05 Dec 2026 16:38:39 GMT",
-        "source_link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "content": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
-        "published": "Sat, 05 Dec 2026 08:53:14 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "content": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-        "published": "Sat, 05 Dec 2026 15:39:33 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "content": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+        "published": "Sat, 05 Dec 2026 20:56:26 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -49,11 +41,11 @@
     },
     {
         "category": "World",
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "content": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
-        "published": "Sat, 05 Dec 2026 08:54:40 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
+        "title": "Two men die in Channel crossing after girl's death",
+        "content": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
+        "published": "Sat, 05 Dec 2026 18:59:11 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -96,140 +88,148 @@
         "source_link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
     },
     {
-        "category": "India",
-        "title": "Short On Money For Wedding, Gujarat Man Tries Extortion Route Using ChatGPT",
-        "content": "All three accused were arrested by the Ahmedabad Cyber Crime Branch",
-        "image": "https://c.ndtvimg.com/2026-12/wsjgubg7o_ahmedabad-cyber-crime-accused-arrested_625x300_05_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 22:12:28 +0530",
-        "source_link": "https://www.ndtv.com/india-news/short-on-money-for-wedding-gujarat-man-tries-extortion-route-using-chatgpt-12422970#publisher=newsstand"
+        "category": "World",
+        "title": "King and Queen reveal 2026 Christmas card",
+        "content": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9485/live/ce39f3c0-f0b4-11f1-a018-a520eb14a056.jpg",
+        "published": "Sat, 05 Dec 2026 22:03:43 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "India",
-        "title": "Delimitation Done, Centre Onto 'One Nation, One Election', Key Report Can Come In A Month",
-        "content": "Government wants to hasten One Nation One Election bill, having got two-thirds majority for delimitation.",
-        "image": "https://i.ndtvimg.com/i/2017-05/voters_650x400_81494403564.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 22:02:19 +0530",
-        "source_link": "https://www.ndtv.com/india-news/delimitation-done-centre-turns-to-one-nation-one-election-key-report-will-take-a-month-12422921#publisher=newsstand"
+        "title": "'Ayodhya Of The South': What PM's Visit To Madurai Temple Means Amid 'Deepam' Row",
+        "content": "The pillar near the hilltop where the Hindu religious lamp, Deepam, was lit after court intervention.",
+        "image": "https://c.ndtvimg.com/2026-11/hw6w2lzmn_karthigai-deepam_625x300_27_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sun, 06 Dec 2026 00:29:14 +0530",
+        "source_link": "https://www.ndtv.com/india-news/ayodhya-of-the-south-what-pms-visit-to-madurai-temple-means-amid-the-deepam-row-12423170#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "US Launches H-1B Visa Audit To Investigate If American Workers Are Sidelined",
-        "content": "Investigators would examine records to identify anyone exploiting the system",
-        "image": "https://c.ndtvimg.com/2024-12/40iqstbo_h1b-visa-istock_625x300_05_December_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 21:31:07 +0530",
-        "source_link": "https://www.ndtv.com/world-news/us-launches-h-1b-visa-audit-to-investigate-if-american-workers-are-sidelined-12422856#publisher=newsstand"
+        "title": "Trade Deal Nears Finish Line, But 'Issues' Remain: Canadian Minister Maninder Sidhu To NDTV",
+        "content": "The minister's remarks come ahead of PM Modi's visit to Toronto and Ottawa",
+        "image": "https://c.ndtvimg.com/2026-12/dhv77hnxq_india-canada-trade-talks_625x300_05_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Sun, 06 Dec 2026 00:28:06 +0530",
+        "source_link": "https://www.ndtv.com/world-news/trade-deal-nears-finish-line-but-issues-remain-canadian-minister-maninder-sidhu-to-ndtv-12422948#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Don't Table Foreign Funding Bill In Winter Session: KC Venugopal To Om Birla",
-        "content": "He also demanded that December 24 be declared a non-sitting day for Parliament",
-        "image": "https://c.ndtvimg.com/2026-12/6ssl2w5a9_birla-venugopal_625x300_01_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 21:25:32 +0530",
-        "source_link": "https://www.ndtv.com/india-news/dont-table-foreign-funding-bill-in-winter-session-kc-venugopal-to-om-birla-12422843#publisher=newsstand"
+        "title": "Rs 1,500 Crore For 50,000 Affected Families, Assam Clears Flood Control Bill",
+        "content": "Sarma said the Rs 1,500 crore had been provided by the Centre",
+        "image": "https://c.ndtvimg.com/2022-01/2jamb7vs_himanta-biswa-sarma-pti_625x300_12_January_22.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sun, 06 Dec 2026 00:24:17 +0530",
+        "source_link": "https://www.ndtv.com/india-news/rs-1-500-crore-for-50-000-affected-families-assam-clears-flood-control-bill-12423266#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "Guwahati Homestay Murder Accused Arrested In Fresh Case, Sent To Jail Day After Bail",
+        "content": "On December 4, the accused was granted conditional bail in the murder case (Representational Photo)",
+        "image": "https://c.ndtvimg.com/2026-09/4u2diias_guwahati-police-generic_625x300_27_September_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sun, 06 Dec 2026 00:16:06 +0530",
+        "source_link": "https://www.ndtv.com/india-news/guwahati-homestay-murder-accused-arrested-in-fresh-case-sent-to-jail-day-after-bail-12423252#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "Telangana Eyes Big Investment Push At 3-Day Global Summit Starting Dec 7",
+        "content": "The three-day programme will feature 115 sessions across 13 venues.",
+        "image": "https://c.ndtvimg.com/2026-12/q2fc5n5xw_invest-telangana-global-summit-2026_625x300_02_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sun, 06 Dec 2026 00:04:24 +0530",
+        "source_link": "https://www.ndtv.com/india-news/telangana-eyes-big-investment-push-at-3-day-global-summit-starting-dec-7-12423233#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "Case Against Gujarat Congress MLA, Aides Over Threat And Assault Allegations",
+        "content": "The case at Vadgam police station was registered on December 4",
+        "image": "https://c.ndtvimg.com/2022-05/sjh2ca3_jignesh-mevani-pti_625x300_02_May_22.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Sun, 06 Dec 2026 00:04:09 +0530",
+        "source_link": "https://www.ndtv.com/india-news/case-against-gujarat-congress-mla-aides-over-threat-and-assault-allegations-12423232#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "Pak Says All 7 Militants Dead In Mining Camp Attack Which Killed 3 Foreigners",
+        "content": "The gunmen had taken two dozen people hostage and a Pak soldier was killed",
+        "image": "https://c.ndtvimg.com/2026-12/ud605oomw_barrick_625x300_05_December_26.jpg",
+        "published": "Sat, 05 Dec 2026 23:48:49 +0530",
+        "source_link": "https://www.ndtv.com/world-news/pakistan-says-all-7-attackers-dead-in-mining-camp-attack-which-killed-8-including-3-foreign-nationals-12423103#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "Fareed Zakaria On India-US Trade Deal, And A Possibility To Renegotiate In 2029",
+        "content": "The comments come as India and the US continue efforts to finalise a trade agreement.",
+        "image": "https://c.ndtvimg.com/2026-12/1iar8otd5_trumps-strange-love-affair-with-pakistans-field-marshal-will-just-go-away-after-him-says-fareed-zakaria_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 05 Dec 2026 23:45:29 +0530",
+        "source_link": "https://www.ndtv.com/world-news/fareed-zakaria-on-india-us-trade-deal-and-a-possibility-to-renegotiate-in-2029-12423203#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "Woman In Viral Bengaluru Video Sent To Jail, Cop's Suspension Revoked",
+        "content": "Sonu Shetty had allegedly obstructed cops from discharging their duties",
+        "image": "https://c.ndtvimg.com/2026-12/pknfosjbl_bengaluru-woman_625x300_04_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 05 Dec 2026 23:44:30 +0530",
+        "source_link": "https://www.ndtv.com/bangalore-news/woman-in-viral-bengaluru-video-sent-to-jail-cops-suspension-revoked-12423200#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "3 Gujarat Engineers Suspended Over Irrigation Water Delay In Kutch",
+        "content": "The chief minister examined the issue and found serious negligence",
+        "image": "https://i.ndtvimg.com/i/2015-11/irrigation-generic_650x400_41448528162.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 05 Dec 2026 23:43:12 +0530",
+        "source_link": "https://www.ndtv.com/india-news/3-gujarat-engineers-suspended-over-irrigation-water-delay-in-kutch-12423199#publisher=newsstand"
+    },
+    {
+        "category": "India",
+        "title": "'No Siding With BJP, No Alliance With Congress': DMK's Udhayanidhi Stalin",
+        "content": "Also, the DMK leader took potshots at Vijay",
+        "image": "https://c.ndtvimg.com/2023-09/ujrq6d4_udhayanidhi-stalin_625x300_05_September_23.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 05 Dec 2026 23:28:21 +0530",
+        "source_link": "https://www.ndtv.com/thehook/agency/no-siding-with-bjp-no-alliance-with-congress-dmks-udhayanidhi-stalin-12423169#publisher=newsstand"
     },
     {
         "category": "India",
         "title": "Bengaluru BJP MLA Accused Of Sexually Harassing Doctor, Offering Rs 50,000",
         "content": "According to the FIR, the accused allegedly attempted to silence her by offering her Rs 50,000.",
         "image": "https://c.ndtvimg.com/2026-12/b2kwjv3gq_ck-ramamurthy_625x300_05_December_26.jpeg",
-        "published": "Sat, 05 Dec 2026 21:20:44 +0530",
+        "published": "Sat, 05 Dec 2026 23:19:14 +0530",
         "source_link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Over 600,000 Russian Troops Killed In Ukraine In War: UK Spy Agency Chief",
-        "content": "Russian officials did not immediately comment on the figure. (File Photo)",
-        "image": "https://c.ndtvimg.com/2022-03/2mej6kl_russian-troops-reuters_625x300_02_March_22.jpg",
-        "published": "Sat, 05 Dec 2026 21:05:36 +0530",
-        "source_link": "https://www.ndtv.com/india-news/over-600-000-russian-troops-killed-in-ukraine-in-war-uk-spy-agency-chief-12422752#publisher=newsstand"
+        "title": "States scramble to be first to ratify delimitation-women quota Bill",
+        "content": "At least seven Indian states are scheduled to ratify the Constitution (132nd Amendment) Bill, 2026. This bill relates to delimitation and the women's quota, and it has been cleared by Lok Sabha and Rajya Sabha. The ratification requires approval from at least 14 out of 28 state legislatures before going to the President of India. Important states like Bihar, Assam, and Madhya Pradesh will have sessions to ratify the bill.",
+        "image": "https://static.toiimg.com/photo/msid-136489012,imgsize-230822.cms",
+        "published": "Sun, 06 Dec 2026 01:00:57 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms"
     },
     {
         "category": "India",
-        "title": "Even Without Livestream, Fort Hood Gunman's Execution Is A Media Event",
-        "content": "Nidal Hasan faces death by firing squad for killing 13 people in 2009 (File)",
-        "image": "https://c.ndtvimg.com/2026-10/0j4m9oho_nidal-hasan-_625x300_06_October_26.jpeg",
-        "published": "Sat, 05 Dec 2026 21:01:15 +0530",
-        "source_link": "https://www.ndtv.com/world-news/even-without-livestream-fort-hood-gunman-nidal-hasan-execution-is-a-media-event-12422732#publisher=newsstand"
+        "title": "365 days after 25 died, Goa nightclub blaze report still under wraps",
+        "content": "A year after the tragic fire at Birch by Romeo Lane nightclub in Goa, the magisterial report remains undisclosed. This has impeded disciplinary measures against various officials suspended post-incident. Meanwhile, all suspended government employees have been reinstated without resolution of the ongoing investigation. The inquiry allegedly made significant recommendations to prevent similar tragedies in the future. A partial report indicated regulatory failures surrounding the nightclub's licenses and inspections.",
+        "image": "https://static.toiimg.com/photo/msid-136491336,imgsize-378978.cms",
+        "published": "Sun, 06 Dec 2026 04:20:21 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/365-days-after-25-died-goa-nightclub-blaze-report-still-under-wraps/articleshow/136491320.cms"
     },
     {
         "category": "India",
-        "title": "Don't Suspend World Hindu Foundation's Instagram Till Monday: Court To Meta",
-        "content": "WHF counsel Amogh Singh informed the court on Saturday that the video was re-uploaded",
-        "image": "https://c.ndtvimg.com/2026-07/ftthatbc_meta_625x300_11_July_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 21:00:22 +0530",
-        "source_link": "https://www.ndtv.com/india-news/dont-suspend-world-hindu-foundations-instagram-till-monday-bombay-high-court-to-meta-12422768#publisher=newsstand"
+        "title": "Major shake-up in Israel as 6 lawmakers switch from Netanyahu's Likud to Eisenkot's party",
+        "content": "Gadi Eisenkot welcomed six lawmakers from Naftali Bennett's B’Yachad party as they joined his Yashar faction. This development effectively dissolves B’Yachad, leaving Bennett as the sole lawmaker in the Knesset. Eisenkot now has the opportunity to form a coalition with various factions, including the ultra-Orthodox United Torah Judaism party. Yair Lapid's Yesh Atid will function independently again after this political realignment.",
+        "image": "https://static.toiimg.com/photo/msid-136491579,imgsize-1330029.cms",
+        "published": "Sun, 06 Dec 2026 05:45:33 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/middle-east/courageous-eisenkot-welcomes-six-bennett-party-defectors-as-yashar-matches-netanyahus-likud-with-27-knesset-seats/articleshow/136491549.cms"
     },
     {
         "category": "India",
-        "title": "\"Insult To Women\": N Sitharaman Slams Rahul Gandhi, Questions Sonia's 'Silence' Over Charge At Supriya Sule",
-        "content": "Union Minister Nirmala Sitharaman in conversation with NDTV's Shiv Aroor on Saturday.",
-        "image": "https://c.ndtvimg.com/2026-12/colrci35x_union-minister-nirmala-sitharaman-in-conversation-with-ndtvs-shiv-aroor-on-saturday_625x300_05_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 20:55:02 +0530",
-        "source_link": "https://www.ndtv.com/india-news/sonia-gandhi-should-speak-up-nirmala-sitharaman-on-rahuls-charge-at-supriya-sule-12421981#publisher=newsstand"
+        "title": "'I was captain once upon a time': Rohit Sharma's message for Harmanpreet Kaur",
+        "content": "In a video shared by the International Cricket Council (ICC) on Instagram, Rohit Sharma recalled his own experience of losing the captaincy. He said he had shifted his focus to batting and contributing to the team, keeping his goal of playing in the World Cup in mind.",
+        "image": "https://static.toiimg.com/photo/msid-136486940,imgsize-44872.cms",
+        "published": "Sat, 05 Dec 2026 23:14:09 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms"
     },
     {
         "category": "India",
-        "title": "Special Assam Assembly Session On Monday To Ratify Delimitation Bill",
-        "content": "The Assembly's regular proceedings will begin on December 14",
-        "image": "https://c.ndtvimg.com/2021-05/mom3qb9_himanta-biswa-sarma-instagram-650_625x300_09_May_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 20:53:35 +0530",
-        "source_link": "https://www.ndtv.com/india-news/special-assam-assembly-session-on-monday-to-ratify-delimitation-bill-12422738#publisher=newsstand"
-    },
-    {
-        "category": "India",
-        "title": "Ground Report: First Anniversary Of Babri Masjid Replica Construction In Bengal",
-        "content": "The foundation stone for the proposed mosque was laid on December 6 last year.",
-        "image": "https://c.ndtvimg.com/2026-05/kbcvm7rs_humayun-kabir-_625x300_21_May_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 20:49:05 +0530",
-        "source_link": "https://www.ndtv.com/india-news/ground-report-first-anniversary-of-babri-masjid-replica-construction-in-bengal-12422726#publisher=newsstand"
-    },
-    {
-        "category": "India",
-        "title": "Gujarat Woman Falsely Accuses Husband Of Raping Daughter, Faces Case",
-        "content": "The woman came to Vastral police station around 6 pm on December 3",
-        "image": "https://c.ndtvimg.com/2026-12/5cgzrlx1l_gujarat-false-rape_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Sat, 05 Dec 2026 19:44:54 +0530",
-        "source_link": "https://www.ndtv.com/india-news/gujarat-woman-falsely-accuses-husband-of-raping-daughter-faces-case-12422471#publisher=newsstand"
-    },
-    {
-        "category": "India",
-        "title": "How Pakistan mine attack is a major setback for Shehbaz, Munir &amp; Trump's ambitions",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136483710,imgsize-162624.cms",
-        "published": "Sat, 05 Dec 2026 20:15:23 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/pakistan/how-pakistan-mine-attack-is-a-major-setback-for-shehbaz-munir-trumps-ambitions/articleshow/136483642.cms"
-    },
-    {
-        "category": "India",
-        "title": "A chip off the old block? Trump shields Huang as Congress probes sexcapades and security",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136485057,imgsize-134364.cms",
-        "published": "Sat, 05 Dec 2026 21:34:31 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/us/a-chip-off-the-old-block-trump-shields-huang-as-congress-probes-sexcapades-and-security/articleshow/136485002.cms"
-    },
-    {
-        "category": "India",
-        "title": "Why is PM visiting Thiruparankundram, it is a place where marriages happen: Cong MP",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136485382,imgsize-1616353.cms",
-        "published": "Sat, 05 Dec 2026 21:59:23 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/why-is-pm-modi-visiting-thiruparankundram-it-is-a-place-where-marriages-happen-congress-mp-manickam-tagore/articleshow/136485297.cms"
-    },
-    {
-        "category": "India",
-        "title": "'Dimwit, traitor crowd': Udhayanidhi targets Congress over delimitation vote",
-        "content": "Udhayanidhi Stalin criticised opponents of the DMK's support for the Delimitation Bill, labelling them as misinformed. He affirmed the DMK's commitment to keeping Tamil Nadu's representation in the Lok Sabha at 7.18 per cent. Additionally, he dismissed any potential alliances with the BJP or Congress parties, emphasising the DMK's independence. Udhayanidhi also took aim at chief minister C Joseph Vijay for his changing stance on delimitation.",
-        "image": "https://static.toiimg.com/photo/msid-136485098,imgsize-6543042.cms",
-        "published": "Sat, 05 Dec 2026 21:40:13 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/dimwit-traitor-crowd-udhayanidhi-targets-congress-over-delimitation-vote-shuts-down-bjp-alliance-rumours/articleshow/136485021.cms"
-    },
-    {
-        "category": "India",
-        "title": "Russia's workforce is bleeding, Putin turns to India to keep its economy alive",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136481776,imgsize-119379.cms",
-        "published": "Sat, 05 Dec 2026 18:45:11 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/russia-looks-to-india-to-plug-workforce-gap-as-war-population-decline-fuel-labour-crunch/articleshow/136481702.cms"
+        "title": "Parsi elders, business leaders should help resolve Tata dispute: Nirmala Sitharaman",
+        "content": "Finance minister Nirmala Sitharaman insists on resolving the Tata group dispute without public confrontation. Elders from the Parsi community and corporate leaders are encouraged to mediate the situation. Addressing inflation, Sitharaman highlights the government's and RBI's collaborative efforts to maintain economic stability. She emphasizes the importance of local reform processes for enhancing the ease of doing business.",
+        "image": "https://static.toiimg.com/photo/msid-136489270,imgsize-1099958.cms",
+        "published": "Sun, 06 Dec 2026 02:31:46 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/india-business/parsi-elders-business-leaders-should-help-resolve-tata-dispute-fm-nirmala-sitharaman/articleshow/136489245.cms"
     },
     {
         "category": "India",
@@ -241,179 +241,147 @@
     },
     {
         "category": "India",
-        "title": "Australian neighbours fined A$1,000 each for not pruning roof-damaging tree",
-        "content": "Two Australian neighbours were fined A$1,000 each after failing to follow a court order to prune a 25–30-metre gum tree. Its falling branches had damaged their neighbour's roof. Although they eventually arranged the pruning, the court held them responsible for the earlier delay.",
-        "image": "https://static.toiimg.com/photo/msid-136445487,imgsize-348602.cms",
-        "published": "Sat, 05 Dec 2026 22:04:54 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/rest-of-world/an-australian-homeowner-went-to-court-over-a-25-to-30-metre-gum-tree-whose-branches-broke-his-roof-tiles-his-neighbours-were-fined-a1000-each-for-failing-to-comply-with-court-ordered-pruning-requirements/articleshow/136444675.cms"
-    },
-    {
-        "category": "India",
-        "title": "Retired UP judge hammered to death by son over admission to mental health facility",
-        "content": "The community is in disbelief after Brijesh allegedly murdered his father, retired judge Singhal, with a hammer at their residence in Gomtinagar. A neighbor's timely report to the police crucially identified the attacker. Preliminary investigations hint at Brijesh's potential mental health struggles that could have escalated family conflicts. Authorities are rigorously exploring the motives behind this grievous act, underscoring the urgent conversations surrounding mental health and familial relationships.",
-        "image": "https://static.toiimg.com/photo/msid-136483916,imgsize-409272.cms",
-        "published": "Sat, 05 Dec 2026 20:22:07 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/city/lucknow/retired-allahabad-hc-judge-hammered-to-death-by-son-over-asylum-admission-arrested/articleshow/136483664.cms"
-    },
-    {
-        "category": "India",
-        "title": "Bihar man throws acid on brother-in-law over 50g gold dispute",
-        "content": "A shocking incident unfolded in Munger district where Deepak Verma attacked his brother-in-law, Manish Kumar, with acid amid a bitter dispute concerning 50 grams of gold. Manish is currently battling severe burns at Munger Sadar Hospital. Police have swiftly intervened, arresting Deepak after Manish filed a complaint that led to the registration of an FIR. This feud has been brewing since Manish's marriage, highlighting deeper family tensions.",
-        "image": "https://static.toiimg.com/photo/msid-136484911,imgsize-55484.cms",
-        "published": "Sat, 05 Dec 2026 21:27:10 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/city/patna/bihar-man-throws-acid-on-brother-in-law-over-50g-gold-dispute/articleshow/136484775.cms"
-    },
-    {
-        "category": "India",
-        "title": "Hormuz for uranium? UN chief floats deal as Iran-US war takes economic toll",
+        "title": "'I am not a hero': Luigi Mangione apologises for killing UnitedHealthcare CEO",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136484926,imgsize-69878.cms",
-        "published": "Sat, 05 Dec 2026 21:27:52 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/middle-east/hormuz-for-uranium-un-chief-floats-deal-as-iran-us-war-takes-economic-toll/articleshow/136484875.cms"
+        "image": "https://static.toiimg.com/photo/msid-136491709,imgsize-96658.cms",
+        "published": "Sun, 06 Dec 2026 06:41:48 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/us/i-am-certainly-not-a-hero-luigi-mangione-apologises-for-killing-unitedhealthcare-ceo-ahead-of-sentencing/articleshow/136491649.cms"
     },
     {
         "category": "India",
-        "title": "UK Supreme Court backs boat storage right in Devon council car park since 1982",
-        "content": "The UK Supreme Court upheld Peter Stenner's entitlement to store boats on council land, challenging the traditional ouster principle that governs property rights in England. Stenner had utilized part of Lower Point Car Park for winter boat storage since 1982. This ruling clarifies that long-term use alone does not equate to exclusive possession, potentially reshaping future property disputes.",
-        "image": "https://static.toiimg.com/photo/msid-136470734,imgsize-1829257.cms",
-        "published": "Sat, 05 Dec 2026 22:04:47 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/uk/a-devon-boat-hire-operator-stored-up-to-six-boats-on-part-of-a-council-car-park-every-winter-from-1982-after-two-tribunal-defeats-the-uk-supreme-court-recognised-his-storage-right-and-changed-property-law/articleshow/136470727.cms"
+        "title": "Australian fireworks firm faces A$180k loss after ChatGPT gives wrong email",
+        "content": "Inland Fireworks from Parkes, New South Wales, encountered a major hurdle after they missed an important deadline. The organization sought legal counsel from ChatGPT but received faulty contact information. As a result, their application to the NSW Industrial Relations Commission was not submitted on time, leaving them responsible for destruction costs that exceed A$100,000. This incident highlights the potential pitfalls of relying on AI for legal advice.",
+        "image": "https://static.toiimg.com/photo/msid-136456454,imgsize-122310.cms",
+        "published": "Sun, 06 Dec 2026 05:58:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/australia/an-australian-family-business-used-chatgpt-to-challenge-the-seizure-of-a80000-worth-of-fireworks-the-chatbot-supplied-the-wrong-email-address-and-a-commissions-ruling-has-now-left-the-company-facing-losses-of-more-than-a180000/articleshow/136456401.cms"
     },
     {
         "category": "India",
-        "title": "Houston mansion that hosted Roger Moore goes under contract in 20 days at $21.9m",
-        "content": "A stunning Houston estate has hit the market and swiftly gone under contract for $21.9 million. Previously owned by the esteemed Enrico Ricky di Portanova and Alessandra, who frequently hosted high-profile events, this 1968 mansion boasts upscale amenities like an indoor pool pavilion and multiple spaces for entertainment. After its last sale for $16 million in 2022, its allure in the luxury sector remains evident.",
-        "image": "https://static.toiimg.com/photo/msid-136470860,imgsize-1917462.cms",
-        "published": "Sat, 05 Dec 2026 22:04:29 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/us/a-houston-mansion-once-hosted-james-bond-actor-roger-moore-at-a-charity-party-in-1998-28-years-later-the-21500-square-foot-estate-listed-for-21-9-million-has-gone-under-contract-in-just-20-days/articleshow/136470776.cms"
+        "title": "Iran claims five oil tankers explode and catch fire in Hormuz as tensions flare",
+        "content": "Iran's Islamic Revolutionary Guard Corps stated that five oil tankers caught fire in the eastern Strait of Hormuz. The tankers were reportedly transferring crude oil through unauthorized routes while their tracking systems were switched off. Iranian officials have not identified the vessels or explained the cause of the explosions. Amid rising tensions, oil traffic continues through the Strait, although volumes remain low.",
+        "image": "https://static.toiimg.com/photo/msid-136490300,imgsize-124552.cms",
+        "published": "Sun, 06 Dec 2026 03:35:28 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms"
     },
     {
         "category": "India",
-        "title": "Karnataka’s coffee heritage gets a showcase at KIA",
-        "content": "",
-        "image": "https://th-i.thgim.com/public/incoming/rqmmvu/article71781799.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-06-05%20at%208.36.17%20PM%201.jpeg",
-        "published": "Sat, 05 Dec 2026 22:22:17 +0530",
-        "source_link": "https://www.thehindu.com/news/national/karnataka/karnatakas-coffee-heritage-gets-a-showcase-at-kia/article71781795.ece"
+        "title": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems",
+        "content": "OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging. The companies have reported their findings to the US government while collaborating on responsible disclosure. Although the findings are not an immediate threat, authorities emphasize the need for stronger encryption standards.",
+        "image": "https://static.toiimg.com/photo/msid-136491409,imgsize-35782.cms",
+        "published": "Sun, 06 Dec 2026 04:53:58 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms"
     },
     {
         "category": "India",
-        "title": "Don’t consider FCRA Amendment Bill during Winter Session, allow JPC to finish its work: Venugopal",
-        "content": "The Congress leader points out that the Joint Parliamentary Committee was constituted only in September, and says the panel should not be allowed to submit its report unless all stakeholders are taken into confidence",
-        "image": "https://th-i.thgim.com/public/incoming/l96alg/article71781805.ece/alternates/LANDSCAPE_1200/20261201218L.jpg",
-        "published": "Sat, 05 Dec 2026 22:17:08 +0530",
-        "source_link": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece"
+        "title": "'Very close': Canada upbeat about trade deal as PM Modi heads to Ottawa",
+        "content": "Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal. Both nations aim to address tariffs and facilitate trade in various sectors, including aerospace and agriculture. Collaboration on visas for skilled workers remains a discussion point within the trade talks.",
+        "image": "https://static.toiimg.com/photo/msid-136489147,imgsize-75380.cms",
+        "published": "Sun, 06 Dec 2026 00:47:44 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/india-business/with-us-we-were-close-to-deal-but-had-to-walk-away-with-india-energy-is-different-canadian-trade-minister-maninder-sidhu/articleshow/136488742.cms"
     },
     {
         "category": "India",
-        "title": "Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify Constitution (132nd Amendment) Bill, 2026",
-        "content": "With the ruling BJP-led NDA in power in 20 of the 28 States, the mandatory ratification will be a smooth affair for the ruling alliance",
-        "image": "https://th-i.thgim.com/public/incoming/pswgvf/article68323361.ece/alternates/LANDSCAPE_1200/IMG_PM_Narendra_Modi_at__2_1_MFCUGJK9.jpg",
-        "published": "Sat, 05 Dec 2026 22:13:15 +0530",
-        "source_link": "https://www.thehindu.com/news/national/special-sessions-of-manipur-goa-and-sikkim-assemblies-called-to-ratify-womens-quota-linked-delimitation-bill/article71781319.ece"
+        "title": "Australian charity buys 129,000ha Wooleen Station for over A$4m to save wildlife",
+        "content": "Australian Wildlife Conservancy has successfully acquired Wooleen Station in Western Australia for A$4 million. This significant move aims to enhance wildlife conservation and restore the land by 2028. Housing 228 species, including five that are nationally threatened, the station will benefit from AWC's dedicated efforts. The previous owners had started regenerative practices, and AWC seeks to welcome visitors while adhering to essential grazing regulations.",
+        "image": "https://static.toiimg.com/photo/msid-136448503,imgsize-2150503.cms",
+        "published": "Sun, 06 Dec 2026 05:53:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms"
     },
     {
         "category": "India",
-        "title": "Did not oppose TMC, only voted in support of women: MP Kirti Azad",
-        "content": "The TMC MP denies betraying party chief Mamata Banerjee, says he continues to respect her; rejects speculation about contact with NCPI, 20 TMC rebel MPs; Ms. Banerjee says party will take “firm action” for cross-voting",
-        "image": "https://th-i.thgim.com/public/incoming/hyuvmq/article71781788.ece/alternates/LANDSCAPE_1200/20260728154L_wJjyKAS.jpg",
-        "published": "Sat, 05 Dec 2026 22:06:33 +0530",
-        "source_link": "https://www.thehindu.com/news/national/west-bengal/did-not-oppose-tmc-only-voted-in-support-of-women-mp-kirti-azad/article71781639.ece"
+        "title": "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
+        "content": "The overall Qater Quality Index scores (higher is worse) for the Ganga rose from 44.3 to 228.1, for the Yamuna from 46.9 to 130.5, and for the Sangam from 67.2 to 108.5, study says",
+        "image": "https://th-i.thgim.com/public/incoming/dcz1xr/article71780683.ece/alternates/LANDSCAPE_1200/000_DJI_0404%20copy.jpg",
+        "published": "Sun, 06 Dec 2026 06:48:52 +0530",
+        "source_link": "https://www.thehindu.com/news/national/mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-prayagraj/article71780488.ece"
     },
     {
         "category": "India",
-        "title": "Death toll in Odisha hooch tragedy rises to 34; CM orders judicial probe",
-        "content": "As many as 17 of 96 patients are undergoing dialysis; 10 persons arrested in connection with the calamity were produced before court after their arrest",
-        "image": "https://th-i.thgim.com/public/incoming/se4ly3/article71781755.ece/alternates/LANDSCAPE_1200/90092_5_12_2026_17_57_5_5_ODISHA_LIQUOR_DEATHS_5.JPG",
-        "published": "Sat, 05 Dec 2026 22:01:43 +0530",
-        "source_link": "https://www.thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece"
+        "title": "Jamiat seeks apology from Amit Shah for remark against Muslims",
+        "content": "It appeals to the RS Chairman to expunge remarks from the proceedings of the House",
+        "image": "https://th-i.thgim.com/public/incoming/nyj4kf/article71781925.ece/alternates/LANDSCAPE_1200/TH03-Vijaita-NoGF3GSQBBR.3.jpg.jpg",
+        "published": "Sun, 06 Dec 2026 06:46:53 +0530",
+        "source_link": "https://www.thehindu.com/news/national/jamiat-seeks-apology-from-amit-shah-for-remark-against-muslims/article71781596.ece"
     },
     {
         "category": "India",
-        "title": "Lokesh thanks NYT for highlighting A.P.’s natural farming model",
-        "content": "APCNF has helped over 17.70 lakh farmers reduce dependence on chemical fertilizers, with 40% giving them up altogether, says Minister",
+        "title": "For want of a groyne: Livelihood struggle of Kanniyakumari  fishermen",
+        "content": "Hundreds of fishermen in Kanniyakumari district returned from Iran after the war broke out in West Asia. In a few months, the relief from their return was replaced by anxiety about what next. According to them, the lack of infrastructure to aid fishing in their home villages is what is pushing them to neighbouring States and abroad",
+        "image": "https://th-i.thgim.com/public/incoming/7yq0vj/article71781661.ece/alternates/LANDSCAPE_1200/9865_4_12_2026_17_10_40_1_DSC_5481.JPG",
+        "published": "Sun, 06 Dec 2026 06:14:48 +0530",
+        "source_link": "https://www.thehindu.com/news/national/tamil-nadu/for-want-of-a-groyne/article71781657.ece"
+    },
+    {
+        "category": "India",
+        "title": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+        "content": "Over 30 years ago, the Indian Constitution was amended to ensure women were represented in village governance. Maharashtra soon reserved 50% of seats at the panchayat level for women. Yet men, money, and muscle still block their paths to Parliament, with many men forcing themselves into proxy positions in the gram panchayats. Radheshyam Jadhav reports on the women who did not let that happen and who still hope Parliament will open its doors to grassroots leaders like themselves",
+        "image": "https://th-i.thgim.com/public/incoming/xdojo/article71776699.ece/alternates/LANDSCAPE_1200/6744_3_12_2026_3_39_38_1_KAVITAWARE3.JPG",
+        "published": "Sun, 06 Dec 2026 03:45:11 +0530",
+        "source_link": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece"
+    },
+    {
+        "category": "India",
+        "title": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+        "content": "“For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz",
+        "image": "https://th-i.thgim.com/public/incoming/msyo9f/article71782111.ece/alternates/LANDSCAPE_1200/12205_25_4_2025_15_18_46_4_27_PAHALGAMTERRORATTACKHOUSESOFLETTERRORISTSDEMOLISHEDINKASHMIR_SGR_25_04_2025.JPG",
+        "published": "Sun, 06 Dec 2026 03:09:52 +0530",
+        "source_link": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece"
+    },
+    {
+        "category": "India",
+        "title": "64 rescued from bonded labour like condition in Bengal over past six months",
+        "content": "These rescues were carried out by the district administration from brick kilns, fish net making units, makhana plantations and cold storage and other industrial units of the State across several districts of West Bengal.",
+        "image": "https://th-i.thgim.com/public/incoming/f7ar56/article71782005.ece/alternates/LANDSCAPE_1200/6751_3_6_2022_12_26_16_3_13_NONLOCALLABOURKILLED_SGR_03_06_2022.JPG",
+        "published": "Sun, 06 Dec 2026 01:13:09 +0530",
+        "source_link": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece"
+    },
+    {
+        "category": "India",
+        "title": "100 fair price shops to be converted as multi-purpose retail outlets",
+        "content": "The outlets will sell vegetables, groceries, milk and dairy products, medicines and would even house an e-sevai maiyyam",
+        "image": "https://th-i.thgim.com/public/incoming/4f2sie/article71782006.ece/alternates/LANDSCAPE_1200/9865_3_9_2026_11_40_3_2_DSC_9311.JPG",
+        "published": "Sun, 06 Dec 2026 01:02:27 +0530",
+        "source_link": "https://www.thehindu.com/news/cities/chennai/100-fair-price-shops-to-be-converted-as-multi-purpose-retail-outlets/article71781787.ece"
+    },
+    {
+        "category": "India",
+        "title": "CSL to invest ₹14.47 crore in three deep-tech start-ups",
+        "content": "Strategic investments are aimed at accelerating the development of future-ready solutions for the maritime industry, says CSL chief",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sat, 05 Dec 2026 21:56:27 +0530",
-        "source_link": "https://www.thehindu.com/news/national/andhra-pradesh/lokesh-thanks-nyt-for-highlighting-aps-natural-farming-model/article71781693.ece"
+        "published": "Sun, 06 Dec 2026 00:57:04 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/csl-to-invest-1447-crore-in-three-deep-tech-start-ups/article71781575.ece"
     },
     {
         "category": "India",
-        "title": "Eggs hurled at Prakash Raj’s car in Kothagudem",
+        "title": "Digitised land records for 10 Kochi Corporation divisions by fiscal-end",
+        "content": "The State-wide exercise under the Ente Bhoomi project faced delays owing to the challenges of digitising century-old land records, with Ernakulam also having to contend with records from the erstwhile Travancore and Kochi princely states",
+        "image": "https://th-i.thgim.com/public/incoming/kh63ed/article71781698.ece/alternates/LANDSCAPE_1200/IMG_Maps_2_1_B6GICKDG.jpg",
+        "published": "Sun, 06 Dec 2026 00:55:11 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/digitised-land-records-for-10-kochi-corporation-divisions-by-fiscal-end/article71779936.ece"
+    },
+    {
+        "category": "India",
+        "title": "Passengers decry inadequate SWTD ferry services in Ernakulam-West Kochi corridor",
+        "content": "Commuters say the shortage of ferries has disrupted their daily travel, particularly affecting thousands of daily wage earners who depend on affordable water transport to reach Kochi city",
+        "image": "https://th-i.thgim.com/public/incoming/xpivw7/article71781605.ece/alternates/LANDSCAPE_1200/boat_jetty_01.JPG",
+        "published": "Sun, 06 Dec 2026 00:54:34 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/passengers-decry-inadequate-swtd-ferry-services-on-ernakulam-west-kochi-corridor/article71781345.ece"
+    },
+    {
+        "category": "India",
+        "title": "Christmas mood sets in as shoppers scout for variety of festive decor in Kochi markets",
+        "content": "Sellers say trends remain largely unchanged from previous years, though Santa figurines are available in more designs this season; Christmas trees, illuminated stars, and cribs are among the popular items, while textile merchants expect sales to peak next week",
+        "image": "https://th-i.thgim.com/public/incoming/3b8qib/article71781735.ece/alternates/LANDSCAPE_1200/Christmas03.jpg",
+        "published": "Sun, 06 Dec 2026 00:53:45 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/christmas-mood-sets-in-as-shoppers-scout-for-variety-of-festive-decor-in-kochi-markets/article71781355.ece"
+    },
+    {
+        "category": "India",
+        "title": "Activists urge CM to opt for mechanical elephants in temples",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sat, 05 Dec 2026 21:50:15 +0530",
-        "source_link": "https://www.thehindu.com/news/national/telangana/eggs-hurled-at-prakash-rajs-car-in-kothagudem/article71781725.ece"
-    },
-    {
-        "category": "India",
-        "title": "Penchala Kishore takes charge as Srisailam temple EO",
-        "content": "",
-        "image": "https://th-i.thgim.com/public/incoming/z6ks14/article71781734.ece/alternates/LANDSCAPE_1200/10215_5_12_2026_17_11_17_1_IMG_20261205_WA0015.JPG",
-        "published": "Sat, 05 Dec 2026 21:45:50 +0530",
-        "source_link": "https://www.thehindu.com/news/national/andhra-pradesh/penchala-kishore-takes-charge-as-srisailam-temple-eo/article71781582.ece"
-    },
-    {
-        "category": "India",
-        "title": "Centre prioritising increase in Parliamentary seats over education, healthcare and employment: Prakash Raj",
-        "content": "Calling for greater political awareness, the actor-activist urged people to question the Central government in 2029 elections and work towards building an enlightened India for future generations",
-        "image": "https://th-i.thgim.com/public/incoming/to5sp7/article71781721.ece/alternates/LANDSCAPE_1200/hy05PrakashRaj.jpg",
-        "published": "Sat, 05 Dec 2026 21:41:33 +0530",
-        "source_link": "https://www.thehindu.com/news/national/telangana/centre-prioritising-increase-in-parliamentary-seats-over-education-healthcare-and-employment-prakash-raj/article71781620.ece"
-    },
-    {
-        "category": "India",
-        "title": "FIR against Jayanagar MLA over alleged sexual harassment",
-        "content": "The complainant, a doctor, alleged that the MLA made inappropriate advances and threatened her when she rejected him",
-        "image": "https://th-i.thgim.com/public/incoming/lf6d11/article71781695.ece/alternates/LANDSCAPE_1200/_KMK7233.JPG",
-        "published": "Sat, 05 Dec 2026 21:40:26 +0530",
-        "source_link": "https://www.thehindu.com/news/national/karnataka/fir-against-jayanagar-mla-over-alleged-sexual-harassment/article71781449.ece"
-    },
-    {
-        "category": "India",
-        "title": "Tiger escapes from rescue centre on Chennai suburbs; massive search launched",
-        "content": "Authorities have issued alerts in neighbouring villages, restricted access to the Vandalur Zoo, and stepped up security at institutions in the vicinity",
-        "image": "https://th-i.thgim.com/public/incoming/vqg2lo/article71780275.ece/alternates/LANDSCAPE_1200/10214_22_10_2026_11_0_40_2_IMG_20261022_WA0037.JPG",
-        "published": "Sat, 05 Dec 2026 21:37:13 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
-    },
-    {
-        "category": "India",
-        "title": "Attracting projects, job creation is focus of Invest Telangana: IT Minister",
-        "content": "The government is not pursuing any specific investment target from the summit, but remains upbeat on the prospects, Sridhar Babu said",
-        "image": "https://th-i.thgim.com/public/news/national/telangana/grp9xr/article71781636.ece/alternates/LANDSCAPE_1200/05.12.2026%20Minister%20Governor%20.jpeg",
-        "published": "Sat, 05 Dec 2026 21:37:09 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/Hyderabad/attracting-projects-job-creation-is-focus-of-invest-telangana-it-minister/article71781655.ece"
-    },
-    {
-        "category": "India",
-        "title": "People visit Madurai hill temple to marry, why is PM going there? Congress MP",
-        "content": "People visit Madurai hill temple to marry why is PM going there Congress MP",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/manickam-tagore-051548828-16x9_0.jpg?VersionId=3BxJ1dh6wDnwgcsoWUHwHf7THi5R5mEG",
-        "published": "Sat, 05 Dec 2026 18:46:42 +0530",
-        "source_link": "https://www.indiatoday.in/india/tamil-nadu/story/pm-modi-madurai-thiruparankundram-temple-deepam-row-visit-questioned-manickam-tagore-3054775-2026-12-05?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "Go to Pakistan: Priyank Kharge's fiery swipe at BJP amid Kannada flag row",
-        "content": "Go to Pakistan Priyank Kharges fiery swipe at BJP amid Kannada flag row",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/karnataka-cm-dk-shivakumar-and-priyank-kharge-051849977-16x9_0.jpg?VersionId=r6sN099IjZO_m.OA8PY2RMMLj4SCXxa6",
-        "published": "Sat, 05 Dec 2026 17:55:30 +0530",
-        "source_link": "https://www.indiatoday.in/india/south/story/karnataka-flag-kannada-identity-row-priyank-kharge-pakistan-bjp-3054753-2026-12-05?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "You backstabbed us: DMK's A Raja hits back at Rahul Gandhi's betrayal charge",
-        "content": "You backstabbed us DMKs A Raja hits back at Rahul Gandhis betrayal charge",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/dmk-mp-and-former-union-minister-a-raja-055943704-16x9_0.png?VersionId=o9FQJDnLNA0v0NmbSNdLIVXhn0b3VAK4",
-        "published": "Sat, 05 Dec 2026 20:40:12 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/a-raja-rejects-rahul-gandhi-betrayal-charge-dmk-congress-delimitation-vote-3054867-2026-12-05?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "My heart is shattered: Rohini Acharya chides her family amid RJD cross-voting row",
-        "content": "My heart is shattered Rohini Acharya chides her family amid RJD crossvoting row",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/rohini-acharya-and-lalu-yadav-055806699-16x9_0.png?VersionId=RX8Si2mbTXdyVf7AJGT5nJSONvTx68Uk",
-        "published": "Sat, 05 Dec 2026 19:28:25 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/rohini-acharya-family-allegations-rjd-cross-voting-delimitation-bill-row-lalu-yadav-misa-bharti-3054823-2026-12-05?utm_source=rss"
+        "published": "Sun, 06 Dec 2026 00:52:40 +0530",
+        "source_link": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece"
     },
     {
         "category": "India",
@@ -425,6 +393,54 @@
     },
     {
         "category": "India",
+        "title": "Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 US soldiers",
+        "content": "Nidal Hasan executed by firing squad at Fort Hood where he killed  US soldiers",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/rump-approves-firing-squad-execution-for-fort-hood-shooter-nidal-hasan-who-killed-13-062430200-16x9.jpg?VersionId=Msxmfn2qFE0P7A93XmuwEe.xrsNMCE5U",
+        "published": "Sun, 06 Dec 2026 01:01:44 +0530",
+        "source_link": "https://www.indiatoday.in/world/story/fort-hood-killer-nidal-hasan-executed-by-firing-squad-17-years-after-killing-13-us-soldiers-3054960-2026-12-06?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "People visit Madurai hill temple to marry, why is PM going there? Asks Congress MP",
+        "content": "People visit Madurai hill temple to marry why is PM going there Asks Congress MP",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/manickam-tagore-051548828-16x9_0.jpg?VersionId=3BxJ1dh6wDnwgcsoWUHwHf7THi5R5mEG",
+        "published": "Sat, 05 Dec 2026 18:46:42 +0530",
+        "source_link": "https://www.indiatoday.in/india/tamil-nadu/story/pm-modi-madurai-thiruparankundram-temple-deepam-row-visit-questioned-manickam-tagore-3054775-2026-12-05?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "Vinod Kambli hospitalised with brain clot, hasn't touched alcohol in 4 years: Wife",
+        "content": "Vinod Kambli hospitalised with brain clot hasnt touched alcohol in  years Wife",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/vinod-kambli-241055573-16x9.jpg?VersionId=PaKUrAHoqpx.NZl6UDSurZ7L8I5e0l2L",
+        "published": "Sun, 06 Dec 2026 06:31:51 +0530",
+        "source_link": "https://www.indiatoday.in/sports/cricket/story/vinod-kambli-hospitalised-brain-clot-wife-says-quit-alcohol-smoking-3054965-2026-12-06?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "Om Prakash Rajbhar to contest 2027 UP polls from Akbarpur, Zahoorabad seats",
+        "content": "Om Prakash Rajbhar to contest  UP polls from Akbarpur Zahoorabad seats",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/om-prakash-rajbhar-053736990-16x9.jpg?VersionId=iTYEHBt2tbRtShKpCXrN7JmfrHZFXjAT",
+        "published": "Sun, 06 Dec 2026 00:50:47 +0530",
+        "source_link": "https://www.indiatoday.in/elections/story/om-prakash-rajbhar-to-contest-2027-up-polls-from-two-seats-takes-jibe-at-akhilesh-yadav-3054959-2026-12-06?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "Will Madurai's Deepathon be the Ayodhya of the South?",
+        "content": "Will Madurais Deepathon be the Ayodhya of the South",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pm-modi-madurai-lord-murugan-karthigai-deepam-visit-053627214-16x9_0.jpg?VersionId=upyiIZYS9bYPMLkfhOH.f1Ik209uOpEY",
+        "published": "Sun, 06 Dec 2026 06:30:00 +0530",
+        "source_link": "https://www.indiatoday.in/sunday-special/story/karthigai-deepam-modi-madurai-visit-bjp-ayodhya-movement-of-south-tamil-nadu-itspc-3054469-2026-12-06?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "Go to Pakistan: Priyank Kharge's fiery swipe at BJP amid Kannada flag row",
+        "content": "Go to Pakistan Priyank Kharges fiery swipe at BJP amid Kannada flag row",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/karnataka-cm-dk-shivakumar-and-priyank-kharge-051849977-16x9_0.jpg?VersionId=r6sN099IjZO_m.OA8PY2RMMLj4SCXxa6",
+        "published": "Sat, 05 Dec 2026 17:55:30 +0530",
+        "source_link": "https://www.indiatoday.in/india/south/story/karnataka-flag-kannada-identity-row-priyank-kharge-pakistan-bjp-3054753-2026-12-05?utm_source=rss"
+    },
+    {
+        "category": "India",
         "title": "Slaps, punches fly as BJP, Congress workers clash over attack on woman leader",
         "content": "Slaps punches fly as BJP Congress workers clash over attack on woman leader",
         "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bjp-congress-053319854-16x9_0.jpg?VersionId=kVcy003gvWOkQh4x8oPIKAUOl8R04rc5",
@@ -433,27 +449,11 @@
     },
     {
         "category": "India",
-        "title": "Man-eater tiger escapes rescue centre near Chennai Zoo, red alert sounded",
-        "content": "Maneater tiger escapes rescue centre near Chennai Zoo red alert sounded",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/tigers-found-dead-in-maharashtra-032421428-16x9_1.jpg?VersionId=iVaHwm1QTW25fEnYQ_bzWFQXLANjZbhE",
-        "published": "Sat, 05 Dec 2026 16:31:35 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/tiger-t37-man-eater-escapes-vandalur-zoo-chennai-10-drones-deployed-in-massive-hunt-3054671-2026-12-05?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "Get your own house in order: India rebuts Pak over Balochistan attack that killed 5",
-        "content": "Get your own house in order India rebuts Pak over Balochistan attack that killed",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/the-balochistan-liberation-front-blf-has-claimed-responsibility-for-the-attack-054122987-16x9_0.jpg?VersionId=5HpfSpyTwrLeXkzqRoQXHnTIXQDmpn.3",
-        "published": "Sat, 05 Dec 2026 18:36:46 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/balochistan-mine-attack-india-rejects-pakistan-proxy-allegation-3054787-2026-12-05?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "Drug-addict man kills retired judge father with hammer at Lucknow home; arrested",
-        "content": "Drugaddict man kills retired judge father with hammer at Lucknow home arrested",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/lucknow-house-murder-052446474-16x9_0.png?VersionId=qbJo.0deFGQTrskr0XEkaTf05A7rIF9v",
-        "published": "Sat, 05 Dec 2026 20:57:41 +0530",
-        "source_link": "https://www.indiatoday.in/cities/lucknow/story/lucknow-murder-retired-allahabad-high-court-judge-killed-by-son-with-hammer-3054888-2026-12-05?utm_source=rss"
+        "title": "Balochistan mine attack: 8 including 3 foreign workers killed, all 7 gunmen dead",
+        "content": "Balochistan mine attack  including  foreign workers killed all  gunmen dead",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pakistan-mine-attack-052031886-16x9_0.jpg?VersionId=ToG8GZUB8VAGO1SrdFFfAxzT8qO1nJpV",
+        "published": "Sat, 05 Dec 2026 09:51:52 +0530",
+        "source_link": "https://www.indiatoday.in/world/story/pakistan-reko-diq-mine-foreigners-hostage-balochistan-rebels-attack-3054433-2026-12-05?utm_source=rss"
     },
     {
         "category": "India",
@@ -478,6 +478,70 @@
         "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sharad-pawar-040740234-16x9_0.jpg?VersionId=lR.NwHu61XKtTqbO3fa7Eu31kQ2ETCh5",
         "published": "Fri, 04 Dec 2026 19:37:45 +0530",
         "source_link": "https://www.indiatoday.in/india-today-insight/story/how-sharad-pawars-delimitation-swing-is-ncpscps-stroke-of-fortune-3054144-2026-12-04?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "Indian economy on a sustained growth path, says finance minister Nirmala Sitharaman",
+        "content": "Finance Minister Nirmala Sitharaman said India’s economy remained robust, supported by public investment and supply-side measures.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/PTI12-04-2026-000047A-0_1796519251731_xpvi_1796519279584_bhEx_eab14c2f-80c0-4179-b6c2-75e8893ef2b6_uLCg.jpg",
+        "published": "Sun, 06 Dec 2026 06:42:24 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/indian-economy-on-a-sustained-growth-path-says-finance-minister-nirmala-sitharaman-101796518928913.html"
+    },
+    {
+        "category": "India",
+        "title": "Just Like That| Will an expanded Parliament revive the endangered art of debate?",
+        "content": "As the Lok Sabha prepares to expand from 543 to 850 seats, can India revive meaningful parliamentary debate, accountability and the art of listening?",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/PTI12-03-2026-000246B-0_1796364921389_t4Gh_1796503276883_2zL8_7c6f7554-fe20-4423-8f0e-531d74b3a685_kZhV.jpg",
+        "published": "Sun, 06 Dec 2026 06:30:44 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/just-like-that-will-an-expanded-parliament-revive-the-endangered-art-of-debate-101796503035909.html"
+    },
+    {
+        "category": "India",
+        "title": "Rahul Gandhi to launch Congress's solo UP campaign amid SP alliance talks",
+        "content": "The party is holding the events independently while seat-sharing negotiations with the Samajwadi Party remain unresolved.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/ANI-20261203617-0_1796518265834_uPV2_1796518290663_7qz0_f98dd821-b1fc-4913-a91a-0d17fa6f5c8a_qjZm.jpg",
+        "published": "Sat, 05 Dec 2026 23:56:23 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/rahul-gandhi-to-launch-congresss-solo-up-campaign-amid-sp-alliance-talks-101796495183449.html"
+    },
+    {
+        "category": "India",
+        "title": "Rohini ‘hurt’, RJD notice to Misha: Lalu Yadav family feud deepens amid cross-voting row",
+        "content": "The allegations come in the backdrop of Rohini Acharya's criticism over the cross-voting by RJD MPs in Lok Sabha in favour of delimitation and women's quota.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/PTI11-15-2025-000407A-0_1763301469115_1763301481637_1796488245514_plDv_04a8f74d-d7bd-4968-a26b-f0d80bd35ea9_EnOW.jpg",
+        "published": "Sat, 05 Dec 2026 23:06:16 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/rohini-acharya-hurt-lalu-yadav-unhappy-with-son-tejashwi-family-feud-deepens-in-bihar-cross-voting-delimitation-101796485066441.html"
+    },
+    {
+        "category": "India",
+        "title": "Two Indians arrested in Nepal for possessing narcotic drugs",
+        "content": "Police recovered 350 grams of brown sugar from them, seized their motorcycle and sent the two accused into custody.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/arrest_1796489295207_YPJ5_1796489295331_ht77_977bd6ed-00ee-4b16-9176-6a790e506e44_alw7.jpeg",
+        "published": "Sat, 05 Dec 2026 22:19:20 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/two-indians-arrested-in-nepal-for-possessing-narcotic-drugs-101796489206898.html"
+    },
+    {
+        "category": "India",
+        "title": "2 members of interstate 'Thak-Thak' gang arrested by Delhi Police; 15 Faridabad cases linked to them",
+        "content": "The arrests were made following an analysis of the dashcam footage of a car theft in Faridabad that had gone viral on social media, they said.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/UP_Police_1728711533065_1796489104908_sdX3_29a9f011-09e3-4412-8364-341294280ac0_JITw.jpg",
+        "published": "Sat, 05 Dec 2026 22:16:31 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/2-members-of-interstate-thak-thak-gang-arrested-by-delhi-police-15-faridabad-cases-linked-to-them-101796489027688.html"
+    },
+    {
+        "category": "India",
+        "title": "PM Modi greets Jewish community on Hanukkah",
+        "content": "“Warm wishes to the people of Israel and the Jewish community across the world on the joyous occasion of Hanukkah,” PM Modi said.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/ANI-20261204308-0_1796488841180_DwPj_1796488851729_H72d_627ddef5-448d-4134-9f73-02d8ddff3df6_kZMS.jpg",
+        "published": "Sat, 05 Dec 2026 22:13:24 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/pm-modi-greets-jewish-community-on-hanukkah-101796488694360.html"
+    },
+    {
+        "category": "India",
+        "title": "Third-year IIT Madras student found dead in hostel, police say suicide",
+        "content": "Preliminary investigation indicated that he had taken the extreme step himself, they added.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/police_1796488540159_qZyK_1796488540277_jsa3_26196396-75db-4bd2-b9df-838c54a75e3b_ze9O.JPG",
+        "published": "Sat, 05 Dec 2026 22:07:28 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/third-year-iit-madras-student-found-dead-in-hostel-police-say-suicide-101796488463909.html"
     },
     {
         "category": "India",
@@ -512,68 +576,28 @@
         "source_link": "https://www.hindustantimes.com/india-news/bangladesh-has-become-terror-hub-after-operation-sindoor-says-adhikari-101796484385389.html"
     },
     {
-        "category": "India",
-        "title": "‘Egregious encroachment’: Madras HC orders removal of Christian cross on government land",
-        "content": "The bench said the district authorities failed to act against the encroachment out of fear of offending minority sentiments.&nbsp;",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/The-bench-was-hearing-a-petition-filed-by-A-Subram_1796482696623_dUyw.jpg",
-        "published": "Sat, 05 Dec 2026 20:28:23 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/madras-high-court-orders-removal-of-cross-erected-on-government-land-101796482704037.html"
+        "category": "Tech",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+        "source_link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     },
     {
-        "category": "India",
-        "title": "Popular Ahmedabad cafe ‘Richie Rich’ sealed; manager was previously named in drugs case",
-        "content": "According to a press release issued by Ahmedabad municipal corporation on Saturday, the move came after the department conducted an inspection at the eatery.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/photo-1561062034-3a3c718e5291_1761026789220_1761026803279_1796480017525_qMfb_1b45b860-c1c7-4344-b6ab-e7cf354b2a91_ngXT.jpg",
-        "published": "Sat, 05 Dec 2026 19:46:35 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/popular-ahmedabad-cafe-richie-rich-sealed-manager-was-previously-named-in-drugs-case-101796479154568.html"
+        "category": "Tech",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+        "source_link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     },
     {
-        "category": "India",
-        "title": "Delhi businessman who lost  ₹8.25 crore to fake cops in 2022, 2024 kidnapped by them",
-        "content": "The first incident dates back to 2022, when some people allegedly impersonating police officers threatened the businessman and his mother.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/scam_1796478097495_oz6a_1796478097694_Szeu_3d67a292-9940-4eef-9d39-6c00ee926e27_8JbY.jpg",
-        "published": "Sat, 05 Dec 2026 19:12:27 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/fake-police-extort-rs-8-25-crore-from-south-delhi-businessman-twice-abduct-him-again-101796477989049.html"
-    },
-    {
-        "category": "India",
-        "title": "Vande Bharat Sleeper trains record 112% occupancy, carry over 6.3 lakh passengers across six services in 2026",
-        "content": "Vande Bharat Sleeper trains recorded 112% occupancy and carried 6.31 lakh passengers between January 22 and November 30, 2026.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/vande_bharat_1695452242685_1796477670194_AfUo_0f274daa-cf2e-4587-9001-a723dcd5713a_kFEX.jpg",
-        "published": "Sat, 05 Dec 2026 19:09:08 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/vande-bharat-sleeper-trains-record-112-per-cent-occupancy-carry-over-6-lakh-passengers-across-six-services-in-2026-101796477273283.html"
-    },
-    {
-        "category": "India",
-        "title": "Bengaluru woman arrested for creating ruckus at bank, assaulting ASI",
-        "content": "A woman was arrested in Bengaluru for allegedly creating a disturbance at a bank, damaging property and assaulting police personnel.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/PTI04_17_2021_000139B_1621405598154_1796476876491_hLN5_df97d9d7-27a4-4a4d-9358-5b5022ac5ed0_D4a4.jpg",
-        "published": "Sat, 05 Dec 2026 19:08:47 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/bengaluru-woman-arrested-for-creating-ruckus-at-bank-assaulting-asi-101796476487632.html"
-    },
-    {
-        "category": "India",
-        "title": "HT evening news brief December 5: SP leader attacked in UP, Jensen Huang details affair with Alice, and more",
-        "content": "Here are the key developments from today across politics, international news, sports, and entertainment.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/Image_1796475454023_wwFs_1796475468707_Lb5q_6430353f-d97d-4de8-890d-f3e0b562a8e6_Yyaa.jpg",
-        "published": "Sat, 05 Dec 2026 18:28:49 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/ht-evening-news-brief-december-5-sp-leader-attacked-in-up-jensen-huang-details-affair-with-alice-and-more-101796473005538.html"
-    },
-    {
-        "category": "India",
-        "title": "No plan to join BJP right now, says suspended AAP leader Kang after delimitation bill cross-voting",
-        "content": "The suspended AAP leader further said his security has been restored by the Punjab government.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/-Malvinder-Singh-Kang--HT-_1796475128638_1796475145899_cP0X_1796475146026_Z6YN_4d93e069-6bc7-4d42-b889-78de0969029a_k569.jpg",
-        "published": "Sat, 05 Dec 2026 18:22:47 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/no-plan-to-join-bjp-right-now-says-suspended-aap-leader-kang-after-delimitation-bill-crossvoting-101796474902806.html"
-    },
-    {
-        "category": "India",
-        "title": "Multi-tier security in Madurai ahead of PM Modi’s visit to Thirupparankundram",
-        "content": "Around 6,000 police personnel, along with the Special Protection Group (SPG) and the Central Reserve Police Force (CRPF), have been deployed.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/ANI-20261205289-0_1796474800755_ABG2_1796474812522_jZQe_a2d0485f-70ae-47de-a6f9-37a0928a2681_tmot.jpg",
-        "published": "Sat, 05 Dec 2026 18:17:26 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/multitier-security-in-madurai-ahead-of-pm-modi-s-visit-to-thirupparankundram-101796474524501.html"
+        "category": "Tech",
+        "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+        "content": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 17:00:00 +0000",
+        "source_link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
     },
     {
         "category": "Tech",
@@ -649,27 +673,35 @@
     },
     {
         "category": "Tech",
-        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-        "content": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 04 Dec 2026 18:52:15 +0000",
-        "source_link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2026-12-05T17:46:47-05:00",
+        "source_link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     },
     {
         "category": "Tech",
-        "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-        "content": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 04 Dec 2026 14:29:53 +0000",
-        "source_link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
+        "title": "Yo, one of the most pointless apps ever, is back",
+        "content": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2026-12-05T15:55:57-05:00",
+        "source_link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
     },
     {
         "category": "Tech",
-        "title": "Data centers and startups face big changes with new permitting bill",
-        "content": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 04 Dec 2026 14:14:01 +0000",
-        "source_link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+        "title": "Fortnite launches its ‘next era’ with a new way to play",
+        "content": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2026-12-05T15:33:04-05:00",
+        "source_link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+    },
+    {
+        "category": "Tech",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2026-12-05T14:49:32-05:00",
+        "source_link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
     },
     {
         "category": "Tech",
@@ -720,36 +752,12 @@
         "source_link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
     },
     {
-        "category": "Tech",
-        "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-        "content": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-04T17:57:28-05:00",
-        "source_link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
-    },
-    {
-        "category": "Tech",
-        "title": "Drugs aren’t good for everyone",
-        "content": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-04T17:57:14-05:00",
-        "source_link": "https://www.theverge.com/tldr/1050779/dare-for-adults"
-    },
-    {
-        "category": "Tech",
-        "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-        "content": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-04T16:42:36-05:00",
-        "source_link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
-    },
-    {
-        "category": "Tech",
-        "title": "The Verge’s 2026 holiday gift guide",
-        "content": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-04T14:27:07-05:00",
-        "source_link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+        "category": "Business",
+        "title": "'Cant' betray Didi': Kirti Azad on backing delim bill",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 19:52:13 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/politics-and-nation/i-cannot-betray-didi-kirti-azad-defends-backing-womens-quota-bills-denies-ncpi-links/articleshow/136483044.cms"
     },
     {
         "category": "Business",
@@ -758,6 +766,38 @@
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
         "published": "Sat, 05 Dec 2026 00:59:10 +0530",
         "source_link": "https://economictimes.indiatimes.com/news/india/9-cr-payday-at-iit-kharagpur-student-bags-record-annual-package-from-us-quant-firm/articleshow/136464687.cms"
+    },
+    {
+        "category": "Business",
+        "title": "LTCG, STT relief? FM says govt weighing suggestions",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 17:28:26 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/economy/policy/ltcg-stt-tax-relief-on-2027-budget-radar-govt-examining-industry-suggestions-says-fm-sitharaman/articleshow/136479475.cms"
+    },
+    {
+        "category": "Business",
+        "title": "Pakistan mine attack kills 8; 950 rescued",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 23:34:08 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms"
+    },
+    {
+        "category": "Business",
+        "title": "Nifty50 firms' workforce leaves inclusion behind",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 23:20:14 +0530",
+        "source_link": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/pwds-remain-on-the-margins-of-nifty50-firms-workforce-only-20212-of-nearly-5-45-m-employees-across-these-cos-are-persons-with-disabilities/articleshow/136486904.cms"
+    },
+    {
+        "category": "Business",
+        "title": "Mercedes seals labour deal to protect German sites",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 05 Dec 2026 22:36:41 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/international/business/mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/articleshow/136485813.cms"
     },
     {
         "category": "Business",
@@ -774,14 +814,6 @@
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
         "published": "Sat, 05 Dec 2026 20:54:03 +0530",
         "source_link": "https://economictimes.indiatimes.com/news/india/west-bengal-proposes-24x7-shop-operations-limits-daily-work-hours-to-8/articleshow/136484153.cms"
-    },
-    {
-        "category": "Business",
-        "title": "Iran ready for diplomacy or war, says Araqchi",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sat, 05 Dec 2026 20:50:58 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/defence/prepared-for-either-scenario-irans-fm-araqchi-tells-us-to-choose-between-diplomacy-and-war/articleshow/136484332.cms"
     },
     {
         "category": "Business",
@@ -816,36 +848,12 @@
         "source_link": "https://economictimes.indiatimes.com/news/sports/gagan-narang-elected-unopposed-as-ioa-president-to-succeed-pt-usha/articleshow/136478532.cms"
     },
     {
-        "category": "Business",
-        "title": "A cartel is cracking, and India could pay the price",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 02 Dec 2026 21:28:16 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/energy/oil-gas/a-cartel-is-cracking-opec-the-power-struggle-can-impact-indias-economy-and-global-energy-market/articleshow/136382374.cms"
-    },
-    {
-        "category": "Business",
-        "title": "'India hopes to resolve Scotch issue with UK soon'",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sat, 05 Dec 2026 19:12:11 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/liquor/india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon-finance-minister-sitharaman/articleshow/136482097.cms"
-    },
-    {
-        "category": "Business",
-        "title": "India, Canada discuss progress of trade pact talks",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sat, 05 Dec 2026 18:35:54 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms"
-    },
-    {
-        "category": "Business",
-        "title": "US lawmakers reach deal to ban China-linked vehicles",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sat, 05 Dec 2026 17:53:08 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-reach-bipartisan-deal-to-ban-china-linked-connected-vehicles-software-and-hardware/articleshow/136479994.cms"
+        "category": "Sports",
+        "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+        "content": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/424000/424073.jpg",
+        "published": "Sat, 05 Dec 2026 17:53:12 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS"
     },
     {
         "category": "Sports",
@@ -886,14 +894,6 @@
         "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426109.jpg",
         "published": "Sat, 05 Dec 2026 07:22:49 GMT",
         "source_link": "https://www.cricinfo.com/ci/content/story/1565704.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
-        "content": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/424000/424073.jpg",
-        "published": "Sat, 05 Dec 2026 06:59:56 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS"
     },
     {
         "category": "Sports",
