@@ -1,22 +1,6 @@
 [
     {
         "category": "World",
-        "title": "New BBC licence fee plan for every household set out by culture secretary",
-        "content": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
-        "published": "Wed, 16 Dec 2026 21:27:42 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "What does the new BBC funding plan mean for you?",
-        "content": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f7aa/live/4587b770-f978-11f1-857b-116d6e26972c.jpg",
-        "published": "Wed, 16 Dec 2026 16:00:47 GMT",
-        "source_link": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
         "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
         "content": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
         "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
@@ -25,27 +9,67 @@
     },
     {
         "category": "World",
-        "title": "Man who plotted terror attacks jailed for 20 years",
-        "content": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/871e/live/df66ba40-f8fa-11f1-adb8-0dd6a3164cbe.jpg",
-        "published": "Wed, 16 Dec 2026 18:44:57 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+        "title": "UK to have warmest year ever in 2026, Met Office says",
+        "content": "This year is expected to beat the record average annual temperature for the second year in a row.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg",
+        "published": "Thu, 17 Dec 2026 00:51:09 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "content": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-        "published": "Wed, 16 Dec 2026 20:46:34 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+        "content": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+        "published": "Thu, 17 Dec 2026 00:59:09 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
-        "content": "Ex-police officer and whistleblower Maggie Oliver says authorities have \"run a mile\" from the issue.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6abd/live/0edcc160-f97e-11f1-be5f-ddde268a644a.jpg",
-        "published": "Wed, 16 Dec 2026 20:24:22 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss"
+        "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+        "content": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a9f0/live/bd551e70-f953-11f1-a11e-7d1d67700488.jpg",
+        "published": "Thu, 17 Dec 2026 01:02:16 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+        "content": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8501/live/eb5e9bd0-78f6-11f1-9cac-077b5e1f8381.jpg",
+        "published": "Thu, 17 Dec 2026 01:09:39 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "content": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+        "published": "Thu, 17 Dec 2026 05:07:15 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Interest rate vote on knife-edge ahead of decision",
+        "content": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
+        "published": "Thu, 17 Dec 2026 00:07:29 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Nvidia boss Huang admitted more sexual encounters to US Congress",
+        "content": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+        "published": "Thu, 17 Dec 2026 00:18:13 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "New BBC licence fee plan for every household set out by culture secretary",
+        "content": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+        "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -57,395 +81,363 @@
     },
     {
         "category": "World",
-        "title": "Travelodge criticised for ending bookings for rough sleepers",
-        "content": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-        "published": "Wed, 16 Dec 2026 14:12:01 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss"
+        "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+        "content": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/11d7/live/aeba95e0-f9b0-11f1-83aa-1be806eb3ef7.jpg",
+        "published": "Thu, 17 Dec 2026 03:09:13 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-        "content": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3252/live/1def42d0-f952-11f1-a177-cdd300155b36.jpg",
-        "published": "Wed, 16 Dec 2026 16:56:12 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-        "content": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d13b/live/50361540-f969-11f1-8195-9b194497d3ab.jpg",
-        "published": "Wed, 16 Dec 2026 15:33:19 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Ex-MP guilty of sexually assaulting woman",
-        "content": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8f64/live/1dca0f20-f974-11f1-be5f-ddde268a644a.jpg",
-        "published": "Wed, 16 Dec 2026 17:53:35 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "How much money will the BBC get from the new licence fee?",
-        "content": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1d02/live/3404f6f0-f970-11f1-a177-cdd300155b36.jpg",
-        "published": "Wed, 16 Dec 2026 17:30:17 GMT",
-        "source_link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss"
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "content": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "published": "Wed, 16 Dec 2026 21:15:58 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "India",
-        "title": "European Council Chief Says India Can Help Push Russia To End Ukraine War",
-        "content": "\"India has an important role to play in encouraging Russia to end its war\", Costa said.",
-        "image": "https://c.ndtvimg.com/2026-12/nqi4ssonk_antonio-costa_625x300_17_December_26.jpeg",
-        "published": "Thu, 17 Dec 2026 04:06:17 +0530",
-        "source_link": "https://www.ndtv.com/world-news/eu-chief-says-india-has-key-role-in-pushing-russia-toward-peace-in-ukraine-12475078#publisher=newsstand"
+        "title": "3 Hours Before Murder, A Call From Police: Mohali Congress Chief's Son Shares 'Alto' Threat Details",
+        "content": "Kamal Kishore's son Amandeep Sharma spoke to NDTV in Kharar, Mohali, on Wednesday night.",
+        "image": "https://c.ndtvimg.com/2026-12/1lq5rcjb3_kamal_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 10:17:43 +0530",
+        "source_link": "https://www.ndtv.com/india-news/3-hours-before-murder-a-call-from-police-mohali-congress-chief-kamal-kishore-sharmas-son-shares-alto-threat-details-12474714#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "US Justice Department Targeted In AI-Powered Cyberattacks: Report",
-        "content": "According to Forbes, the hackers stole data on federal law enforcement personnel.",
-        "image": "https://c.ndtvimg.com/2024-10/9q90snc_us-justice-department_625x300_21_October_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 04:02:03 +0530",
-        "source_link": "https://www.ndtv.com/world-news/us-justice-department-targeted-in-ai-powered-cyberattacks-reports-12475329#publisher=newsstand"
+        "title": "IBM's 9 am Meeting Takes An Unexpected Turn, 230 Employees Told Of Layoffs",
+        "content": "The meeting, during which employees were informed of their termination, lasted around 10 minutes.",
+        "image": "https://c.ndtvimg.com/2026-12/okluaz6t3_ibm-meeting-layoff_625x300_17_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 10:14:24 +0530",
+        "source_link": "https://www.ndtv.com/business-news/ibm-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs-12476086#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "India-EU Trade Deal: Here Are 6 Key Outcomes Of The Agreement",
-        "content": "The two sides said they look forward to the next India-EU Summit, scheduled to be held in 2027.",
-        "image": "https://c.ndtvimg.com/2026-12/7eflt12p9_indiaeu-fta_625x300_17_December_26.jpeg",
-        "published": "Thu, 17 Dec 2026 04:01:02 +0530",
-        "source_link": "https://www.ndtv.com/india-news/india-eu-trade-deal-here-are-6-key-outcomes-of-the-agreement-12475407#publisher=newsstand"
+        "title": "Vijay To Give Mahindra Scorpios To 123 Tamil Nadu MLAs Today Amid Opposition Uproar",
+        "content": "Vijay will distribute the vehicles to the MLAs at an official event at the Secretariat.",
+        "image": "https://c.ndtvimg.com/2026-05/1bc2u6tc_vijay-tvk_625x300_11_May_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 10:08:56 +0530",
+        "source_link": "https://www.ndtv.com/tamil-nadu-news/tamil-nadu-chief-minister-vijay-to-give-mahindra-scorpios-to-123-mlas-today-amid-opposition-uproar-12474044#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "\"India, US Building One Of Most Important Ties Of 21st Century\": Sergio Gor",
-        "content": "US Ambassador to India Sergio Gor praised India-US trade deal.",
-        "image": "https://c.ndtvimg.com/2026-09/csnkqhug_sergio-gor_625x300_02_September_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 03:02:38 +0530",
-        "source_link": "https://www.ndtv.com/world-news/us-ambassador-to-india-sergio-gor-praises-india-us-trade-deal-12475361#publisher=newsstand"
+        "title": "Iran Talks Stalled, Team Trump Ropes In India-Born 'Conman' For Negotiation",
+        "content": "Team Trump knew about Srivastava's reputation",
+        "image": "https://c.ndtvimg.com/2026-12/gyud3th0b_gaurav-srivastava_625x300_17_December_26.jpeg",
+        "published": "Thu, 17 Dec 2026 10:01:39 +0530",
+        "source_link": "https://www.ndtv.com/world-news/how-indian-origin-conman-became-team-trumps-key-advisor-in-iran-talks-12475885#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Israel Approves Advancement Of New Settlement Plans In Occupied West Bank",
-        "content": "Some 500,000 settlers live in the West Bank, home to 3 million Palestinians.",
-        "image": "https://c.ndtvimg.com/2026-12/o0dtxlmh7_west-bank_625x300_17_December_26.jpeg",
-        "published": "Thu, 17 Dec 2026 02:19:54 +0530",
-        "source_link": "https://www.ndtv.com/world-news/israel-approves-advancement-of-new-settlement-plans-in-occupied-west-bank-12475301#publisher=newsstand"
+        "title": "Australian Expert Arnold Dix Joins Rescue Operations At Bengal Coal Mine",
+        "content": "Nearly 40 workers are still feared trapped in the underground colliery.",
+        "image": "https://c.ndtvimg.com/2026-12/tfhxlqj84_arnold-dix-ians_625x300_17_December_26.jpeg",
+        "published": "Thu, 17 Dec 2026 09:48:36 +0530",
+        "source_link": "https://www.ndtv.com/india-news/australian-expert-arnold-dix-joins-rescue-operations-at-bengal-coal-mine-12474369#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Italy Bans Social Media Use For Children Under 13",
-        "content": "Independent accounts will only be permitted from age 15.",
-        "image": "https://c.ndtvimg.com/2026-07/tm53h99c_social-media-ban-for-children_625x300_21_July_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 01:54:14 +0530",
-        "source_link": "https://www.ndtv.com/world-news/italy-bans-social-media-use-for-children-under-13-12475181#publisher=newsstand"
+        "title": "Italy's Giorgia Meloni Turns EU-India Family Photo Into Selfie Session",
+        "content": "Italian PM Meloni recreated the famous selfie with PM Modi and other leaders.",
+        "image": "https://c.ndtvimg.com/2026-12/9wi8wqm00_giorgia-meloni-eu-leaders-selfie-afp_625x300_17_December_26.jpeg",
+        "published": "Thu, 17 Dec 2026 09:41:38 +0530",
+        "source_link": "https://www.ndtv.com/world-news/italys-giorgia-meloni-turns-eu-india-family-photo-into-selfie-session-12475332#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Nitish Kumar Never Played Caste Politics: Sanjay Jha On His \"Mandal Party\"",
-        "content": "\"Nitish Kumar worked for the whole of Bihar,\" Sanjay Jha said",
-        "image": "https://c.ndtvimg.com/2026-12/axf77vw7t_sanjay-jha_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 00:27:39 +0530",
-        "source_link": "https://www.ndtv.com/india-news/nitish-kumar-never-played-caste-politics-sanjay-jha-on-his-mandal-party-12475010#publisher=newsstand"
+        "title": "Bangladesh Army Chief On Singapore Visit Amid Sheikh Hasina's Return Buzz",
+        "content": "Bangladesh Army Chief is expected to return to Dhaka on December 26.",
+        "image": "https://c.ndtvimg.com/2026-12/fu58dg3pp_sheikh-hasina_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 09:33:29 +0530",
+        "source_link": "https://www.ndtv.com/world-news/bangladesh-army-chief-general-waqar-uz-zaman-on-singapore-visit-amid-sheikh-hasinas-return-buzz-12475948#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "7 Arrested In Madhya Pradesh For Assaulting Woman, Leaking Private Video",
-        "content": "A detailed investigation into the incident was underway, said police (Representational)",
-        "image": "https://c.ndtvimg.com/2024-05/qms8uhig_madhya-pradesh-police-generic-_625x300_19_May_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 00:21:16 +0530",
-        "source_link": "https://www.ndtv.com/india-news/woman-in-inter-faith-relation-assaulted-private-video-circulated-mosque-functionary-among-7-held-12474830#publisher=newsstand"
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 480 Points Lower, Bank Shares In Focus",
+        "content": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+        "image": "https://c.ndtvimg.com/2026-11/c0o3n5m_stock-market_625x300_14_November_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 09:16:44 +0530",
+        "source_link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-17-december-india-eu-deal-oil-price-12475714#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Rahul Gandhi Expresses Grief Over Murder of Punjab Congress District Chief, Says Will Meet Family",
-        "content": "One bullet had struck Kamal Kishore Sharma in the stomach during the attack.",
-        "image": "https://c.ndtvimg.com/2026-12/473lwc3l9_congress-leader-murder_625x300_16_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 00:21:06 +0530",
-        "source_link": "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand"
+        "title": "Italy's Meloni Praises India-EU Trade Deal, Calls It \"Ambitious Agreement\"",
+        "content": "Italian PM Meloni calls India-EU trade pact ambitious and unlocks vast economic potential.",
+        "image": "https://c.ndtvimg.com/2026-09/o2vgqs9s_giorgia-meloni_625x300_02_September_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 09:10:07 +0530",
+        "source_link": "https://www.ndtv.com/world-news/italian-pm-giorgia-meloni-praises-india-eu-trade-deal-calls-it-ambitious-agreement-12475579#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "'If One Country Wants Peace, It's Ukraine': Macron Hits Back At Trump",
-        "content": "The meeting came as Ukraine grapples with shortages of US-made Patriot missile interceptors.",
-        "image": "https://c.ndtvimg.com/2026-10/pi3c5fso_trump-macron-afp_625x300_21_October_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 00:20:14 +0530",
-        "source_link": "https://www.ndtv.com/world-news/if-one-country-wants-peace-its-ukraine-macron-hits-back-at-trump-12474941#publisher=newsstand"
+        "title": "\"What Seemed Impossible\": EU Chief Cites 'Ramayana' After Trade Deal With India",
+        "content": "India and the EU sign a historic free trade agreement to boost trade and cooperation.",
+        "image": "https://c.ndtvimg.com/2026-12/3urqgs88c_pm-modi-ursula-von-der-leyen-antonio-costa-reuters_625x300_17_December_26.jpeg",
+        "published": "Thu, 17 Dec 2026 09:08:27 +0530",
+        "source_link": "https://www.ndtv.com/world-news/what-seemed-impossible-eu-chief-cites-ramayana-after-trade-deal-with-india-12474367#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "3 Nepalese UN Peacekeepers In Syria Killed In Israeli Shelling, Indian Soldiers Safe",
-        "content": "The peacekeepers from UNDOF comprise soldiers from Nepal, India, Fiji and Uruguay",
-        "image": "https://c.ndtvimg.com/2026-12/gwm9th6n7_mount-hermon-afp_625x300_16_December_26.jpeg",
-        "published": "Thu, 17 Dec 2026 00:20:05 +0530",
-        "source_link": "https://www.ndtv.com/india-news/3-nepalese-un-peacekeepers-in-syria-killed-in-israeli-shelling-indian-soldiers-safe-12474877#publisher=newsstand"
+        "title": "OpenAI, Anthropic, Google, Meta, SpaceX Sued By 4 US States Over Safety Risks",
+        "content": "Prosecutors in four US states are suing American and Chinese tech giants.",
+        "image": "https://c.ndtvimg.com/2026-12/qmscuentk_tech-ceos_625x300_17_December_26.jpeg",
+        "published": "Thu, 17 Dec 2026 07:50:11 +0530",
+        "source_link": "https://www.ndtv.com/world-news/openai-anthropic-google-meta-spacex-sued-by-4-us-states-over-safety-risks-12475689#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "October 7 Survivor Wins Nearly $5 Million Lottery, Vows To 'Do Good'",
-        "content": "The man went to the lottery headquarters in Tel Aviv to claim his winnings.",
-        "image": "https://c.ndtvimg.com/2024-10/fn76h6n8_october-7-hamas-attack-afp-_625x300_07_October_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Thu, 17 Dec 2026 00:07:51 +0530",
-        "source_link": "https://www.ndtv.com/world-news/october-7-survivor-wins-nearly-5-million-lottery-vows-to-do-good-12474977#publisher=newsstand"
+        "title": "EVs, Women Buyers, Rural Demand: Five Auto Retail Trends To Watch In 2027",
+        "content": "Buyers want more information, transparent pricing and greater convenience.",
+        "image": "https://c.ndtvimg.com/2026-12/hxsqg27xa_car-buying_625x300_17_December_26.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Thu, 17 Dec 2026 07:39:01 +0530",
+        "source_link": "https://www.ndtv.com/business-news/evs-women-buyers-rural-demand-five-auto-retail-trends-to-watch-in-2027-12475672#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Stolen tractors, Nvidia chips worth $200m and one-week chase: Two Indians arrested",
+        "title": "Explained: Why India-EU FTA is being called the ‘mother of all trade deals’",
+        "content": "The India-EU FTA will provide tariff concessions on 99% of Indian exports to the EU and more than 96% of EU shipments to India. What makes the India-EU trade deal significant? The India-EU free trade agreement is being described as the “mother of all trade deals” because it brings together two of the world’s largest economies.",
+        "image": "https://static.toiimg.com/photo/msid-136808724,imgsize-554482.cms",
+        "published": "Thu, 17 Dec 2026 09:57:53 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/india-business/explained-why-india-eu-fta-is-being-called-the-mother-of-all-trade-deals/articleshow/136807259.cms"
+    },
+    {
+        "category": "India",
+        "title": "Bengal coal mine blast: 15 more bodies found, toll rises to 33",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136799424,imgsize-88026.cms",
-        "published": "Wed, 16 Dec 2026 23:07:37 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/us/stolen-tractors-nvidia-chips-worth-200-million-and-one-week-chase-two-indians-arrested-by-fbi/articleshow/136799363.cms"
+        "image": "https://static.toiimg.com/photo/msid-136809279,imgsize-169896.cms",
+        "published": "Thu, 17 Dec 2026 09:54:08 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-8-teams-part-of-rescue-ops-on-day-5-toll-rises-to-33-key-developments/articleshow/136808705.cms"
     },
     {
         "category": "India",
-        "title": "Rahul: Resistance is taking off and we will encourage this",
+        "title": "'Terrible for Republicans': Trump vetoes Epstein files Bill minutes before deadline",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136805029,imgsize-31000.cms",
-        "published": "Thu, 17 Dec 2026 03:41:04 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/rahul-resistance-is-taking-off-and-we-will-encourage-this/articleshow/136804534.cms"
+        "image": "https://static.toiimg.com/photo/msid-136809839,imgsize-821256.cms",
+        "published": "Thu, 17 Dec 2026 10:28:38 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/us/terrible-for-republicans-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms"
     },
     {
         "category": "India",
-        "title": "IBM layoffs: Company cuts 230 jobs; employees claim notified on 9 AM Teams meeting",
-        "content": "IBM laid off 230 employees in Costa Rica, affecting its Workforce Management and Global Administration units, local media reported. Around 150 positions were cut in Workforce Management and 80 in Global Administration, while IBM confirmed the reductions. Employees received termination notices in a mandatory Teams meeting at 9 am, which reportedly lasted about ten minutes.",
-        "image": "https://static.toiimg.com/photo/msid-136788177,imgsize-61538.cms",
-        "published": "Wed, 16 Dec 2026 16:38:25 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/technology/tech-news/ibm-layoffs-company-reportedly-cuts-230-jobs-across-two-business-units-employees-claim-notified-via-9-am-teams-meeting/articleshow/136788100.cms"
+        "title": "Claimed to get Trump better deal: How Indian-origin 'conman' entered Iran talks",
+        "content": "Gaurav Srivastava has reportedly become an unofficial conduit in Washington’s contacts with Tehran since September, discussing Iran with Steve Witkoff and Jared Kushner while reaching out to Mohammad Bagher Ghalibaf. His access allegedly followed introductions to Treasury officials, despite no public diplomatic mandate. The role complicated Qatar, Pakistan and the UAE’s efforts to broker an interim understanding, while disputed intelligence claims and FBI informant records have prompted credibility questions.",
+        "image": "https://static.toiimg.com/photo/msid-136807836,imgsize-77000.cms",
+        "published": "Thu, 17 Dec 2026 08:34:38 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/us/indian-origin-conman-gaurav-srivastava-used-us-treasury-department-links-to-join-iran-peace-talks-report/articleshow/136807599.cms"
     },
     {
         "category": "India",
-        "title": "Why is India-EU FTA important for India? 25 FAQs answered",
-        "content": "India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below is a list of 25 FAQs:",
-        "image": "https://static.toiimg.com/photo/msid-136798356,imgsize-653711.cms",
-        "published": "Wed, 16 Dec 2026 22:42:50 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-signed-why-is-mother-of-all-trade-deals-important-for-india-25-faqs-answered/articleshow/136798106.cms"
+        "title": "US brings new foreign degree rules for H-1B and green card applicants; things to know",
+        "content": "The Department of Labor has moved foreign degree equivalency declarations from prevailing wage applications to later PERM filings. Employers should list required US degrees on ETA-9141, while confirming acceptance of equivalent foreign qualifications on ETA-9089. Those retaining old wording may receive requests for information and must respond promptly to avoid restarting applications. The change follows higher prevailing wage benchmarks introduced for temporary work visas and certain employment-based green-card applicants.",
+        "image": "https://static.toiimg.com/photo/msid-136809567,imgsize-77651.cms",
+        "published": "Thu, 17 Dec 2026 10:13:02 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/technology/tech-news/after-raising-minimum-salary-for-h-1b-visa-employees-department-of-labour-moves-foreign-degree-declaration-to-perm-filing-stage-heres-what-it-means/articleshow/136809540.cms"
     },
     {
         "category": "India",
-        "title": "Canadian mum sought CA$35k child support deal; wins CA$41,457 and extra costs",
-        "content": "A British Columbia court ordered Ketterer to pay Altena double costs after he rejected her C$35,000 offer in a retroactive child-support dispute. She sought payments after years of guideline underpayment. The judge awarded C$41,457 for support from January 2021 through March 2026, below her claim, but found her offer reasonable and likely to resolve matters before the hearing.",
-        "image": "https://static.toiimg.com/photo/msid-136751636,imgsize-1505521.cms",
-        "published": "Thu, 17 Dec 2026 04:00:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-mother-offered-to-settle-her-child-support-claim-for-c35000-but-the-father-did-not-accept-she-won-c41457-in-may-and-a-judge-has-now-awarded-double-tariff-costs-for-later-stages-of-the-case/articleshow/136751542.cms"
+        "title": "Punjab Police constable kills wife, her male friend with AK-47 in Ludhiana",
+        "content": "Ludhiana police constable Harish Kumar allegedly shot his wife Manisha and her male friend Amanpreet Singh with an AK-47 rifle. He completed duty Wednesday night and took his government-issued rifle to his quarter inside the police lines complex. At about 1am, he allegedly found the pair there and opened fire, killing both victims at the scene.",
+        "image": "https://static.toiimg.com/photo/msid-136809891,imgsize-142414.cms",
+        "published": "Thu, 17 Dec 2026 10:31:49 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/city/ludhiana/punjab-police-constable-kills-wife-her-male-friend-with-ak-47-at-ludhiana-police-lines-quarters/articleshow/136809761.cms"
     },
     {
         "category": "India",
-        "title": "‘No objection to CBI probe’: Bengal CM on Asansol mine disaster; PM announces ex-gratia",
-        "content": "Families of victims will receive compensation, while patients will get state aid and Coal India will cover treatment. Eighteen bodies have been recovered from Chinakuri mine, where rescue teams continue searching for workers. The Army, disaster agencies, police units and Coal India teams are working alongside personnel from Singareni Collieries. Gases, explosions and collapses have slowed rescue efforts, after five workers became ill during operations.",
-        "image": "https://static.toiimg.com/photo/msid-136795438,imgsize-1602525.cms",
-        "published": "Wed, 16 Dec 2026 20:32:08 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/no-objection-to-cbi-probe-bengal-cm-on-asansol-mine-disaster-pm-announces-ex-gratia/articleshow/136795064.cms"
+        "title": "Vande Bharat sleeper rollout to expand in 2027 as occupancy touches 112%",
+        "content": "Vande Bharat sleeper trains currently run on three routes: Guwahati-Howrah, Delhi-Varanasi, and Bengaluru-Mumbai. These trains have high occupancy rates despite higher fares, indicating demand for premium train travel on important and high-density routes. The Vande Bharat sleeper train version currently in service is a 16 coach one. The train can attain speeds of up to 180 kmph.",
+        "image": "https://static.toiimg.com/photo/msid-136781447,imgsize-687105.cms",
+        "published": "Thu, 17 Dec 2026 09:01:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-sleeper-trains-set-for-a-bigger-2027-rollout-as-indian-railways-has-rolled-out-the-seventh-and-eighth-rakes-for-testing-five-more-rakes-from-beml-are-expected-to-be-rolled-out-in-the-first-half-of-2027-as-occupancy-on-current-ones-hits-112/articleshow/136781133.cms"
     },
     {
         "category": "India",
-        "title": "‘Bring perpetrators to justice’: India calls for probe into attack on UN peacekeepers in Syria",
+        "title": "Fog envelops large parts of India; visibility drops, several flights cancelled",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136797707,imgsize-174877.cms",
-        "published": "Wed, 16 Dec 2026 21:59:52 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/two-killed-as-israeli-artillery-shell-hits-un-facility-in-syria/articleshow/136797561.cms"
+        "image": "https://static.toiimg.com/photo/msid-136809079,imgsize-20276.cms",
+        "published": "Thu, 17 Dec 2026 09:41:59 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/fog-envelops-large-parts-of-india-visibility-drops-several-flights-cancelled/articleshow/136808962.cms"
     },
     {
         "category": "India",
-        "title": "US court issues summonses to Modi, Shah in SFJ-backed civil suit",
+        "title": "'Don't forget 1984': Bishnoi gang claims Mohali Congress chief's killing",
+        "content": "Associates of Bishnoi claimed responsibility for Kamal Kishore Sharma’s killing outside Punjab Congress Bhawan in Chandigarh. Their social media post alleged Sharma interfered with their work and ignored two warnings, and threatened others. It also urged Punjab residents to boycott Congress over the 1984 events. Police said the attackers arrived by car, fired, and fled. Congress leaders alleged authorities knew Sharma was being followed but failed to protect him.",
+        "image": "https://static.toiimg.com/photo/msid-136809499,imgsize-104802.cms",
+        "published": "Thu, 17 Dec 2026 08:09:15 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/dont-forget-1984-bishnoi-gang-claims-responsibility-for-killing-mohali-congress-chief-says-he-was-warned-twice/articleshow/136807255.cms"
+    },
+    {
+        "category": "India",
+        "title": "At Defence HQ Conclave: Why domestic defence supply chains are critical for India",
+        "content": "Wars in Ukraine and West Asia have highlighted the need for defence supply chains that withstand prolonged conflict. India is expanding indigenisation beyond platforms to secure components, ammunition, semiconductors, software, and production capacity during disruptions. Studies of Ukraine and West Asia report shortages, production delays, and battlefield demand for systems that can be changed. India reported defence production of Rs 1.",
+        "image": "https://static.toiimg.com/photo/msid-136809825,imgsize-204923.cms",
+        "published": "Thu, 17 Dec 2026 10:27:29 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/defence/news/at-defence-hq-conclave-why-domestic-defence-supply-chains-are-critical-for-india/articleshow/136809799.cms"
+    },
+    {
+        "category": "India",
+        "title": "Australian father wins back 2 properties and A$4.79m in debt rights in dispute",
+        "content": "John Cantali won a court ruling restoring property and debt rights transferred to a trust controlled by his son. The court found Joseph had exercised undue influence and concealed his control. It ordered the return of two debts worth A$4.79 million and properties in Kings Park and Gladesville, alongside repayments, trust accounts, share-register changes and an independent review of accounts and tax returns.",
+        "image": "https://static.toiimg.com/photo/msid-136778418,imgsize-1439451.cms",
+        "published": "Thu, 17 Dec 2026 10:05:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-built-a-property-and-business-portfolio-worth-more-than-a30-million-a-family-dispute-has-now-led-a-judge-to-order-the-return-of-two-properties-and-a4-79-million-in-debt-rights-to-the-father/articleshow/136778390.cms"
+    },
+    {
+        "category": "India",
+        "title": "New dinosaur with unusually short arms sheds light on evolution of modern birds",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136805108,imgsize-1917515.cms",
-        "published": "Thu, 17 Dec 2026 03:56:12 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/us-court-issues-summonses-to-modi-shah-in-sfj-backed-civil-suit/articleshow/136805091.cms"
+        "image": "https://static.toiimg.com/photo/msid-136782171,imgsize-1847290.cms",
+        "published": "Thu, 17 Dec 2026 10:00:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/science/archaeology/scientists-discover-a-new-dinosaur-species-closely-related-to-modern-birds-with-unusually-short-arms-analysis-of-247-dinosaurs-reveals-evolution-took-a-far-more-complicated-path-than-previously-thought/articleshow/136781982.cms"
     },
     {
         "category": "India",
-        "title": "NJ couple won $50k for Christmas display; now have 75 animated figures at home",
-        "content": "A New Jersey couple who won $50,000 on ABC'sThe Great Christmas Light Fightin 2024 have expanded their Frostland Village Christmas display. Their Pitman home now features a Dickens-inspired front yard and a newly opened North Pole-themed backyard, with around 75 animated figures across the property.",
-        "image": "https://static.toiimg.com/photo/msid-136785094,imgsize-142662.cms",
-        "published": "Thu, 17 Dec 2026 03:55:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-couple-started-a-small-christmas-display-outside-their-home-in-2018-and-eventually-won-50000-on-a-television-show-they-have-now-expanded-into-their-backyard-with-around-75-animated-figures-across-the-property/articleshow/136782146.cms"
+        "title": "Keralam CPI(M) leader Mohamed Riyas questions Islamophobia charge against critics of IUML, Jamaat",
+        "content": "Riyas said attempts were being made to portray CPI(M) Politbureau member A. Vijayaraghavan as an Islamophobe. He said the party had resisted attacks on people wearing skullcaps, including children, when Sangh Parivar activists ‘targeted them’",
+        "image": "https://th-i.thgim.com/public/news/national/kerala/mme1sh/article71825717.ece/alternates/LANDSCAPE_1200/IMG_0394.JPG%201.jpeg",
+        "published": "Thu, 17 Dec 2026 10:47:24 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/keralam-cpim-leader-mohamed-riyas-questions-islamophobia-charge-against-critics-of-iuml-jamaat/article71825729.ece"
     },
     {
         "category": "India",
-        "title": "Iowa restores 277-acre wildlife area damaged by coal mining for nearly $4m",
-        "content": "Iowa’s 277-acre Pella Wildlife Area has reopened after years of restoration transformed former coal-mining land. Decades-old damage had left poor soils, unstable slopes and degraded ponds. Crews removed invasive plants, improved soil conditions, reduced erosion and began restoring wetlands. About 165 acres are slated for native prairie, while cover crops protect the ground before winter seeding. Managed by IDALS with federal funding, the project strengthens habitat and supports recreation.",
-        "image": "https://static.toiimg.com/photo/msid-136794091,imgsize-272532.cms",
-        "published": "Thu, 17 Dec 2026 03:50:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/science/nature/coal-mining-left-a-stretch-of-land-in-iowa-with-dangerous-slopes-and-poor-quality-ponds-a-nearly-4-million-reclamation-project-has-reshaped-the-terrain-restored-wetlands-and-reopened-the-277-acre-wildlife-area/articleshow/136788527.cms"
+        "title": "2027 Uttar Pradesh Assembly polls: BSP releases second list of 25 candidates",
+        "content": "Among the prominent names in the second list are Rohit Singh Rana from Behat and Anil Kumar Gautam from the reserved Ramnagar Maniharan seat in Saharanpur district",
+        "image": "https://th-i.thgim.com/public/incoming/53dkgt/article71825742.ece/alternates/LANDSCAPE_1200/PTI11_05_2026_000073B.jpg",
+        "published": "Thu, 17 Dec 2026 10:41:13 +0530",
+        "source_link": "https://www.thehindu.com/news/national/uttar-pradesh/2027-uttar-pradesh-assembly-polls-bsp-releases-second-list-of-25-candidates/article71825726.ece"
     },
     {
         "category": "India",
-        "title": "How Priscilla Chan's school joined efforts by world's richest to enter US classrooms",
-        "content": "After nearly a decade, the East Palo Alto school founded by Mark Zuckerberg and Priscilla Chan has closed. Its model combined classroom instruction with dental care, developmental screenings and parent coaching. Although the Chan Zuckerberg Initiative contributed over $125 million, trustees voted to shut the school as funding ended. Below-benchmark literacy, leadership turnover and operational challenges hindered expansion; CZI set aside $50 million to help families transition.",
-        "image": "https://static.toiimg.com/photo/msid-136776870,imgsize-52960.cms",
-        "published": "Wed, 16 Dec 2026 09:10:25 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/technology/tech-news/in-2016-mark-zuckerbergs-wife-priscilla-chan-founded-a-school-that-joined-a-list-of-efforts-by-americas-richest-dating-back-to-andrew-carnegie-to-enter-american-classrooms/articleshow/136776843.cms"
+        "title": "Bengal mine explosion LIVE: Mine manager Rakesh Garai arrested; PM announces ex-gratia of ₹2 lakh for kin of deceased, ₹50,000 for injured",
+        "content": "17 bodies have been rescued so far, with the death toll reaching 18, and about 40 mine workers remain missing",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Thu, 17 Dec 2026 10:31:48 +0530",
+        "source_link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
     },
     {
         "category": "India",
-        "title": "Shilpa Shetty on why parents should not make relationship decisions for children",
-        "content": "Shilpa Shetty says parents should offer relationship guidance while respecting their children’s right to choose. Their experience matters, but controlling romantic decisions may backfire. Parents should step in if a relationship seems toxic or a partner raises serious concerns. Otherwise, young people may later blame them for choices made on their behalf. Gen Z’s wider exposure, she added, can bring clarity to both generations.",
-        "image": "https://static.toiimg.com/photo/msid-136781855,imgsize-1131143.cms",
-        "published": "Thu, 17 Dec 2026 03:45:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/children-will-never-forgive-their-parents-shilpa-shetty-says-parents-should-not-make-relationship-decisions-for-their-children-explains-when-they-should-step-in/articleshow/136781716.cms"
+        "title": "Bengal coal mine explosion: Chinakuri mine manager arrested; search on for four other accused",
+        "content": "The third arrest in the case come days after police apprehended two other employees of the private mining company; death toll at 18",
+        "image": "https://th-i.thgim.com/public/incoming/lgsy2r/article71825665.ece/alternates/LANDSCAPE_1200/iStock-1323017775%201.jpg",
+        "published": "Thu, 17 Dec 2026 10:25:08 +0530",
+        "source_link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-mine-blast-mine-manager-arrested-fir-employees/article71825606.ece"
     },
     {
         "category": "India",
-        "title": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
-        "content": "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process",
-        "image": "https://th-i.thgim.com/public/news/cities/Delhi/sn1wyd/article71824517.ece/alternates/LANDSCAPE_1200/16_BM_BJP.jpg",
-        "published": "Thu, 17 Dec 2026 04:13:58 +0530",
-        "source_link": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece"
+        "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
+        "content": "Searches underway at office of Reporter Broadcasting Company Private Limited in Kalamassery, ancestral house of Augustine brothers in Wayanad, residences of former Sports Minister Abdurahiman and former State Sports Council president U. Sharaf Ali, among other places",
+        "image": "https://th-i.thgim.com/public/news/national/kerala/xys178/article71825676.ece/alternates/LANDSCAPE_1200/Anto%20Augustine.jpg",
+        "published": "Thu, 17 Dec 2026 10:21:21 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece"
+    },
+    {
+        "category": "India",
+        "title": "Congress raises concerns over India-European Union Free Trade Agreement",
+        "content": "In January, the Congress had expressed concerns, including the Modi government's “failure\" to secure an exemption for India's aluminium and steel-makers from the Carbon Border Adjustment Mechanism and tariff reduction or relief on the bloc's exports to India",
+        "image": "https://th-i.thgim.com/public/incoming/9332n8/article71825673.ece/alternates/LANDSCAPE_1200/CONGRESS%20JAIRAM%20PC%20DPCC%2017.JPG",
+        "published": "Thu, 17 Dec 2026 10:18:09 +0530",
+        "source_link": "https://www.thehindu.com/news/national/congress-raises-concerns-over-india-european-union-free-trade-agreement/article71825660.ece"
+    },
+    {
+        "category": "India",
+        "title": "Dry spell of sporting ties ends as Bangladesh cricketers set to return to IPL",
+        "content": "Four Bangladesh cricketers — Taskin Ahmed, Nahid Rana, Hasan Mahmud and Shamim Hossein — were added to the IPL 2027 auction shortlist",
+        "image": "https://th-i.thgim.com/public/incoming/jrhd6q/article71824480.ece/alternates/LANDSCAPE_1200/Bangladesh_Australia_Cricket_131_9.jpg",
+        "published": "Thu, 17 Dec 2026 10:07:21 +0530",
+        "source_link": "https://www.thehindu.com/news/national/dry-spell-of-sporting-ties-ends-as-bangladesh-cricketers-set-to-return-to-ipl/article71824457.ece"
+    },
+    {
+        "category": "India",
+        "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief",
+        "content": "On January 5, a Bench of Justices Aravind Kumar and P.B. Varale refused bail to Mr. Khalid and Mr. Imam, holding that their roles stood on a “qualitatively different footing” from those of the co-accused who were granted bail",
+        "image": "https://th-i.thgim.com/public/incoming/3cibuy/article71490807.ece/alternates/LANDSCAPE_1200/PTI05_22_2026_000097B.jpg",
+        "published": "Thu, 17 Dec 2026 10:03:51 +0530",
+        "source_link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece"
+    },
+    {
+        "category": "India",
+        "title": "Karnataka committed to strengthening minority residential schools, says KKRDB chairperson",
+        "content": "The government of Karnataka is accord­ing high priority to the development of minority educational institutions and hostels, according to Raichur Rural MLA",
+        "image": "https://th-i.thgim.com/public/incoming/s5obxn/article71825638.ece/alternates/LANDSCAPE_1200/YDRKN_16_12_2026_17_14_20_3_IMG_20261216_WA0080.JPG",
+        "published": "Thu, 17 Dec 2026 10:03:23 +0530",
+        "source_link": "https://www.thehindu.com/news/national/karnataka/karnataka-committed-to-strengthening-minority-residential-schools-says-kkrdb-chairperson/article71822794.ece"
+    },
+    {
+        "category": "India",
+        "title": "Two Kashmiri migrants, another displaced from PoK among those nominated to J&K Assembly",
+        "content": "Nominated member Rechata Tikko is a Kashmiri migrant living in Jammu after her mother was abducted and killed by militants in 1990 in Bandipora",
+        "image": "https://th-i.thgim.com/public/incoming/rc79q6/article71824512.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-17%20012246.jpg",
+        "published": "Thu, 17 Dec 2026 10:00:07 +0530",
+        "source_link": "https://www.thehindu.com/news/national/jammu-and-kashmir/4-militancy-victims-one-partitionsufferer-nominated-to-jk-assembly/article71823319.ece"
     },
     {
         "category": "India",
         "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
         "content": "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years",
-        "image": "https://th-i.thgim.com/public/incoming/yijkwr/article71824525.ece/alternates/LANDSCAPE_1200/iStock-2227560688.jpg",
-        "published": "Thu, 17 Dec 2026 04:12:42 +0530",
+        "image": "https://th-i.thgim.com/public/incoming/et4dzo/article71825632.ece/alternates/LANDSCAPE_1200/De-addiction-ceGAKF6HUH7.3.jpg.jpg",
+        "published": "Thu, 17 Dec 2026 09:59:51 +0530",
         "source_link": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece"
-    },
-    {
-        "category": "India",
-        "title": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-        "content": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Thu, 17 Dec 2026 04:09:31 +0530",
-        "source_link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
-    },
-    {
-        "category": "India",
-        "title": "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
-        "content": "",
-        "image": "https://th-i.thgim.com/public/incoming/eg2pld/article71824678.ece/alternates/LANDSCAPE_1200/_DSC2142.JPG",
-        "published": "Thu, 17 Dec 2026 04:00:51 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece"
-    },
-    {
-        "category": "India",
-        "title": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
-        "content": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
-        "image": "https://th-i.thgim.com/public/incoming/7c4qge/article71824677.ece/alternates/LANDSCAPE_1200/_DSC2474.JPG",
-        "published": "Thu, 17 Dec 2026 03:57:37 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece"
-    },
-    {
-        "category": "India",
-        "title": "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
-        "content": "Vasudha Prakash was speaking at a fireside chat on ‘Beyond the classroom: empowering every child, enabling every dream’, at The Hindu Sustainability Dialogues 2026",
-        "image": "https://th-i.thgim.com/public/incoming/45a3k5/article71824676.ece/alternates/LANDSCAPE_1200/_DSC2300%20copy.jpg",
-        "published": "Thu, 17 Dec 2026 03:53:16 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece"
-    },
-    {
-        "category": "India",
-        "title": "Mere enrollment doesn’t ensure true inclusion in education, systemic overhaul necessary: Panel",
-        "content": "Experts call for a systemic redesign of country’s education system, arguing that traditional one-size-fits-all models fail to accommodate diverse learning capabilities",
-        "image": "https://th-i.thgim.com/public/incoming/65st1y/article71824674.ece/alternates/LANDSCAPE_1200/_DSC2377%20copy.jpg",
-        "published": "Thu, 17 Dec 2026 03:44:35 +0530",
-        "source_link": "https://www.thehindu.com/news/national/tamil-nadu/mere-enrollment-doesnt-ensure-true-inclusion-in-education-systemic-overhaul-necessary-panel/article71823125.ece"
-    },
-    {
-        "category": "India",
-        "title": "BMC achieves success in ‘Anvekshan‘ AI Pilot to fix sanitation staff attendance",
-        "content": "Pilot experiment of ‘Anvekshan‘, an indigenous Artificial Intelligence (AI) based system for Human Recognition and QR Code attendance, was implemented for the first time this year.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Thu, 17 Dec 2026 03:38:48 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/mumbai/bmc-achieves-success-in-anvekshan-ai-pilot-to-fix-sanitation-staff-attendance/article71824671.ece"
     },
     {
         "category": "India",
         "title": "Hotels need separate copyright licence to play music on cable TV in rooms, SC says",
         "content": "A Bench of Justices K.V. Viswanathan and Arun Palli upheld an order of the Calcutta High Court restraining a Siliguri hotel from making available to its guests, without a licence, the works of the Indian Performing Right Society",
         "image": "https://th-i.thgim.com/public/incoming/6ufiqp/article71824669.ece/alternates/LANDSCAPE_1200/Nearby1--6-_GH4GSVGTIG0N.3.jpg.jpg",
-        "published": "Thu, 17 Dec 2026 03:27:23 +0530",
+        "published": "Thu, 17 Dec 2026 09:57:54 +0530",
         "source_link": "https://www.thehindu.com/news/national/hotels-need-separate-copyright-licence-to-play-music-on-cable-tv-in-rooms-sc-says/article71824668.ece"
     },
     {
         "category": "India",
-        "title": "Bengal mine explosion HIGHLIGHTS: 18 dead; 60-61 believed to be inside during blast; PM Modi announces ₹2 lakh ex-gratia",
-        "content": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Thu, 17 Dec 2026 02:37:30 +0530",
-        "source_link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+        "title": "Why India-EU mega FTA has Pakistan, Bangladesh spooked",
+        "content": "Why IndiaEU mega FTA has Pakistan Bangladesh spooked",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pm-narendra-modi-with-president-of-the-european-council--antonio-luis-santos-da-costa-l-and-presid-163101204-16x9_0.jpg?VersionId=GBrDppqiy5R4S6GtH1snGXqOZ2OVyX8t",
+        "published": "Thu, 17 Dec 2026 06:30:00 +0530",
+        "source_link": "https://www.indiatoday.in/world/story/india-eu-fta-signed-pakistan-bangladesh-textile-garment-exports-competition-itspc-3062341-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "“Not to be disheartened, discouraged; resolve all differences through dialogue,” Tej Pratap to Tejashwi Yadav",
-        "content": "Tej Pratap Yadav wrote a long social media post to his younger brother after Bihar Congress leaders passed a resolution to end ties with Rashtriya Janata Dal in Bihar",
-        "image": "https://th-i.thgim.com/public/incoming/r2s7dl/article71823428.ece/alternates/LANDSCAPE_1200/PTI01_13_2026_000446B.jpg",
-        "published": "Thu, 17 Dec 2026 01:53:15 +0530",
-        "source_link": "https://www.thehindu.com/news/national/bihar/not-to-be-disheartened-discouraged-resolve-all-differences-through-dialogue-tej-pratap-to-tejashwi-yadav/article71822659.ece"
+        "title": "Indian-origin investor shoots wife, daughter, then kills self at California home",
+        "content": "Indianorigin investor shoots wife daughter then kills self at California home",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/from-left-teen-daughter-keiyona-deb--father-sandip-deb--his-sandhya-rao-and-elder-daughter-krithika-171601154-16x9_0.png?VersionId=UVX4rM5HDKDaWB2aii6TQ38VOxCje80.",
+        "published": "Thu, 17 Dec 2026 07:46:59 +0530",
+        "source_link": "https://www.indiatoday.in/world/indians-abroad/story/california-los-altos-indian-origin-father-kills-wife-daughter-murder-suicide-pre-foreclosure-3062903-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "Passport authority flags discrepancies in Saurav Das’ birth details, defends proceedings in Delhi HC",
-        "content": "The response, filed by Regional Passport Officer, Chennai, through advocate Ashish Dixit, pointed to other alleged discrepancies in Mr. Das’ personal details, including variations in the spelling of his name and that of his father",
-        "image": "https://th-i.thgim.com/public/incoming/t71i10/article71745263.ece/alternates/LANDSCAPE_1200/2026-11-24T114641Z_146387629_RC2AUOAHJ80P_RTRMADP_3_INDIA-POLITICS.JPG",
-        "published": "Thu, 17 Dec 2026 01:46:15 +0530",
-        "source_link": "https://www.thehindu.com/news/national/ex-facie-contradiction-in-information-on-cjp-leader-saurav-das-place-of-birth-passport-office-to-delhi-hc/article71822254.ece"
+        "title": "Marco Jansen quits IPL, but Cricket South Africa blocks Pakistan Super League move",
+        "content": "Marco Jansen quits IPL but Cricket South Africa blocks Pakistan Super League move",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/marco-jansen-304357963-16x9_0.jpg?VersionId=Nd8hAch9QNJC.nK4hfnN2mcfuKNV2PAK",
+        "published": "Thu, 17 Dec 2026 08:39:16 +0530",
+        "source_link": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-exit-pakistan-super-league-move-blocked-cricket-south-africa-3062944-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "PM Modi in Brussels, India, EU sign 'mother of all trade deals'",
-        "content": "PM Modi in Brussels India EU sign mother of all trade deals",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pm-modi-signs-mother-of-all-trade-deals-with-eu-in-brussels-16130362-16x9_0.png?VersionId=d_gcvH4s51_rTJzxoQ8CRYT0oqQ3Flzd",
-        "published": "Wed, 16 Dec 2026 20:40:34 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/pm-modi-in-brussels-india-eu-sign-mother-of-all-trade-deals-3062742-2026-12-16?utm_source=rss"
+        "title": "Trump vetoes Epstein files release bill just before it was set to become law",
+        "content": "Trump vetoes Epstein files release bill just before it was set to become law",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/judge-dismisses-trump-suit-against-wsj-over-epstein-story--allows-refile-133318664-16x9_0.png?VersionId=MxpganULJofpWKlZOgRM5YfMHbdNnonn",
+        "published": "Thu, 17 Dec 2026 10:21:06 +0530",
+        "source_link": "https://www.indiatoday.in/world/us-news/story/donald-trump-vetoes-epstein-files-bill-that-wouldve-forced-release-of-more-records-ahead-of-midnight-deadline-3062999-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "Zero duty on 90.7% of India's exports, cheaper wines: 10 big takeaways from EU FTA",
-        "content": "Zero duty on  of Indias exports cheaper wines  big takeaways from EU FTA",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/modi--eu--india-eu-trade-deal-160556368-16x9_0.jpeg?VersionId=pFgyLtAZzIxYhdYr0OZ2mo8VWFar3KX6",
-        "published": "Thu, 17 Dec 2026 03:43:16 +0530",
-        "source_link": "https://www.indiatoday.in/business/story/ten-big-takeaways-from-india-eu-free-trade-deal-zero-duty-on-90-percent-of-india-exports-cheaper-wines-3062886-2026-12-17?utm_source=rss"
+        "title": "Mayawati's BSP names 25 more candidates for 2027 UP Assembly polls",
+        "content": "Mayawatis BSP names  more candidates for  UP Assembly polls",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mayawati-11502921-16x9_0.jpg?VersionId=Qpkd0W2wffTh6ubRJz0_Hj9L1uTDObag",
+        "published": "Thu, 17 Dec 2026 10:35:20 +0530",
+        "source_link": "https://www.indiatoday.in/elections/assembly/story/bsp-candidate-list-2027-25-more-nominees-uttar-pradesh-assembly-polls-ptag-3063000-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "A bridge through the ocean: EU chief invokes Ramayana's Ram Setu to hail India ties",
-        "content": "A bridge through the ocean EU chief invokes Ramayanas Ram Setu to hail India ties",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ramayana-bridge-reference-as-eu-chief-calls-india-europe-fta-mother-of-all-deals-164427286-16x9_0.png?VersionId=g1CClz.UZJMJjyBfoQGFRM8PDPGu5FIJ",
-        "published": "Wed, 16 Dec 2026 21:15:00 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/india-eu-trade-deal-ursula-von-der-leyen-ramayana-bridge-3062764-2026-12-16?utm_source=rss"
+        "title": "Avengers: Doomsday review: Marvel's colossal crossover feels curiously empty",
+        "content": "Avengers Doomsday review Marvels colossal crossover feels curiously empty",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/avengers-doomsday-review-171209699-16x9_0.jpg?VersionId=Grm2bKcDM.23rtEfa.fvGRNn_sH0wq2U",
+        "published": "Thu, 17 Dec 2026 10:00:00 +0530",
+        "source_link": "https://www.indiatoday.in/movies/reviews/story/avengers-doomsday-review-marvel-crossover-feels-emotionally-hollow-3062962-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "FAQs on India-EU FTA: What India gains, what stays protected and why it matters",
-        "content": "FAQs on IndiaEU FTA What India gains what stays protected and why it matters",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/faqs-on-india-eu-fta-what-india-gains--what-stays-protected-and-why-it-matters-163104290-16x9_0.png?VersionId=J8oFNx1vk56e_zX8CAcPW_uUF_Xe.vbe",
-        "published": "Wed, 16 Dec 2026 23:01:39 +0530",
-        "source_link": "https://www.indiatoday.in/business/story/india-eu-fta-duty-free-indian-exports-sensitive-sectors-protected-faq-3062813-2026-12-16?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "Dalit vote, NRI factor: Why Congress is eyeing Doaba region ahead of 2027 polls",
-        "content": "Dalit vote NRI factor Why Congress is eyeing Doaba region ahead of  polls",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/rahul-gandhi-163602938-16x9_0.jpg?VersionId=TaYL4X0YhDbZFIc0tAUYwgpWDpGQ1ek8",
-        "published": "Wed, 16 Dec 2026 16:27:52 +0530",
-        "source_link": "https://www.indiatoday.in/elections/assembly/story/punjab-assembly-elections-2027-rahul-gandhi-congress-doaba-phagwara-rally-3062467-2026-12-16?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "Belgian PM keeps promise, delivers chocolate replica of India Gate to PM Modi",
-        "content": "Belgian PM keeps promise delivers chocolate replica of India Gate to PM Modi",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pm-modi-receives-sweet-diplomatic-gift-as-chocolate-india-gate-arrives-in-brussels-165042779-16x9_0.png?VersionId=U1T4wCOiCu8bIeBLUMpO6PnHks__Lagn",
-        "published": "Thu, 17 Dec 2026 03:30:57 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/chocolate-india-gate-delivered-pm-modi-bart-de-wever-brussels-belgium-3062885-2026-12-17?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "New Jammu-Srinagar Vande Bharat starts today. Your Kashmir holiday is sorted",
-        "content": "New JammuSrinagar Vande Bharat starts today Your Kashmir holiday is sorted",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/the-semi-high-speed-vande-bharat-train-is-restricted-to-a-maximum-speed-of-100-kmph-on-the-katra-sri-160053662-16x9_0.jpg?VersionId=ln8xgs3gnyNENrSIqJPUUupWJXd6a9kG",
-        "published": "Wed, 16 Dec 2026 18:08:04 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/jammu-srinagar-third-vande-bharat-kashmir-winter-tourism-christmas-new-year-ticket-waitlist-regret-itspc-3062561-2026-12-16?utm_source=rss"
-    },
-    {
-        "category": "India",
-        "title": "What if man rapes a man? Supreme Court flags legal gap, seeks Centre reply",
-        "content": "What if man rapes a man Supreme Court flags legal gap seeks Centre reply",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/supreme-court-162039219-16x9_0.jpg?VersionId=imgmPQGeqeDf86nay1l6iQYpcSQGT_r5",
-        "published": "Wed, 16 Dec 2026 16:55:01 +0530",
-        "source_link": "https://www.indiatoday.in/india/law-news/story/supreme-court-man-rapes-another-man-centre-response-criminal-law-gap-3062535-2026-12-16?utm_source=rss"
+        "title": "Red-hot exteriors, plush interiors: First glimpse of Tamil Nadu MLAs' new SUVs",
+        "content": "Redhot exteriors plush interiors First glimpse of Tamil Nadu MLAs new SUVs",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/vijay-will-hand-over-the-vehicles-to-the-mlas-at-an-official-event-at-the-secretariat-in-chennai-on-173729111-16x9_0.png?VersionId=TsM5iTkCM9kP2_UFHQEOdg4a1sZo7kLJ",
+        "published": "Wed, 16 Dec 2026 23:46:27 +0530",
+        "source_link": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-mla-suv-scheme-vijay-to-distribute-123-vehicles-as-dmk-opts-out-3062750-2026-12-16?utm_source=rss"
     },
     {
         "category": "India",
@@ -454,6 +446,14 @@
         "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/nvidia-chip-theft-165946730-16x9_0.png?VersionId=4a6EBc0MRy2DOGG.ATklrno5cB.ZO0Yi",
         "published": "Wed, 16 Dec 2026 21:31:05 +0530",
         "source_link": "https://www.indiatoday.in/world/story/two-indian-origin-men-arrested-in-california-over-nvidia-chips-worth-usd-200-million-theft-3062771-2026-12-16?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "No more endless Reels as Meta locks teens out of Instagram, Facebook after 2 hrs",
+        "content": "No more endless Reels as Meta locks teens out of Instagram Facebook after  hrs",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/govt-issues-notice-to-meta-over-alleged-child-sexual-abuse-ads-on-instagram-054738817-16x9.png?VersionId=STpzDqD32YH43QwUTX5jVTkvpKtydLTf",
+        "published": "Thu, 17 Dec 2026 10:17:13 +0530",
+        "source_link": "https://www.indiatoday.in/technology/news/story/no-more-endless-reels-as-meta-will-soon-lock-teens-out-of-instagram-and-facebook-after-2-hours-3062992-2026-12-17?utm_source=rss"
     },
     {
         "category": "India",
@@ -481,103 +481,135 @@
     },
     {
         "category": "India",
-        "title": "PM Modi expresses grief over Asansol mine blast, announces  ₹2 lakh ex gratia for kin of deceased",
-        "content": "The death toll in Asansol's Chinakuri mine blast rose to 18 on Wednesday, with nearly 44 workers feared trapped underground more than 74 hours after the blast.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/INDIA-BLAST-MINE-11_1797459262653_Ez5G_1797459306421_LINc_3ad26915-1d62-4541-8c21-8196c2136730_VJBM.JPG",
-        "published": "Thu, 17 Dec 2026 03:47:24 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/pm-modi-expresses-grief-over-asansol-mine-blast-announces-rs-2-lakh-ex-gratia-for-kin-of-deceased-101797457219021.html"
+        "title": "ED raids nine locations in Keralam over failed Lionel Messi, Argentina team’s visit",
+        "content": "The Enforcement Directorate is probing alleged financial irregularities linked to the proposed 2023 exhibition match featuring Lionel Messi and Argentina in Keralam.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/ED-raids-covered-Reporter-TV-and-former-sports-min_1797484607822_JWz4.jpg",
+        "published": "Thu, 17 Dec 2026 10:46:54 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/ed-raids-nine-locations-in-keralam-over-failed-lionel-messi-argentina-team-s-visit-101797484614960.html"
     },
     {
         "category": "India",
-        "title": "92% of extreme weather events recorded in India from Jan to Sep",
-        "content": "India has faced extreme weather events on 92% of days in the first nine months of this year – between January 1 and September 30, a new assessment by the Centre for Science and Environment (CSE) has found.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2025/08/06/1600x900/logo/Untitled_design_1754465014585_1754465103581.png",
-        "published": "Thu, 17 Dec 2026 01:23:50 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/92-of-extreme-weather-events-recorded-in-india-from-jan-to-sep-991797450821237.html"
+        "title": "Sanjay Nishad’s party workers clash with UP police amid protest over SC status demand for fishermen",
+        "content": "Sanjay Nishad's son Praveen Nishad managed to jump over police barricades as Nishad Party workers attempted to march towards the Uttar Pradesh assembly.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/Screenshot_2026-12-17_103902_1797484154953_ntXB_1797484162090_FMOo_5dd31e05-b5bb-4ac5-a9c5-b2e6c15b6eb7_XC6a.png",
+        "published": "Thu, 17 Dec 2026 10:44:51 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/sanjay-nishad-party-workers-clash-police-protest-sc-status-for-fishermen-bjp-ally-up-elections-2027-101797484080480.html"
     },
     {
         "category": "India",
-        "title": "‘Respect sanctity of UN premises’: India condemns Israel’s ‘accidental’ shelling that killed 3 Nepali peacekeepers in Syria",
-        "content": "While the statement did not explicitly call out Israel for the attack, the IDF had earlier confirmed the attack and expressed regret for the “accidental” hit.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/ISRAEL-SYRIA-CONFLICT-UN-NEPAL-0_1797445680191_Gumd_1797445701306_eMSY_ce8552cb-0bae-4332-83d2-5420de4647df_xFnM.jpg",
-        "published": "Thu, 17 Dec 2026 00:02:23 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/respect-sanctity-of-un-premises-mea-after-israel-s-accidental-shelling-kills-3-nepali-peacekeepers-in-syria-101797445469976.html"
+        "title": "Manipur ambush probe: NIA says accused from armed force may influence witnesses, abscond",
+        "content": "National Investigation Agency has not disclosed which two of the five accused are associated with the Assam Rifles",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/Former-Manipur-chief-minister-N-Biren-Singh-s-adva_1797484307651_WH4T.jpg",
+        "published": "Thu, 17 Dec 2026 10:41:55 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/manipur-ambush-probe-nia-says-accused-from-armed-force-may-influence-witnesses-abscond-101797484315547.html"
     },
     {
         "category": "India",
-        "title": "IAF airlifts indigenous Zorawar light tank to Leh in C-17 aircraft",
-        "content": "The Indian Air Force airlifted the 25-tonne indigenous Zorawar light tank from Chandigarh to Leh using a C-17 Globemaster III aircraft.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/IAF_1797432565840_X3Z0_1797432572149_Zsvy_4d20fc24-4c76-4861-8fb8-389dfdbf9cd8_guMe.jpg",
-        "published": "Wed, 16 Dec 2026 23:33:04 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/iaf-airlifts-indigenous-zorawar-light-tank-from-chandigarh-to-leh-in-c-17-aircraft-101797432323381.html"
+        "title": "Cross-border arms smuggling case: Kajal Singh sent to police custody, boyfriend to judicial custody",
+        "content": "Police allege Kajal Singh and her boyfriend worked as carriers for a Pakistan-based weapons supplier, while her cousin coordinated the smuggling network in India.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/Kajal-Singh-was-remanded-to-police-custody-till-De_1797484187593_KxDn.jpg",
+        "published": "Thu, 17 Dec 2026 10:39:54 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/crossborder-arms-smuggling-case-kajal-singh-sent-to-police-custody-boyfriend-to-judicial-custody-101797484194989.html"
     },
     {
         "category": "India",
-        "title": "0% on Indian textiles, leather: Big tariff cuts for India under trade deal with EU",
-        "content": "India-EU FTA offers tariff cuts on textiles, footwear and seafood, while expanding opportunities for Indian exporters and professionals.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/PTI12-16-2026-000735B-0_1797440406986_pOoQ_1797440_1797443523103_qkf2_1797443523236_TztV_511fa02a-6a23-4ac1-9639-87f80949d1f3_Qfh9.jpg",
-        "published": "Wed, 16 Dec 2026 23:28:20 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/0-on-indian-textiles-leather-big-tariffs-cuts-for-india-under-trade-deal-with-eu-101797440514385.html"
+        "title": "Mumbai flight row: How bilateral air services agreements and airport slots work",
+        "content": "The carriers have warned that denying them landing and takeoff slots at Mumbai’s main airportcould trigger reciprocal retaliation against Indian airlines",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/FILE-PHOTO--Workers-walk-inside-the-newly-built-Na_1797483827707_khug.jpg",
+        "published": "Thu, 17 Dec 2026 10:33:55 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/mumbai-flight-row-how-bilateral-air-services-agreements-and-airport-slots-work-101797483835523.html"
     },
     {
         "category": "India",
-        "title": "110% to 10%: European luxury cars could become cheaper in India with lower import duties",
-        "content": "India levies import duties of up to 110% on completely built units (CBUs). Under the FTA, eligible European cars will eventually attract a 10% duty.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/VOLKSWAGEN-OUTLOOK-STOCKS-1_1797442261604_qTtl_1797442284503_6dgR_a3ee2bbb-e109-4060-b53f-eceaa4c54696_2Swn.JPG",
-        "published": "Wed, 16 Dec 2026 23:07:36 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/110-to-10-european-luxury-cars-could-become-cheaper-in-india-with-lower-import-duties-eu-trade-deal-fta-101797441810781.html"
+        "title": "From agriculture to engineering, what each sector stands to gain from India-EU trade deal",
+        "content": "India-EU FTA is expected to boost exports across agriculture, textiles, engineering and other sectors, improve MSME competitiveness and create jobs.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/PTI12-17-2026-000003B-0_1797478415367_e9NN_1797478429325_cYE6_ace80e17-96e9-4229-a60b-0d55859614ab_VD3u.jpg",
+        "published": "Thu, 17 Dec 2026 10:09:35 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/from-agriculture-to-engineering-what-each-sector-stands-to-gain-from-india-eu-trade-deal-101797477861557.html"
     },
     {
         "category": "India",
-        "title": "Zero-duty exports to protected farmers: Key questions on India-EU deal answered",
-        "content": "India-EU free trade agreement follows nearly 20 years of negotiations that concluded at the 16th India-EU Summit in New Delhi on January 27.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/indiaeu_1797440934671_jWFk_1797440934798_mfVO_af057948-6737-4404-8efe-3e5d6fb5f495_pyL7.jpg",
-        "published": "Wed, 16 Dec 2026 22:59:43 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/from-zero-duty-exports-to-protected-farmers-key-questions-on-india-eu-free-trade-agreement-answered-101797440759216.html"
+        "title": "Teacher thanks Keralam govt after receiving compensation 23 years after custodial torture",
+        "content": "Teacher thanks Keralam govt after receiving compensation 23 years after custodial torture",
+        "image": "https://www.hindustantimes.com/ht-img/img/2025/06/30/1600x900/logo/ht-generic_india3_1751287297962_1751287304722.jpg",
+        "published": "Thu, 17 Dec 2026 10:09:30 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/teacher-thanks-keralam-govt-after-receiving-compensation-23-years-after-custodial-torture-101797482370814.html"
     },
     {
         "category": "India",
-        "title": "'Powerful statement': Industry leaders hail India-EU FTA; BMW, Mercedes-Benz expected to benefit",
-        "content": "'Powerful statement': Industry leaders hail India-EU FTA; BMW, Mercedes-Benz expected to benefit",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/fta__1797441202944_UX2n_1797441203049_zaV9_0af792b4-aaa5-4930-a9d9-72cac22a6e75_mjBU.jpg",
-        "published": "Wed, 16 Dec 2026 22:44:52 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/powerful-statement-industry-leaders-hail-india-eu-fta-bmw-mercedes-benz-expected-to-benefit-101797439554615.html"
+        "title": "Bengal mine situation more complicated than initially thought: Arnold Dix, expert who helped in Silkyara operation",
+        "content": "Authorities confirmed more people were trapped deep inside the mine at Chinakuri than previously accounted for",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/Australian-tunnel-rescue-expert-Arnold-Dix-at-Chin_1797481547223_gVE6.jpg",
+        "published": "Thu, 17 Dec 2026 09:55:55 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/bengal-mine-situation-more-complicated-than-initially-thought-tunnel-rescue-expert-arnold-dix-101797481556431.html"
     },
     {
         "category": "India",
-        "title": "India-EU trade deal: What it means for Indian businesses, farmers and workers",
-        "content": "One of the biggest gains for India is preferential access to European market. Under the agreement, 97% of Indian goods will receive preferential market access.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/PTI12-16-2026-000735B-0_1797440406986_pOoQ_1797440419551_fAf0_d4aa22aa-5ce3-4ba5-8a9a-a8f2299deba2_eH9r.jpg",
-        "published": "Wed, 16 Dec 2026 22:41:16 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/indiaeu-trade-deal-what-it-means-for-indian-businesses-farmers-and-workers-101797440237807.html"
+        "title": "Bengal coal mine blast LIVE: Trapped workers yet to be located as rescue efforts enter fifth day",
+        "content": "Bengal coal mine blast LIVE updates: At least 44 workers are still feared trapped underground, more than 84 hours after the explosion as the army and Australian tunnel rescue expert Arnold Dix joined a renewed push to reach the miners.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/NDRF--police-and-security-officials-amid-an-ongoin_1797483465670_ikqX_1797483465762_59lk_cf160bb1-1d8a-4c31-879c-b2417fac3648_Wajg.jpg",
+        "published": "Thu, 17 Dec 2026 09:41:10 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-live-updates-chinakuri-asansol-explosion-toll-army-australia-arnold-dix-rescue-operation-news-101797479599697.html"
     },
     {
         "category": "India",
-        "title": "European wines set to get cheaper in India under India-EU trade deal",
-        "content": "The India-EU FTA was signed on Wednesday in the presence of Prime Minister Narendra Modi in Brussels. The agreement is expected to be operationalised in 2027.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/Wine_1797439835514_8mMN_1797439835751_DjFU_b5b9b34d-3a06-4f5e-a831-6e7df52039ed_l45M.jpg",
-        "published": "Wed, 16 Dec 2026 22:27:55 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/european-wines-set-to-get-cheaper-in-india-under-india-eu-trade-deal-101797439689943.html"
+        "title": "9 flights cancelled at Srinagar Airport due to adverse weather conditions, IAF inspecting runway",
+        "content": "Flights operated by Air India, Air India Express and IndiGo were cancelled at Srinagar International Airport due to adverse weather conditions.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/ANI-20220109021-0_1641723943720_1797480426364_0Inz_3fd7cec0-8915-4984-bc5d-fe58a512e80b_sb8p.jpg",
+        "published": "Thu, 17 Dec 2026 09:38:21 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/flights-cancelled-at-srinagar-airport-due-to-adverse-weather-conditions-iaf-inspecting-runway-101797480143127.html"
     },
     {
         "category": "India",
-        "title": "Preferential market access, boost for Indian students: Key takeaways from India-EU trade deal",
-        "content": "The deal will give Indian engineering goods better access to European markets and help small and medium-sized businesses become part of global supply chains.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/Belgium-EU-India-11_1797437582150_ynZ1_1797437597404_RMDL_abbf5b0f-60de-4d5d-aaa7-6153f3f4dd9d_uB3A.jpg",
-        "published": "Wed, 16 Dec 2026 22:18:34 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/preferential-market-access-boost-for-indian-students-what-india-gains-from-eu-deal-101797437516085.html"
+        "title": "India-EU FTA: What India gains and what it offers",
+        "content": "India-EU trade deal creates a two-billion-people market, offering India greater access to European markets in exchange for tariff concessions across key sectors.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/India-has-secured-preferential-access-across-97--o_1797479986946_3Fbm.jpg",
+        "published": "Thu, 17 Dec 2026 09:29:54 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/indiaeu-fta-what-india-gains-and-what-it-offers-101797479994631.html"
     },
     {
         "category": "India",
-        "title": "‘Its a hat-trick’: Piyush Goyal lauds EU-FTA signing, says India sealed 3 deals in 4 days",
-        "content": "Piyush Goyal calls the India-EU trade pact the ‘Mother of All Trade Deals’, highlighting benefits for Indian exporters.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/EU-INDIA-TRADE-31_1797437449169_UjUx_1797437846383_9DrY_76f9ee3b-ef9a-40ff-936e-2d1a49399ea0_hB6s.JPG",
-        "published": "Wed, 16 Dec 2026 21:56:23 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/its-a-hat-trick-piyush-goyal-lauds-eu-fta-signing-says-india-sealed-3-deals-in-4-days-101797437184676.html"
+        "title": "Sensex drops 410 points, Nifty in red as investors assess India-EU trade deal, global cues",
+        "content": "The markets remained under pressure as investors assessed global cues and the recently concluded India-European Union free trade agreement.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/photo-1691643158804-d3f02eb456a3_1797477979399_Lb1v_1797477987983_2EsM_74dafb19-9e76-47c6-af87-450d5cf05771_IEsf.jpg",
+        "published": "Thu, 17 Dec 2026 09:17:02 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/sensex-nifty-open-lower-as-investors-assess-india-eu-trade-deal-global-cues-101797477793140.html"
     },
     {
         "category": "Tech",
-        "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "content": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+        "source_link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    },
+    {
+        "category": "Tech",
+        "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+        "content": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Thu, 17 Dec 2026 01:25:21 +0000",
+        "source_link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+    },
+    {
+        "category": "Tech",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "content": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+        "source_link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+        "category": "Tech",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "content": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+        "source_link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+        "category": "Tech",
+        "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
         "content": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
         "published": "Wed, 16 Dec 2026 22:40:04 +0000",
@@ -610,7 +642,7 @@
     {
         "category": "Tech",
         "title": "State AGs say they don’t need new laws to rein in frontier AI",
-        "content": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "content": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
         "published": "Wed, 16 Dec 2026 20:48:54 +0000",
         "source_link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
@@ -638,38 +670,6 @@
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
         "published": "Wed, 16 Dec 2026 20:38:07 +0000",
         "source_link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-    },
-    {
-        "category": "Tech",
-        "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-        "content": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 20:22:00 +0000",
-        "source_link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"
-    },
-    {
-        "category": "Tech",
-        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "content": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 19:13:34 +0000",
-        "source_link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-    },
-    {
-        "category": "Tech",
-        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-        "content": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 18:00:00 +0000",
-        "source_link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
-    },
-    {
-        "category": "Tech",
-        "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-        "content": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 17:39:53 +0000",
-        "source_link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
     },
     {
         "category": "Tech",
@@ -753,99 +753,139 @@
     },
     {
         "category": "Business",
-        "title": "Starlink looks to make its India dishes at home",
+        "title": "Several feared trapped inside Kolkata building",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Thu, 17 Dec 2026 01:00:01 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-eyes-india-manufacturing-for-satellite-internet-terminals/articleshow/136801219.cms"
+        "published": "Thu, 17 Dec 2026 10:30:34 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/india/kolkata-building-fire-several-feared-trapped-inside-shipping-corporation-of-india-premises-as-fire-rages/articleshow/136809786.cms"
     },
     {
         "category": "Business",
-        "title": "Houston house fire kills several animals",
+        "title": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Thu, 17 Dec 2026 00:23:55 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/international/world-news/houston-house-fire-family-escapes-ripplebrook-drive-blaze-but-suffers-heartbreaking-loss-as-fire-leaves-several-animals-dead/articleshow/136800804.cms"
+        "published": "Thu, 17 Dec 2026 10:26:17 +0530",
+        "source_link": "https://economictimes.indiatimes.com/wealth/invest/gold-silver-rate-today-december-17-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136805715.cms"
     },
     {
         "category": "Business",
-        "title": "Drugs and jobs weigh on Punjab ahead of polls",
+        "title": "Congress brings big guns for UP seat-sharing talks",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 23:53:08 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/drug-menace-job-losses-and-business-closures-weigh-on-punjab-ahead-of-polls/articleshow/136800485.cms"
+        "published": "Wed, 16 Dec 2026 23:49:26 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/priyanka-gandhi-kc-venugopal-to-step-in-to-break-congress-sp-seat-sharing-deadlock/articleshow/136800385.cms"
     },
     {
         "category": "Business",
-        "title": "Armani to sell stakes to L'Oreal, EssilorLuxottica",
+        "title": "Two Indians missing after vessel sinks",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 23:45:49 +0530",
-        "source_link": "https://economictimes.indiatimes.com/world/business/fulfilling-founders-wishes-armani-agrees-to-sell-stakes-to-loreal-and-essilorluxottica/articleshow/136800321.cms"
+        "published": "Thu, 17 Dec 2026 10:05:53 +0530",
+        "source_link": "https://economictimes.indiatimes.com/nri/latest-updates/two-indians-missing-after-chinese-flagged-vessel-sinks-in-gulf-of-aden-19-crew-rescued-sonowal/articleshow/136809308.cms"
     },
     {
         "category": "Business",
-        "title": "Holy cow! Unlikely suitor eyes troubled SpiceJet",
+        "title": "5 new Vande Bharat sleeper trains coming soon",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 17:03:45 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/laxmi-prasad-palaypu-led-cow-group-to-submit-formal-takeover-interest-for-troubled-spicejet-by-december-18/articleshow/136788930.cms"
+        "published": "Thu, 17 Dec 2026 10:12:42 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/transportation/railways/5-new-vande-bharat-sleeper-trains-coming-in-next-few-months-even-as-paying-95-more-is-not-stopping-passengers-from-filling-trains-to-112-occupancy/articleshow/136809201.cms"
     },
     {
         "category": "Business",
-        "title": "Chandrasekaran, Noel Tata and Mistry hold talks",
+        "title": "Tata Power's $490 million Russian mine mystery",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 23:27:39 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/company/corporate-trends/n-chandrasekaran-noel-tata-and-shapoor-mistry-meet-amid-tata-group-tensions/articleshow/136799807.cms"
+        "published": "Thu, 17 Dec 2026 10:02:04 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/energy/power/tata-power-faces-scrutiny-over-490-million-russian-mine-that-never-opened/articleshow/136809373.cms"
     },
     {
         "category": "Business",
-        "title": "Pirro debanking report names JPMorgan, BoFA",
+        "title": "India’s EU masterstroke threatens dragon’s old crown",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 23:11:34 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/international/world-news/jeanine-pirro-releases-debanking-report-names-jpmorgan-capital-one-bank-of-america-wells-fargo-can-a-bank-close-your-account-over-your-politics-and-what-can-you-do/articleshow/136799197.cms"
+        "published": "Thu, 17 Dec 2026 01:10:29 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/apparel-exporters-get-an-edge-over-china-bangladesh/articleshow/136801296.cms"
     },
     {
         "category": "Business",
-        "title": "PM Modi, Adani mourn L&amp;T veteran AM Naik's death",
+        "title": "Nagpur protest: Pawar slams Rs 56,000 cr package",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 22:29:02 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/india/pm-modi-gautam-adani-sajjan-jindal-mourn-am-naiks-death-hail-lt-veteran-as-industry-titan/articleshow/136797893.cms"
+        "published": "Thu, 17 Dec 2026 09:18:06 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/politics-and-nation/nagpur-protest-pawar-slams-govts-rs-56000-crore-package-during-vidhan-bhavan-protest-drought-relief/articleshow/136808360.cms"
     },
     {
         "category": "Business",
-        "title": "Rohit's 179 powers India to 96-run win",
+        "title": "Tata needs to move on from patriarchs. Here’s how",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 22:24:04 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/sports/cricket/rohit-sharmas-179-powers-india-to-96-run-win-levels-series-against-sri-lanka/articleshow/136798139.cms"
+        "published": "Thu, 17 Dec 2026 08:47:42 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms"
     },
     {
         "category": "Business",
-        "title": "GST party over? Cars, phones &amp; essentials get dearer",
+        "title": "US chase uncovers $200M in stolen Nvidia chips",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 00:43:55 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/india/consumer-goods-prices-to-go-up-again-electronics-fmcg-auto-players-battle-rising-input-costs/articleshow/136770150.cms"
+        "published": "Thu, 17 Dec 2026 07:50:11 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/international/world-news/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips/articleshow/136807009.cms"
     },
     {
         "category": "Business",
-        "title": "India Inc sees big gains from EU trade pact",
+        "title": "Check Delhi airport IndiGo, AI flight status today",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 22:12:37 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-boost-exports-investments-and-technology-partnerships-industry/articleshow/136798002.cms"
+        "published": "Thu, 17 Dec 2026 09:08:53 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/new-updates/delhi-airport-indigo-air-india-flight-status-today-december-17-check-latest-update-on-delayed-or-cancelled-fligths-due-to-heavy-fog/articleshow/136808097.cms"
     },
     {
         "category": "Business",
-        "title": "Powerful storm to bring rain, snow in US",
+        "title": "Right net worth at your age: Does this formula work?",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 16 Dec 2026 21:44:36 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/international/world-news/snow-weather-forecast-december-22-25-christmas-storm-threatens-heavy-snow-rain-and-damaging-winds-in-midwest-rockies-and-new-york/articleshow/136796412.cms"
+        "published": "Thu, 17 Dec 2026 07:25:00 +0530",
+        "source_link": "https://economictimes.indiatimes.com/wealth/save/30-year-old-with-rs-18-lakh-income-this-formula-tells-you-how-much-net-worth-you-should-have-learn-how-it-works-at-other-ages/articleshow/136790430.cms"
+    },
+    {
+        "category": "Sports",
+        "title": "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'",
+        "content": "The India batter also spoke about his blinder at deep midwicket and his partnership with Rohit Sharma",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426725.jpg",
+        "published": "Thu, 17 Dec 2026 05:04:23 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS"
+    },
+    {
+        "category": "Sports",
+        "title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
+        "content": "\"I think we've got clarity in terms of his availability,\" Kumar Sangakkara says of Nahid Rana, the Bangladesh quick they have bought for INR 15 crore",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/416400/416456.jpg",
+        "published": "Thu, 17 Dec 2026 04:43:47 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1567406.html?ex_cid=OTC-RSS"
+    },
+    {
+        "category": "Sports",
+        "title": "Conway and Latham bat through wicketless first session on flat Adelaide pitch",
+        "content": "Australia's revamped attack did not particularly threaten on a sedate surface after New Zealand chose to bat",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426760.jpg",
+        "published": "Thu, 17 Dec 2026 02:57:54 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS"
+    },
+    {
+        "category": "Sports",
+        "title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+        "content": "Matt Short top scored for Strikers with 78 off 40 balls as he and new signing Ben Stokes added 112 for the first wicket in Canberra",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426696.jpg",
+        "published": "Thu, 17 Dec 2026 00:44:23 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS"
+    },
+    {
+        "category": "Sports",
+        "title": "New Zealand bat first, play four quicks; Swepson, Neser in for Australia",
+        "content": "Michael Neser also returns for the home side who are without Pat Cummins and Josh Hazlewood",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/342300/342398.jpg",
+        "published": "Thu, 17 Dec 2026 00:20:44 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS"
     },
     {
         "category": "Sports",
@@ -902,45 +942,5 @@
         "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426752.jpg",
         "published": "Wed, 16 Dec 2026 16:13:47 GMT",
         "source_link": "https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss",
-        "content": "South Africa allrounder available across formats throughout summer",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/417000/417058.jpg",
-        "published": "Wed, 16 Dec 2026 16:12:51 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1567348.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Harmanpreet Kaur century puts India 1-0 up",
-        "content": "N Shree Charani and Sayali Satghare then starred with the ball, picking three wickets apiece",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426720.jpg",
-        "published": "Wed, 16 Dec 2026 15:55:10 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-        "content": "Ben Stokes returns to the IPL for the first time since 2023, with KKR buying him for INR 14 crore",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/415900/415974.jpg",
-        "published": "Wed, 16 Dec 2026 15:10:28 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-        "content": "Andhra legspinner B Yeswanth was sold to SRH for INR 15.25 crore, also higher than the previous record for uncapped players",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425888.jpg",
-        "published": "Wed, 16 Dec 2026 14:01:20 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Harmanpreet's 110 drags India to 286 in Paarl",
-        "content": "Kapp, on her return to the SA playing XI took a three-wicket haul",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426720.jpg",
-        "published": "Wed, 16 Dec 2026 12:21:27 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1567307.html?ex_cid=OTC-RSS"
     }
 ]
