@@ -9,11 +9,27 @@
     },
     {
         "category": "World",
-        "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-        "content": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
-        "published": "Sat, 19 Dec 2026 14:49:15 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "content": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+        "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Strictly Come Dancing crowns its latest winner",
+        "content": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
+        "published": "Sat, 19 Dec 2026 21:49:01 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "King's Christmas message to come from Highgrove for first time",
+        "content": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg",
+        "published": "Sat, 19 Dec 2026 22:02:29 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -30,6 +46,14 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c341/live/42040430-fbc3-11f1-83aa-1be806eb3ef7.png",
         "published": "Sat, 19 Dec 2026 17:16:57 GMT",
         "source_link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+        "content": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg",
+        "published": "Sat, 19 Dec 2026 13:17:05 GMT",
+        "source_link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -62,30 +86,6 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/12e4/live/b3be3f60-fbb8-11f1-857b-116d6e26972c.jpg",
         "published": "Sat, 19 Dec 2026 01:09:04 GMT",
         "source_link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-        "content": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "published": "Fri, 18 Dec 2026 23:01:59 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-        "content": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dc17/live/9543e470-fbab-11f1-9e45-9b61e08bd868.jpg",
-        "published": "Sat, 19 Dec 2026 13:17:05 GMT",
-        "source_link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "content": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-        "published": "Sat, 19 Dec 2026 15:59:59 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -193,35 +193,35 @@
     },
     {
         "category": "India",
-        "title": "'Rape a male problem, not woman's fault': Rahul rebukes Goa CM over 'live-in' remark",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136882054,imgsize-91044.cms",
-        "published": "Sat, 19 Dec 2026 22:44:02 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/rape-a-male-problem-not-a-womans-fault-rahul-gandhi-hits-out-at-goa-cm-pramod-sawant-over-live-in-remarks/articleshow/136881798.cms"
+        "title": "25 years on, equal relief to 2 women claiming to be dead man’s wife",
+        "content": "Seeking to end a dispute that had lasted 25 years after Nagaraju’s death, the Supreme Court directed the university to split his pension, provident fund and gratuity equally between two women. Invoking Article 142, the bench resolved their claims without deciding who was his spouse. If the benefits remain unpaid, six per cent interest is due from his death until payment, the court said.",
+        "image": "https://static.toiimg.com/photo/msid-136884828,imgsize-299642.cms",
+        "published": "Sun, 20 Dec 2026 01:27:38 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/25-years-on-equal-relief-to-2-women-claiming-to-be-dead-mans-wife/articleshow/136884725.cms"
     },
     {
         "category": "India",
-        "title": "‘Intruder opened fire’: India rejects Pak’s claim over ‘civilian killing’ at border",
-        "content": "BSF rejected Pakistan’s allegations, saying an armed intruder crossed the border and fired at a patrol in Ferozepur. Troops returned fire on December 17, killing the man, while the force said he carried weapons, ammunition and drugs. Pakistan identified him as farmer Aslam, said Indian forces fired without provocation, and denied he crossed the boundary armed.",
-        "image": "https://static.toiimg.com/photo/msid-136882701,imgsize-181384.cms",
-        "published": "Sat, 19 Dec 2026 23:07:04 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/intruder-opened-fire-india-rejects-pakistans-claim-over-civilian-killing-at-border/articleshow/136882605.cms"
+        "title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
+        "content": "Police have registered an FIR against Sonia Gandhi after a court ordered an investigation into alleged electoral-roll violations. The complaint claims her name appeared on voter lists in 1980 and 1983, before she became an Indian citizen. Citing citizenship requirements and certified rolls, the court directed police to examine possible forged documents, false declarations, enrolment procedures, and voting eligibility, following an earlier refusal to register the case.",
+        "image": "https://static.toiimg.com/photo/msid-136884750,imgsize-165102.cms",
+        "published": "Sun, 20 Dec 2026 01:15:32 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms"
     },
     {
         "category": "India",
-        "title": "'Making men uncomfortable': Bangladesh leader urges women to skip weekly market",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136880175,imgsize-102886.cms",
-        "published": "Sat, 19 Dec 2026 20:55:47 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/south-asia/making-men-uncomfortable-bangladesh-leader-urges-women-to-skip-weekly-market/articleshow/136880155.cms"
+        "title": "Those seriously hurt in road crashes to get Rs 1 lakh interim aid",
+        "content": "Government rules provide interim compensation for grievously injured road-crash victims and heirs of those killed. Insurers must pay Rs 1 lakh for grievous injuries and Rs 2 lakh to heirs. Tribunal compensation claimants may qualify, including when detailed accident reports count as applications. Claims go through a central portal; insurers decide within 30 days. Payments are deposited with tribunals, deducted from final awards, and recoverable if claims are rejected.",
+        "image": "https://static.toiimg.com/photo/msid-136884877,imgsize-147504.cms",
+        "published": "Sun, 20 Dec 2026 01:42:44 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/those-seriously-hurt-in-road-crashes-to-get-rs-1-lakh-interim-aid/articleshow/136884724.cms"
     },
     {
         "category": "India",
-        "title": "Kohli opens up on his 88th ton, says knock against Sri Lanka 'not the most fluent'",
-        "content": "Kohli struck an unbeaten century as India beat Sri Lanka by nine wickets in the third ODI. Chasing 312, he and Shubman Gill added an unbroken 273 runs, with Gill making 172 not out. Kohli said he felt less fluent and adjusted his approach to meet the team's needs. India won the series 2-1 with 16 balls left; it was his 88th international hundred and 57th in ODIs.",
-        "image": "https://static.toiimg.com/photo/msid-136882015,imgsize-584376.cms",
-        "published": "Sat, 19 Dec 2026 22:44:15 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-opens-up-on-his-88th-century-says-knock-against-sri-lanka-not-the-most-fluent/articleshow/136881726.cms"
+        "title": "After FIR on Sonia Gandhi, Congress cries ‘vendetta’, BJP slams ‘vote chori’",
+        "content": "The BJP challenged Rahul Gandhi’s vote-theft accusations and asked Sonia Gandhi to explain her electoral-roll entry before she became an Indian citizen. BJP spokesperson Patra cited a roll listing her alongside Rajiv Gandhi and questioned the documents behind her enrolment, alleging she later voted. Priyanka Gandhi Vadra denied the claim, saying Sonia did not vote then. BJP tied the dispute to Congress’s opposition to voter-list revision.",
+        "image": "https://static.toiimg.com/photo/msid-136884893,imgsize-106840.cms",
+        "published": "Sun, 20 Dec 2026 01:46:27 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/explain-how-sonia-gandhi-was-in-voters-list-before-she-became-citizen-bjp-to-congress/articleshow/136884728.cms"
     },
     {
         "category": "India",
@@ -233,27 +233,19 @@
     },
     {
         "category": "India",
-        "title": "4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested",
-        "content": "Police in Jammu and Kashmir arrested four Jaish-e-Mohammed overground workers in Pulwama district on Friday. Officials said the four contacted handlers online, while police recovered weapons and ammunition from their possession. Recovered items included two AK-47 rifles, four magazines, grenades, pistols and 29 nine-millimetre rounds, police said. Separately, police arrested Rashid Ali in Rajouri, accusing him of harbouring terrorists and providing logistical support.",
-        "image": "https://static.toiimg.com/photo/msid-136883602,imgsize-164020.cms",
-        "published": "Sat, 19 Dec 2026 23:52:59 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/4-jem-ogws-held-in-pulwama-terror-module-busted-in-rajouri-1-arrested/articleshow/136883516.cms"
+        "title": "Madison Huang tries to steady the ship after her dad’s scandal",
+        "content": "At Nvidia, Madison Huang’s position now reaches beyond marketing and event planning: she handles public messaging, approves her father’s images, and acts as a link to him. Staff accounts of her rise vary, ranging from praise for her capabilities to doubts about her expertise. The New York Times reported employee complaints prompted management coaching; after Jensen Huang resumed public appearances, she reportedly gave gentler feedback and more praise.",
+        "image": "https://static.toiimg.com/photo/msid-136885048,imgsize-59952.cms",
+        "published": "Sun, 20 Dec 2026 02:14:10 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/us/madison-huang-tries-to-steady-the-ship-after-her-dads-scandal/articleshow/136884978.cms"
     },
     {
         "category": "India",
-        "title": "Executor paid himself but failed to distribute A$430k estate fully; judge removes him",
-        "content": "An Australian court has removed an executor after finding that he failed to complete the distribution of a A$430,659 estate more than five years after the deceased’s death. The executor had received A$55,565 from the estate while some beneficiaries remained untraceable. The NSW Supreme Court revoked his authority and appointed an independent administrator to take charge of the remaining work.",
-        "image": "https://static.toiimg.com/photo/msid-136846791,imgsize-143288.cms",
-        "published": "Sun, 20 Dec 2026 01:00:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/australia/an-australian-man-left-an-estate-valued-at-a430659-to-institutions-and-individuals-when-he-died-aged-92-five-years-later-a-judge-has-removed-the-executor-who-had-paid-himself-but-not-finished-the-distributions/articleshow/136845919.cms"
-    },
-    {
-        "category": "India",
-        "title": "Deficient monsoon, inadequate soil moisture, depleted water reserves hit Rabi sowing",
-        "content": "Sowing of Rabi crops in India reached 536 lakh hectares by December 11, 9 percent less than a year earlier. Wheat acreage fell over 11 percent, with pulses and coarse cereals also recording setbacks. Deficient rainfall and lower reservoir storage constrained soil moisture. Oilseed coverage increased 5.6 percent, supported by rapeseed and mustard, though Maharashtra and Telangana saw sharp drops. Sowing is ongoing, and some acreage figures remain unavailable.",
-        "image": "https://static.toiimg.com/photo/msid-136883952,imgsize-398306.cms",
-        "published": "Sun, 20 Dec 2026 00:10:16 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/deficient-monsoon-inadequate-soil-moisture-depleted-water-reserves-hit-rabi-sowing-wheat-acreage-down-11/articleshow/136883876.cms"
+        "title": "7 die in clashes between Awami supporters &amp; security personnel",
+        "content": "Police and Awami League activists clashed in Gopalganj and Madaripur on Saturday, leaving seven people dead. Reports put injuries at about 60 amid violence linked to the banned party’s lockdown programme. Three people died near Baroitala, while another clash in Tekerhat-Tatikanda killed four. The Awami League claimed ten deaths and over 100 injuries, figures not independently verified. Home Minister Salahuddin Ahmed said agencies were working to maintain peace.",
+        "image": "https://static.toiimg.com/photo/msid-136885029,imgsize-92228.cms",
+        "published": "Sun, 20 Dec 2026 02:09:39 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/south-asia/7-die-in-clashes-between-awami-supporters-security-personnel/articleshow/136884976.cms"
     },
     {
         "category": "India",
@@ -265,27 +257,59 @@
     },
     {
         "category": "India",
-        "title": "Karnataka tusker that killed 4 workers captured after 21-hour operation; what next?",
-        "content": "A tusker killed four plantation workers near Ponnampet in Kodagu during the coffee harvest on Friday morning. Forest teams captured the elephant Saturday after a 21-hour search using drones, veterinary specialists and kumki elephants. Officials said the tusker may have been in musth, while workers traveling from distant areas missed warnings. The elephant crossed several villages and travelled more than 10 kilometres, injuring two people besides the four fatalities.",
-        "image": "https://static.toiimg.com/photo/msid-136882451,imgsize-939382.cms",
-        "published": "Sat, 19 Dec 2026 23:20:48 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/city/bengaluru/drones-kumki-elephants-and-vets-tracked-a-rogue-tusker-through-the-night-in-karnataka-after-21-hours-the-elephant-that-killed-four-workers-in-kodagu-was-tranquilised-and-secured-the-harder-question-is-how-to-protect-workers-now/articleshow/136882272.cms"
+        "title": "Can’t claim maintenance after brief live-in, says Supreme Court",
+        "content": "In clarifying maintenance claims, the Supreme Court distinguished enduring partnerships from short-lived cohabitation: a brief live-in arrangement alone does not create marriage rights or support obligations. A woman may seek maintenance after living together for a reasonably substantial period. If marriage is established, its duration is immaterial; if not, the couple’s time together and conduct must show marriage-like features.",
+        "image": "https://static.toiimg.com/photo/msid-136885021,imgsize-65894.cms",
+        "published": "Sun, 20 Dec 2026 02:07:17 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms"
     },
     {
         "category": "India",
-        "title": "Baltimore sued drug firms over heartburn medicine; secures $14m in settlements",
+        "title": "Anthropic IPO gives America its new richest self-made woman, to donate 80% of her wealth",
+        "content": "Daniela Amodei's fortune rose after Anthropic listed, making her America's richest self-made woman, according to estimates. Anthropic listed in November 2026 at $1.5 trillion, and its market value later exceeded $1.7 trillion. Amodei holds about 1.4 per cent of Anthropic, with a fortune of roughly $32 billion. Anthropic's founders pledged 80 per cent of their company wealth to philanthropy through charitable donations.",
+        "image": "https://static.toiimg.com/photo/msid-136829736,imgsize-291808.cms",
+        "published": "Thu, 17 Dec 2026 23:05:54 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms"
+    },
+    {
+        "category": "India",
+        "title": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
+        "content": "Prime Minister Narendra Modi invoked the Avengers on Saturday to frame his government’s record as a response to persistent national challenges. A social media carousel highlighted Naxalism, terrorism, extreme poverty and access to cooking fuel, alongside changes in Jammu and Kashmir after Article 370’s abrogation. Other panels featured farmer support, poverty reduction, women’s representation, the Ram temple in Ayodhya and a law reserving one-third of legislative seats for women.",
+        "image": "https://static.toiimg.com/photo/msid-136885006,imgsize-67782.cms",
+        "published": "Sun, 20 Dec 2026 02:04:25 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt-report-card/articleshow/136884973.cms"
+    },
+    {
+        "category": "India",
+        "title": "India &amp; France in talks for Emmanuel Macron visit in February",
+        "content": "French President Emmanuel Macron may visit India in February 2027, though officials say plans remain unconfirmed. The trip would be his fifth and could be his last before France’s presidential election. During his latest visit for the AI Impact Summit, Macron met Prime Minister Narendra Modi, agreed to deepen bilateral ties and launched the India-France Year of Innovation 2026. A future visit may focus on defence and joint production.",
+        "image": "https://static.toiimg.com/photo/msid-136884872,imgsize-39570.cms",
+        "published": "Sun, 20 Dec 2026 01:42:20 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/india-france-in-talks-for-emmanuel-macron-visit-in-february/articleshow/136884723.cms"
+    },
+    {
+        "category": "India",
+        "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+        "content": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+        "image": "https://th-i.thgim.com/public/incoming/4ndl7r/article71836461.ece/alternates/LANDSCAPE_1200/20261128325L.jpg",
+        "published": "Sun, 20 Dec 2026 03:31:45 +0530",
+        "source_link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece"
+    },
+    {
+        "category": "India",
+        "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+        "content": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sun, 20 Dec 2026 02:27:25 +0530",
+        "source_link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+    },
+    {
+        "category": "India",
+        "title": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-136869291,imgsize-191498.cms",
-        "published": "Sun, 20 Dec 2026 00:55:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/us/baltimore-sued-four-drug-companies-in-2020-over-an-ingredient-used-in-heartburn-medicine-the-city-has-secured-14-million-in-settlements-and-plans-to-spend-7-5-million-on-housing-children-and-student-programmes/articleshow/136869061.cms"
-    },
-    {
-        "category": "India",
-        "title": "Rare corpse flower blooms; scientists test freezing its pollen to save species",
-        "content": "Australian researchers collected pollen from a corpse flower blooming in Victoria to safeguard it. They will store samples at minus 20 and minus 80 degrees Celsius and test whether they remain viable. Native to Sumatra, the flower blooms rarely, with fewer than 1,000 plants in the wild. Habitat loss, poaching and climate change threaten it; pollen storage may help gardens coordinate pollination, but habitat protection remains essential.",
-        "image": "https://static.toiimg.com/photo/msid-136873164,imgsize-259319.cms",
-        "published": "Sun, 20 Dec 2026 00:50:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/australia/an-australian-corpse-flower-that-blooms-only-rarely-has-offered-scientists-an-unexpected-chance-to-harvest-its-pollen-researchers-are-now-testing-whether-it-can-be-frozen-and-stored-to-help-protect-the-species/articleshow/136873063.cms"
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sun, 20 Dec 2026 02:08:34 +0530",
+        "source_link": "https://www.thehindu.com/news/national/haryana/inld-leader-alleges-regional-bias-in-haryanas-medical-faculty-pay-policy/article71836351.ece"
     },
     {
         "category": "India",
@@ -361,30 +385,6 @@
     },
     {
         "category": "India",
-        "title": "Sonia Gandhi, Rahul should answer on her 'vote chori': BJP on court ordering FIR",
-        "content": "\"How Sonia ji stole votes and how she became a voter, the country wants an answer to this,\" BJP spokesperson Sambit Patra said",
-        "image": "https://th-i.thgim.com/public/incoming/ascsc5/article71821348.ece/alternates/LANDSCAPE_1200/PTI10_06_2026_000073B.jpg",
-        "published": "Sun, 20 Dec 2026 00:20:40 +0530",
-        "source_link": "https://www.thehindu.com/news/national/sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-court-ordering-fir/article71834977.ece"
-    },
-    {
-        "category": "India",
-        "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra;  BCCI, State scheme accounts hit",
-        "content": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
-        "image": "https://th-i.thgim.com/public/news/national/kerala/1zstkb/article71830387.ece/alternates/LANDSCAPE_1200/cyber%20attack%20-%20reuters.jpg",
-        "published": "Sun, 20 Dec 2026 00:16:27 +0530",
-        "source_link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece"
-    },
-    {
-        "category": "India",
-        "title": "TMC(M) seeks Supreme Court Bench in Chennai",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Sun, 20 Dec 2026 00:15:11 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/chennai/tmcm-seeks-supreme-court-bench-in-chennai/article71835712.ece"
-    },
-    {
-        "category": "India",
         "title": "BCCI, other accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud",
         "content": "BCCI other accounts hit as Rs  crore stolen in Bank of Maharashtra cyber fraud",
         "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bcci-account-hit-as-fraudsters-siphon-off-rs-92-crore-from-bank-of-maharashtra-190537883-16x9_0.png?VersionId=54EYZBpQI9IHu6z29Dgf.ColXtA6nzJP",
@@ -441,11 +441,11 @@
     },
     {
         "category": "India",
-        "title": "6 killed in Bangladesh clashes as Hasina's banned Awami League calls lockdown",
-        "content": "killed in Bangladesh clashes as Hasinas banned Awami League calls lockdown",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bangladesh-violence-190114982-16x9_0.jpg?VersionId=gGi.kYV0jsbSnkSJzU7_4zx553yqo66u",
-        "published": "Sat, 19 Dec 2026 22:32:22 +0530",
-        "source_link": "https://www.indiatoday.in/world/story/6-killed-awami-league-supporters-clash-with-security-forces-bangladesh-ahead-of-sheikh-hasina-return-lockdown-3065067-2026-12-19?utm_source=rss"
+        "title": "Melania Trump calls Republican lawmaker's Epstein files claims 'baseless lies'",
+        "content": "Melania Trump calls Republican lawmakers Epstein files claims baseless lies",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/melania-trump-105024610-16x9.jpg?VersionId=OeXS.iEqP07fjcsw6evruaIbqD9VclCl",
+        "published": "Sun, 20 Dec 2026 02:38:49 +0530",
+        "source_link": "https://www.indiatoday.in/world/story/melania-trump-calls-republican-thomas-massies-epstein-files-claims-baseless-lies-3065110-2026-12-20?utm_source=rss"
     },
     {
         "category": "India",
@@ -577,6 +577,30 @@
     },
     {
         "category": "Tech",
+        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+        "content": "NYC passed a separate ban on December 12.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 19 Dec 2026 21:26:42 +0000",
+        "source_link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+    },
+    {
+        "category": "Tech",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 19 Dec 2026 20:43:28 +0000",
+        "source_link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+        "category": "Tech",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "content": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+        "source_link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+        "category": "Tech",
         "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
         "content": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
@@ -646,30 +670,6 @@
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
         "published": "Fri, 18 Dec 2026 19:29:10 +0000",
         "source_link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
-    },
-    {
-        "category": "Tech",
-        "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-        "content": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 18 Dec 2026 17:04:15 +0000",
-        "source_link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-    },
-    {
-        "category": "Tech",
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-        "source_link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-    },
-    {
-        "category": "Tech",
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 18 Dec 2026 01:32:25 +0000",
-        "source_link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     },
     {
         "category": "Tech",
@@ -852,7 +852,7 @@
         "title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
         "content": "The batters led India to 366, before Sayali Satghare's four early wickets blew South Africa away",
         "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426936.jpg",
-        "published": "Sat, 19 Dec 2026 19:35:49 GMT",
+        "published": "Sat, 19 Dec 2026 20:09:19 GMT",
         "source_link": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS"
     },
     {
