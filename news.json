@@ -1,6 +1,14 @@
 [
     {
         "category": "World",
+        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "content": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
+        "published": "Fri, 01 Jan 2027 19:31:21 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "content": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
         "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
@@ -9,35 +17,67 @@
     },
     {
         "category": "World",
-        "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-        "content": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1741/live/bf419110-05c8-11f2-a0fd-d55129ceb920.jpg",
-        "published": "Fri, 01 Jan 2027 10:15:18 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+        "title": "Inside the Havana shipyard targeted by US strikes",
+        "content": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+        "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+        "source_link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "content": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-        "published": "Fri, 01 Jan 2027 11:47:07 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "content": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-        "content": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg",
-        "published": "Thu, 31 Dec 2026 22:01:34 GMT",
-        "source_link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "content": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+        "published": "Fri, 01 Jan 2027 20:52:08 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "content": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
-        "published": "Fri, 01 Jan 2027 10:41:37 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "content": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Nigel Farage marries long-term partner Laure Ferrari",
+        "content": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg",
+        "published": "Fri, 01 Jan 2027 19:33:30 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+        "content": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire, during which Ukraine's military said six civilians were killed in Russian attacks, ended.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
+        "published": "Fri, 01 Jan 2027 21:47:59 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Teen dies after car carrying seven people crashes",
+        "content": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/49d9/live/6bab9d60-05e7-11f2-a858-81abf425c28e.jpg",
+        "published": "Fri, 01 Jan 2027 12:26:53 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+        "category": "World",
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "content": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+        "published": "Fri, 01 Jan 2027 20:09:27 GMT",
+        "source_link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "World",
@@ -49,219 +89,179 @@
     },
     {
         "category": "World",
-        "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-        "content": "The 23 contestants also include a political assistant, an A&amp;E nurse, a bus driver, a farmer and a primary school teacher.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg",
-        "published": "Fri, 01 Jan 2027 02:07:11 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "content": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-        "published": "Fri, 01 Jan 2027 11:03:29 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Two arrested after man dies in Slough triple stabbing",
-        "content": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/06cd/live/bce4bab0-05db-11f2-8a05-a59d269f810f.jpg",
-        "published": "Fri, 01 Jan 2027 06:39:10 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Lana Del Rey reveals release date for two new albums",
-        "content": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d1c9/live/4c599300-05cd-11f2-8bbd-7fc3ccdec2af.jpg",
-        "published": "Fri, 01 Jan 2027 11:19:42 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-        "content": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
-        "published": "Fri, 01 Jan 2027 11:53:42 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-        "category": "World",
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "content": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-        "published": "Fri, 01 Jan 2027 04:10:27 GMT",
-        "source_link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+        "content": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg",
+        "published": "Fri, 01 Jan 2027 14:39:55 GMT",
+        "source_link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
     },
     {
         "category": "India",
-        "title": "Rahul Gandhi Begins 2027 With Brief Holiday, UP Ahead, Mass Outreach Planned",
-        "content": "Rahul Gandhi is on a foreign trip for 3-4 days while UP seat-sharing talks are at crucial turn.",
-        "image": "https://c.ndtvimg.com/2026-12/hzpn5pvmj_congress-leader-rahul-gandhi_625x300_30_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 17:37:00 +0530",
-        "source_link": "https://www.ndtv.com/india-news/rahul-gandhi-begins-year-with-a-holiday-whats-in-store-for-him-and-congress-in-2027-12538648#publisher=newsstand"
+        "title": "65-Year-Old Woman Dies After Room Heater Triggers Fire In Gurugram: Cops",
+        "content": "The victim was identified as Sunita Jain, who lived in the colony with her family.",
+        "image": "https://c.ndtvimg.com/2019-12/pasi7rqs_gurgaon-police-generic_625x300_19_December_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 02 Jan 2027 02:12:56 +0530",
+        "source_link": "https://www.ndtv.com/gurgaon-news/65-year-old-woman-dies-after-room-heater-triggers-fire-in-gurugram-cops-12540017#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "10 Minutes After Salary Credit, Maharashtra Employees Find Accounts Empty",
-        "content": "The affected employees said nearly 90 per cent of Mantralaya staff banked with Bank of Maharashtra.",
-        "image": "https://i.ndtvimg.com/i/2018-02/maharashtra-mantralaya-facebook_650x400_61518113531.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 17:36:09 +0530",
-        "source_link": "https://www.ndtv.com/india-news/salary-in-money-gone-panic-at-maharashtra-secretariat-over-zero-balances-12538558#publisher=newsstand"
+        "title": "40-Year-Old Man Killed During New Year Celebrations In UP: Cops",
+        "content": "Accused allegedly attacked two men with sticks and iron rods.",
+        "image": "https://c.ndtvimg.com/2023-04/1jq698pg_up-police_625x300_16_April_23.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 02 Jan 2027 01:02:47 +0530",
+        "source_link": "https://www.ndtv.com/india-news/40-year-old-man-killed-during-new-year-celebrations-in-ups-bareilly-cops-12539940#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "\"Fight Will Now Be In Front Of The World\": Mohammed Shami's Estranged Wife To NDTV",
-        "content": "Hasin Jahan, estranged wife of Mohammed Shami, speaks to NDTV",
-        "image": "https://c.ndtvimg.com/2027-01/osbdurzce_jahan_625x300_01_January_27.jpeg",
-        "published": "Fri, 01 Jan 2027 17:28:42 +0530",
-        "source_link": "https://www.ndtv.com/india-news/fight-will-now-be-in-front-of-the-world-mohammed-shamis-estranged-wife-to-ndtv-12538345#publisher=newsstand"
+        "title": "Bharatiya Kisan Union Leader Shot Dead In UP: Cops",
+        "content": "Manoj Teotia died on the spot, police said.",
+        "image": "https://c.ndtvimg.com/2024-07/oia0qjtg_police-generic_625x300_30_July_24.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 02 Jan 2027 00:38:29 +0530",
+        "source_link": "https://www.ndtv.com/india-news/bharatiya-kisan-union-mandhar-leader-shot-dead-in-ups-hapur-12539892#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Jammu & Kashmir Avalanche Updates:  Death Count In Gurez Tragedy Rises To 55",
-        "content": "Jammu & Kashmir Avalanche Updates",
-        "image": "https://c.ndtvimg.com/2026-12/s6owok9ba_jammu-and-kashmir-avalanche_625x300_31_December_26.jpeg",
-        "published": "Fri, 01 Jan 2027 17:28:26 +0530",
-        "source_link": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand"
+        "title": "'Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+        "content": "Chief Minister VD Satheesan ordering a detailed inquiry.",
+        "image": "https://c.ndtvimg.com/2026-05/7ss846g8_satheesan-pti_625x300_13_May_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 02 Jan 2027 00:02:32 +0530",
+        "source_link": "https://www.ndtv.com/india-news/ayodhya-consecration-day-marked-on-kerala-calendar-probe-ordered-after-row-12539898#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Murder Accused Hacked To Death In Front Of Cops In Maharashtra's Nanded",
-        "content": "The victim was a murder accused and was brought to court for a hearing.",
-        "image": "https://c.ndtvimg.com/2027-01/jm61jlejp_men-hacked-to-death_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 16:55:11 +0530",
-        "source_link": "https://www.ndtv.com/india-news/murder-accused-hacked-to-death-by-men-in-front-of-cops-in-maharashtras-nanded-12538517#publisher=newsstand"
+        "title": "Army Rescues 120 In Avalanche-Hit Gurez, Mobile Services Restored In Niru",
+        "content": "Evacuation from Niru and Baraub is still continuing as part of the sustained rescue effort.",
+        "image": "https://c.ndtvimg.com/2027-01/xh2bbbrmv_gurez_625x300_01_January_27.png?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 02 Jan 2027 00:02:08 +0530",
+        "source_link": "https://www.ndtv.com/india-news/army-rescues-120-in-avalanche-hit-gurez-mobile-services-restored-in-niru-12539896#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "\"This Is Sadistic Pleasure\": KTR On Look Out Circular Against Wife",
-        "content": "KTR expressed confidence in the judicial process.",
-        "image": "https://c.ndtvimg.com/2024-03/uj9r2cg8_kt-rama-rao-ktr_625x300_26_March_24.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 16:30:49 +0530",
-        "source_link": "https://www.ndtv.com/india-news/this-is-sadistic-pleasure-ktr-on-look-out-circular-against-wife-12538441#publisher=newsstand"
+        "title": "'Let Sukhbir Badal Contest': Raja Warring's Gidderbaha Gambit In Punjab Polls",
+        "content": "Amarinder Singh Raja Warring is an MP at present.",
+        "image": "https://c.ndtvimg.com/2026-11/i98f33oo_amrinder-singh-raja-warring_625x300_17_November_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Sat, 02 Jan 2027 00:01:56 +0530",
+        "source_link": "https://www.ndtv.com/india-news/ready-to-take-on-sukhbir-badal-raja-warrings-gidderbaha-challenge-in-punjab-polls-12539893#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "'Will Be Sent To Frontline Soon': SOS Of 2 Indians Forced Into Russian Army",
-        "content": "The men have been identified as Sunny Kumar (22) and Ravi Kumar (45).",
-        "image": "https://c.ndtvimg.com/2027-01/yvb0a1h14_indian-men-in-russian-army_625x300_01_January_27.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 16:02:40 +0530",
-        "source_link": "https://www.ndtv.com/india-news/will-be-sent-to-frontline-soon-sos-of-2-indians-forced-into-russian-army-12538315#publisher=newsstand"
+        "title": "'Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+        "content": "On Monday the US carried out an airstrike on a naval shipyard in Havana",
+        "image": "https://c.ndtvimg.com/2026-12/mxddav2ae_us-strikes-cuba-cctv_625x300_30_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Fri, 01 Jan 2027 23:55:12 +0530",
+        "source_link": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Aid For More Women, Rs 8,300-Crore Clean Air Push: Delhi's New Year Plans",
-        "content": "The initiatives are set to take effect next week.",
-        "image": "https://c.ndtvimg.com/2025-06/9r98lci_rekha-gupta_625x300_20_June_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 16:01:49 +0530",
-        "source_link": "https://www.ndtv.com/india-news/aid-for-more-women-rs-8-300-crore-clean-air-push-delhis-new-year-plans-12538295#publisher=newsstand"
+        "title": "Armed Men Enter Home, Assault African Students Celebrating New Year In Punjab",
+        "content": "The PG owner noted that the incident happened at around 1 am on January 1.",
+        "image": "https://c.ndtvimg.com/2027-01/c96zlidhk_punjab-attack_625x300_01_January_27.jpeg",
+        "published": "Fri, 01 Jan 2027 23:50:18 +0530",
+        "source_link": "https://www.ndtv.com/india-news/armed-men-enter-home-assault-african-students-celebrating-new-year-in-punjab-12539875#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Stock Market Highlights, Sensex Today: Sensex, Nifty Close Flat, Oil Prices Rise",
-        "content": "Sensex Today, Stock Market, Nifty, Share Market Highlights",
-        "image": "https://c.ndtvimg.com/2026-12/gx9zq3882_share-market_625x300_11_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 15:35:31 +0530",
-        "source_link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-1-january-new-year-oil-price-12537010#publisher=newsstand"
+        "title": "Self-Styled Godman Asaram's Wife Dies In Vadodara",
+        "content": "File image of Asaram, who is currently lodged in Jodhpur jail.",
+        "image": "https://c.ndtvimg.com/2026-04/hi9rlve4_asaram-bapu-news_625x300_28_April_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Fri, 01 Jan 2027 23:47:47 +0530",
+        "source_link": "https://www.ndtv.com/india-news/self-styled-godman-asarams-wife-dies-in-vadodara-12539870#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "AI, Nuclear Energy: Gautam Adani Outlines 5 Big Bets For India's Future",
-        "content": "He described the five investments as interconnected rather than separate business verticals.",
-        "image": "https://c.ndtvimg.com/2026-08/kkr1ea4c_gautam-adani_625x300_31_August_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 14:55:04 +0530",
-        "source_link": "https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand"
+        "title": "Trump Says Iran Is \"Misbehaving\" But No \"Imminent\" Strikes Planned Against It",
+        "content": "Trump has repeatedly said he could resume strikes on Iran",
+        "image": "https://c.ndtvimg.com/2024-11/6v4uurv_donald-trump_625x300_12_November_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Fri, 01 Jan 2027 23:46:15 +0530",
+        "source_link": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "UK Enters New Year With Law Barring Cigarettes To Anyone Born After 2008",
-        "content": "In the UK, cigarettes sold legally are extremely expensive so many smokers buy contraband.",
-        "image": "https://c.ndtvimg.com/2027-01/1o4c5g74q_uk-cigarettes_625x300_01_January_27.jpeg",
-        "published": "Fri, 01 Jan 2027 14:50:38 +0530",
-        "source_link": "https://www.ndtv.com/world-news/uk-enters-new-year-with-law-barring-cigarettes-to-anyone-born-after-2008-12538051#publisher=newsstand"
+        "title": "Girl Found \"Wandering\" In Tamil Nadu's Theni. Police Rescue Reveals Rape Horror",
+        "content": "Police have identified two persons in connection with the case and are questioning them.",
+        "image": "https://c.ndtvimg.com/2026-10/99nlqmgk_tamil-nadu-police-generic-_625x300_08_October_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Fri, 01 Jan 2027 23:40:08 +0530",
+        "source_link": "https://www.ndtv.com/india-news/minor-girl-allegedly-gang-raped-in-tamil-nadus-thanjavur-12539847#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "Internet Will Never Be The Same Again: Ashwini Vaishnaw's AI Warning",
-        "content": "Electronics and Information Technology Minister Ashwini Vaishnaw.",
-        "image": "https://c.ndtvimg.com/2026-12/lws3hdp37_ashwini-vaishnaw-ani_625x300_24_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-        "published": "Fri, 01 Jan 2027 14:28:01 +0530",
-        "source_link": "https://www.ndtv.com/business-news/internet-will-never-be-the-same-again-ashwini-vaishnaws-ai-warning-12537975#publisher=newsstand"
+        "title": "7 Sabarimala Devotees Burnt Alive As Truck Rams 2 Cars On Andhra Highway",
+        "content": "At least eight people have died in a horrific accident on Bengaluru-Hyderabad highway.",
+        "image": "https://c.ndtvimg.com/2027-01/n2s1atgwg_andhra-fire_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+        "published": "Fri, 01 Jan 2027 23:08:22 +0530",
+        "source_link": "https://www.ndtv.com/india-news/8-burnt-alive-as-cars-ram-into-truck-on-highway-in-andhra-blow-up-in-flames-hyderabad-bengaluru-telangana-karimnagar-12539280#publisher=newsstand"
     },
     {
         "category": "India",
-        "title": "'Reject, refute, condemn': India hits back at Pakistan over Bangladesh claim",
+        "title": "Trapped under 15 feet of snow: How Gurez villagers' night of fear turned tragic",
+        "content": "Residents of Gund Gul Sheikh stayed awake all night, wearing shoes and socks in anticipation of danger, before a massive avalanche struck as they prepared breakfast. The disaster in Jammu and Kashmir's Gurez sector has killed 31 people, with 25 still missing. Army, Air Force and other teams are carrying out rescue and evacuation operations in the remote snowbound region.",
+        "image": "https://static.toiimg.com/photo/msid-137220763,imgsize-1676631.cms",
+        "published": "Fri, 01 Jan 2027 15:30:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/city/srinagar/they-were-making-breakfast-after-a-night-without-sleep-when-tragedy-struck-the-harrowing-story-of-gurez-villagers-who-kept-their-shoes-and-socks-on-in-fear-before-a-massive-avalanche-claimed-31-lives/articleshow/137220666.cms"
+    },
+    {
+        "category": "India",
+        "title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+        "content": "India said immigration procedures were followed in denying entry to Maldivian official Mohamed Latheef at Chennai airport, amid tensions over President Mohamed Muizzu's allegations of undue Indian influence. Government sources cited Latheef's alleged anti-India activities and association with the 'India Out' campaign. The MEA reiterated India's commitment to friendly and longstanding ties with Maldives under its Neighbourhood First policy.",
+        "image": "https://static.toiimg.com/photo/msid-137233213,imgsize-1553679.cms",
+        "published": "Sat, 02 Jan 2027 00:38:31 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms"
+    },
+    {
+        "category": "India",
+        "title": "Hormuz crisis turns Indian ports into transshipment hubs",
+        "content": "Indian ports, particularly government-owned major ports, are emerging as safe havens for vessels amid attacks on ships around the Strait of Hormuz. Container transshipment surged over 270% during April-November year-on-year. Kandla port handled 35.8 million tonnes of transshipment cargo till December 26, compared with 1.2 million tonnes last year, as shipowners increasingly shift cargo transfers to India's west coast.",
+        "image": "https://static.toiimg.com/photo/msid-137233624,imgsize-1257157.cms",
+        "published": "Sat, 02 Jan 2027 01:33:44 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hubs/articleshow/137233605.cms"
+    },
+    {
+        "category": "India",
+        "title": "Amid Hasina row, PM Modi and Tarique Rahman hit reset",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-47529300.cms",
-        "published": "Fri, 01 Jan 2027 16:45:54 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/reject-refute-condemn-india-hits-back-at-pakistan-over-bangladesh-claim/articleshow/137222610.cms"
+        "image": "https://static.toiimg.com/photo/msid-137233753,imgsize-1321825.cms",
+        "published": "Sat, 02 Jan 2027 02:10:19 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/amid-hasina-row-pm-modi-and-tarique-rahman-hit-reset/articleshow/137233750.cms"
     },
     {
         "category": "India",
-        "title": "Another avalanche strikes J&amp;K's Gurez; more casualties feared in the valley",
+        "title": "7 burnt alive in Andhra as India sees 30 road deaths on 1st day of year",
+        "content": "At least 30 people were killed and 20 injured in multiple road accidents across India since December 31. Andhra Pradesh reported the deadliest crash, with seven people burnt alive after a container truck collided with vehicles on NH-44. Other fatal accidents were reported in Tirupati, Haryana, West Bengal, Kolkata, Uttar Pradesh, Maharashtra and Odisha, with fog, speeding and suspected drunk driving among the factors.",
+        "image": "https://static.toiimg.com/photo/msid-137233287,imgsize-1305291.cms",
+        "published": "Sat, 02 Jan 2027 00:46:47 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms"
+    },
+    {
+        "category": "India",
+        "title": "Judge blocks Mamdani plan to protect gig workers from deactivation",
+        "content": "A federal judge blocked New York City from enforcing its delivery-worker deactivation law against Amazon, Uber and Instacart while their lawsuit proceeds. Scheduled for January 17, the measure would require apps to show just cause or economic grounds before removing drivers and give 120 days’ notice for economic deactivations. Judge Valerie Caproni cited likely contract arguments and questioned the issue’s scale. Amazon welcomed the ruling; the city defended protections.",
+        "image": "https://static.toiimg.com/photo/msid-136995158,imgsize-46284.cms",
+        "published": "Thu, 24 Dec 2026 00:40:59 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms"
+    },
+    {
+        "category": "India",
+        "title": "Satish Chandra Sharma hits the ground running, delimit panel writes to LS, states",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-137223743,imgsize-112816.cms",
-        "published": "Fri, 01 Jan 2027 17:22:20 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/another-avalanche-strikes-jks-gurez-13-bodies-recovered-from-abdulahan-village/articleshow/137223709.cms"
+        "image": "https://static.toiimg.com/photo/msid-137233675,imgsize-751574.cms",
+        "published": "Sat, 02 Jan 2027 01:39:47 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/india/sharma-hits-the-ground-running-delimit-panel-writes-to-lok-sabha-states/articleshow/137233663.cms"
     },
     {
         "category": "India",
-        "title": "Telangana Police issue LOC against KTR's wife in alleged IVF racket case",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-137219790,imgsize-42844.cms",
-        "published": "Fri, 01 Jan 2027 14:02:43 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/telangana-police-issue-loc-against-ktrs-wife-in-alleged-ivf-racket-case/articleshow/137219780.cms"
+        "title": "Louisiana man faced jail over parking dispute; court overturns punishment",
+        "content": "A Louisiana appeals court has overturned Landen Hewett’s contempt conviction and weekend jail sentence stemming from a townhouse parking dispute. Judges found no evidence that specific spaces were assigned to the plaintiffs’ units and said Hewett lacked clear notice of the alleged restraining-order violation. The court vacated the penalties, including a $500 fine and attorney’s fees, and sent the matter back to district court.",
+        "image": "https://static.toiimg.com/photo/msid-137190827,imgsize-1082595.cms",
+        "published": "Sat, 02 Jan 2027 03:02:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-was-ordered-to-spend-three-weekends-in-jail-and-pay-500-in-a-dispute-over-two-townhouse-parking-spaces-judges-have-now-thrown-out-the-punishment-after-finding-that-no-spaces-were-officially-assigned/articleshow/137190547.cms"
     },
     {
         "category": "India",
-        "title": "How Netanyahu is plotting Eisenkot government’s fall",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-137221637,imgsize-149382.cms",
-        "published": "Fri, 01 Jan 2027 15:51:34 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/middle-east/protests-political-manoeuvres-budget-trap-how-netanyahu-is-plotting-eisenkot-governments-fall/articleshow/137221227.cms"
-    },
-    {
-        "category": "India",
-        "title": "India, Pakistan swap nuclear info: Inside the 36-yr-old tradition",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-137214310,imgsize-91664.cms",
-        "published": "Fri, 01 Jan 2027 08:06:06 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/india-pakistan-to-swap-nuclear-info-today-inside-the-36-yr-old-tradition/articleshow/137214261.cms"
-    },
-    {
-        "category": "India",
-        "title": "Bank of Maharashtra customers report ‘zero balance’ after salary credit; bank responds",
-        "content": "Some Bank of Maharashtra customers in Mumbai were alarmed on January 1, 2027, when accounts showed zero balances after salaries had been credited. Government employees said their payments were processed, yet funds were not visible. The display issue raised fears of missing money or a cyberattack. Manager Abhishek Kumar said a technical glitch delayed balance updates, adding that salaries were untouched and balances would soon reappear.",
-        "image": "https://static.toiimg.com/photo/msid-137222633,imgsize-137746.cms",
-        "published": "Fri, 01 Jan 2027 16:37:43 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/technology/tech-news/some-bank-of-marashtra-customers-complain-of-zero-balance-in-their-accounts-after-salary-credit-bank-issues-clarification/articleshow/137222606.cms"
-    },
-    {
-        "category": "India",
-        "title": "Gurez avalanche: Visuals capture the scale of devastation in village",
-        "content": "",
-        "image": "https://static.toiimg.com/photo/msid-137223362,imgsize-71318.cms",
-        "published": "Fri, 01 Jan 2027 17:18:28 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/india/from-devastation-to-rescue-visuals-show-aftermath-of-gurez-avalanche-and-massive-evacuation-effort/articleshow/137222075.cms"
-    },
-    {
-        "category": "India",
-        "title": "Scottish mother, 61, faces losing 30-year council home over son's drug conviction",
-        "content": "South Lanarkshire Council has won its appeal to repossess Elaine McConnell’s home following her son’s drug conviction. McConnell, who had lived there since 1996, was unaware of his offence. A sheriff had refused possession, citing her health and long tenancy. The appeal court found no evidence eviction would disproportionately harm her wellbeing under Article 8, granting possession while leaving costs and removal unresolved.",
-        "image": "https://static.toiimg.com/photo/msid-137176831,imgsize-865842.cms",
-        "published": "Fri, 01 Jan 2027 17:01:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/uk/a-61-year-old-scottish-mother-in-poor-health-faces-losing-the-council-house-she-has-rented-for-30-years-because-of-her-sons-drug-conviction-a-sheriff-had-let-her-stay-but-an-appeal-court-has-sided-with-the-council/articleshow/137176801.cms"
-    },
-    {
-        "category": "India",
-        "title": "RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know",
-        "content": "The Reserve Bank of India will issue Rs 10 and Rs 20 banknotes with their existing designs and enhanced security features, including three-coloured ultraviolet fibres, clearer Gandhi watermarks and thicker, more durable paper. Existing notes will remain legal tender. The update applies to paper currency; although polymer materials were explored in an earlier procurement exercise, no polymer-based notes are being introduced pending trials and RBI decisions.",
-        "image": "https://static.toiimg.com/photo/msid-137220317,imgsize-147292.cms",
-        "published": "Fri, 01 Jan 2027 14:37:33 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms"
+        "title": "Succession battles to keep India Inc on edge",
+        "content": "India's prominent business families, including the Tatas, Kalyanis, TVS and Kapurs, face crucial succession and inheritance battles in 2027, with courts increasingly being called upon to settle disputes over ownership, control and family wealth. Failed mediation efforts have pushed key cases towards litigation, raising questions about corporate governance, professional management and the future of family-controlled conglomerates.",
+        "image": "https://static.toiimg.com/photo/msid-137233877,imgsize-1379411.cms",
+        "published": "Sat, 02 Jan 2027 02:44:08 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/india-business/succession-battles-to-keep-india-inc-on-edge/articleshow/137233858.cms"
     },
     {
         "category": "India",
@@ -273,131 +273,131 @@
     },
     {
         "category": "India",
-        "title": "British MP sparks racism row over Diljit Dosanjh's song at London New Year fireworks",
+        "title": "Irdai to reform policy wording, claim settlement &amp; disclosures",
         "content": "",
-        "image": "https://static.toiimg.com/photo/msid-137224047,imgsize-81479.cms",
-        "published": "Fri, 01 Jan 2027 17:37:22 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/uk/how-dare-they-british-mp-rupert-lowe-sparks-racism-row-over-diljit-dosanjhs-song-at-london-new-year-fireworks/articleshow/137223595.cms"
+        "image": "https://static.toiimg.com/photo/msid-137233765,imgsize-1018310.cms",
+        "published": "Sat, 02 Jan 2027 02:18:13 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/business/india-business/irdai-to-reform-policy-wording-claim-settlement-disclosures/articleshow/137233759.cms"
     },
     {
         "category": "India",
-        "title": "Flamingo escapes Kansas zoo, resurfaces alive on Texas coast 17 years later",
-        "content": "Flamingo Number 492 escaped Sedgwick County Zoo in Kansas during a June 2005 storm after keepers left its feathers unclipped. Another flamingo escaped with it, but the two split up: its companion moved north, while 492 travelled south to the Texas coast. Officials identified 492 by its leg band and chose not to capture it. Researchers confirmed a sighting in 2023; a 2024 report lacked photos verifying the band.",
-        "image": "https://static.toiimg.com/photo/msid-137190441,imgsize-35386.cms",
-        "published": "Fri, 01 Jan 2027 15:01:00 +0530",
-        "source_link": "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms"
+        "title": "Minnesota couple use ladder to rescue two people stranded on car in frozen lake",
+        "content": "While returning from Monticello, Minnesota couple Andrew and Gabby Ryski spotted two people stranded atop a car that had broken through Pelican Lake’s ice, about fifteen feet from shore. They used a ladder to help both occupants reach land safely, completing the rescue before deputies, firefighters, and medical personnel arrived. The teenagers were unharmed, and a later online post revealed one was connected to their neighbour’s family.",
+        "image": "https://static.toiimg.com/photo/msid-137181390,imgsize-727046.cms",
+        "published": "Sat, 02 Jan 2027 02:59:00 +0530",
+        "source_link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms"
     },
     {
         "category": "India",
-        "title": "After Madurai prison riots, 26 inmates transferred to jails across Tamil Nadu",
-        "content": "Two criminal cases registered against prisoners for attempt to murder, bid to escape",
-        "image": "https://th-i.thgim.com/public/incoming/o5b6tr/article71880095.ece/alternates/LANDSCAPE_1200/9864_31_12_2026_17_19_44_3_IMG_20261231_170251.JPG",
-        "published": "Fri, 01 Jan 2027 17:52:04 +0530",
-        "source_link": "https://www.thehindu.com/news/national/tamil-nadu/madurai-prison-riots-26-prisoners-transferred-to-jails-across-tamil-nadu/article71879835.ece"
-    },
-    {
-        "category": "India",
-        "title": "Teen girl from Uttar Pradesh with speech disability sexually assaulted by unidentified men in Thanjavur",
-        "content": "Thanjavur police detain two persons for questioning",
-        "image": "https://th-i.thgim.com/public/incoming/sjz2sv/article71880167.ece/alternates/LANDSCAPE_1200/iStock-543487746%206.jpg",
-        "published": "Fri, 01 Jan 2027 17:50:48 +0530",
-        "source_link": "https://www.thehindu.com/news/national/tamil-nadu/teen-girl-from-uttar-pradesh-with-speech-disability-sexually-assaulted-by-unidentified-men-in-thanjavur/article71879898.ece"
-    },
-    {
-        "category": "India",
-        "title": "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
-        "content": "Government and Army didn’t know about avalanches for three days, says CM Abdullah",
+        "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+        "content": "Rescue operations had to be halted as darkness set in and bad weather continued",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 17:50:23 +0530",
+        "published": "Sat, 02 Jan 2027 02:52:17 +0530",
         "source_link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
     },
     {
         "category": "India",
-        "title": "APCR moves Telangana Human Rights Commission over MEEM TV journalist’s arrest",
-        "content": "MBT leader Amjed Ullah Khan alleges that Hyderabad City Police, under the A. Revanth Reddy government, was attempting to silence critics of the AIMIM",
-        "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/4yh248/article71880072.ece/alternates/LANDSCAPE_1200/Meem%20tv%20presenter%20Habeeb%20Omer.jpeg",
-        "published": "Fri, 01 Jan 2027 17:44:31 +0530",
-        "source_link": "https://www.thehindu.com/news/national/telangana/apcr-moves-telangana-human-rights-commission-over-meem-tv-journalists-arrest/article71879943.ece"
+        "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+        "content": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
+        "image": "https://th-i.thgim.com/public/incoming/pex8t2/article71881527.ece/alternates/LANDSCAPE_1200/MEDICINE_BOXES_AND_DRUG_WAREHOUSE_04.jpg",
+        "published": "Sat, 02 Jan 2027 02:51:52 +0530",
+        "source_link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece"
     },
     {
         "category": "India",
-        "title": "‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service protest at Delhi’s Ramlila Maidan",
-        "content": "At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.",
-        "image": "https://th-i.thgim.com/public/incoming/u6qyak/article71879544.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2013.23.29.jpeg",
-        "published": "Fri, 01 Jan 2027 17:40:15 +0530",
-        "source_link": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
-    },
-    {
-        "category": "India",
-        "title": "Seven Andhra engineers, engineering students die in two road accidents on New Year’s Day",
-        "content": "Four B.Tech students were killed in Nandyal district and three software engineers near Tirupati",
-        "image": "https://th-i.thgim.com/public/todays-paper/tp-international/lw2hhr/article71843112.ece/alternates/LANDSCAPE_1200/UAE-ACCIDENT_GKG6SGVED1M.3.jpg.jpg",
-        "published": "Fri, 01 Jan 2027 17:39:49 +0530",
-        "source_link": "https://www.thehindu.com/news/national/andhra-pradesh/seven-andhra-engineers-engineering-students-die-in-two-road-accidents-on-new-years-day/article71879976.ece"
-    },
-    {
-        "category": "India",
-        "title": "Kerala State Electricity Board creates dedicated team for speedy BESS development",
-        "content": "The decision comes at a time when the KSEB has commissioned one large BESS unit, at Mulleria in Kasaragod, and is hoping to have four more ready by March this year for the summer months",
-        "image": "https://th-i.thgim.com/public/incoming/wtfn77/article71880135.ece/alternates/LANDSCAPE_1200/IMG_BL22_BESS_2_1_B0EU8U9S.jpg",
-        "published": "Fri, 01 Jan 2027 17:39:47 +0530",
-        "source_link": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece"
-    },
-    {
-        "category": "India",
-        "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
-        "content": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions",
+        "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+        "content": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 17:39:33 +0530",
-        "source_link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+        "published": "Sat, 02 Jan 2027 02:48:22 +0530",
+        "source_link": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
     },
     {
         "category": "India",
-        "title": "Mahanadi Water Disputes Tribunal completes hearing, reserves order",
-        "content": "Odisha Advocate General Pitambar Acharya, who attended the tribunal's hearing on the concluding day, said both states have submitted their affidavits to resolve the issue amicably and agreed to abide by its decision",
-        "image": "https://th-i.thgim.com/public/incoming/ufxzvg/article71880129.ece/alternates/LANDSCAPE_1200/20240721003L.jpg",
-        "published": "Fri, 01 Jan 2027 17:35:15 +0530",
-        "source_link": "https://www.thehindu.com/news/national/mahanadi-water-disputes-tribunal-completes-hearing-reserves-order/article71880098.ece"
+        "title": "U.P. government forms panel to probe alleged irregularities in TGT-PGT exam",
+        "content": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continued protest in Prayagraj alleging irregularities in the examination held between December 15-24",
+        "image": "https://th-i.thgim.com/public/incoming/flh5nn/article71881525.ece/alternates/LANDSCAPE_1200/20270101748L.jpg",
+        "published": "Sat, 02 Jan 2027 02:27:05 +0530",
+        "source_link": "https://www.thehindu.com/news/national/uttar-pradesh/up-government-forms-panel-to-probe-alleged-irregularities-in-tgt-pgt-exam/article71881172.ece"
     },
     {
         "category": "India",
-        "title": "Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along with host of security features",
-        "content": "New additions include UV fibres and anti-counterfeiting/copying mechanism",
+        "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+        "content": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+        "image": "https://th-i.thgim.com/public/incoming/213nz8/article71881523.ece/alternates/LANDSCAPE_1200/3col_with_2col_G7MGM561B.3.jpg.jpg",
+        "published": "Sat, 02 Jan 2027 02:18:17 +0530",
+        "source_link": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece"
+    },
+    {
+        "category": "India",
+        "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+        "content": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+        "image": "https://th-i.thgim.com/public/incoming/vf9c1b/article71881522.ece/alternates/LANDSCAPE_1200/20270101186L.jpg",
+        "published": "Sat, 02 Jan 2027 01:53:28 +0530",
+        "source_link": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece"
+    },
+    {
+        "category": "India",
+        "title": "Two teenagers drown during New Year sea outing in Kollam",
+        "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 17:31:19 +0530",
-        "source_link": "https://www.thehindu.com/news/national/telangana/telanganas-new-pattadar-passbooks-to-have-land-parcel-map-bhu-dhar-number-along-with-host-of-security-features/article71879665.ece"
+        "published": "Sat, 02 Jan 2027 01:45:34 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece"
     },
     {
         "category": "India",
-        "title": "Discontent brews in Punjab Congress after release of first candidate list",
-        "content": "Punjab Congress president Pargat Singh says discussions on all 117 Assembly seats in Punjab were held and the party will announce its decisions in the coming days",
-        "image": "https://th-i.thgim.com/public/incoming/gmj2pu/article71879971.ece/alternates/LANDSCAPE_1200/20261218517L.jpg",
-        "published": "Fri, 01 Jan 2027 17:27:53 +0530",
-        "source_link": "https://www.thehindu.com/news/national/punjab/discontent-brews-in-punjab-congress-after-release-of-first-candidate-list/article71879789.ece"
+        "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+        "content": "",
+        "image": "https://th-i.thgim.com/public/incoming/xwrye2/article71881489.ece/alternates/LANDSCAPE_1200/kochi_metro_02.jpg",
+        "published": "Sat, 02 Jan 2027 01:31:06 +0530",
+        "source_link": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece"
     },
     {
         "category": "India",
-        "title": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
-        "content": "Jairam Ramesh said a seven-year transition for PhonePe and Google Pay shows a lack of seriousness, after the NPCI extended the deadline for its 30% market share cap on UPI apps to December 31, 2027",
-        "image": "https://th-i.thgim.com/public/incoming/g5a3ip/article71880093.ece/alternates/LANDSCAPE_1200/20261229280L.jpg",
-        "published": "Fri, 01 Jan 2027 17:27:08 +0530",
-        "source_link": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece"
+        "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+        "content": "",
+        "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/g461xk/article71880864.ece/alternates/LANDSCAPE_1200/dam-15.jpeg",
+        "published": "Sat, 02 Jan 2027 00:56:00 +0530",
+        "source_link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece"
     },
     {
         "category": "India",
-        "title": "Hafiz Saeed's trial in Pahalgam terror attack case has begun, says NIA",
-        "content": "Hafiz Saeeds trial in Pahalgam terror attack case has begun says NIA",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/hafiz-saeed-lashkar-e-taiba-the-resistance-front-kashmir-trf-pahalgam-terror-attack-national-investi-014123978-16x9_0.png?VersionId=xyv1C4nwnS8oKesworQph6rN9BnQ3aVe",
-        "published": "Fri, 01 Jan 2027 16:00:26 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/hafiz-saeed-terrorist-pakistan-trial-begins-2025-pahalgam-terror-attack-case-nia-trf-lashkar-e-taiba-itspc-3073133-2027-01-01?utm_source=rss"
+        "title": "Two held in Tirupattur for possession of ganja",
+        "content": "",
+        "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/dtpmw5/article71880813.ece/alternates/LANDSCAPE_1200/ganja-32.jpeg",
+        "published": "Sat, 02 Jan 2027 00:55:35 +0530",
+        "source_link": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece"
     },
     {
         "category": "India",
-        "title": "13 bodies recovered from snow-hit J&K's Abdulahan village; area cut off since Dec 25",
-        "content": "bodies recovered from snowhit JKs Abdulahan village area cut off since Dec",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/another-avalanche-tragedy-hits-jammu-and-kashmir-012233895-16x9_0.jpeg?VersionId=LT1L8aOFRxYHyDrwBQBOX5dGXkTHxPul",
-        "published": "Fri, 01 Jan 2027 17:46:03 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/13-bodies-recovered-from-snow-hit-abdulahan-village-in-jk-area-near-loc-cut-off-since-december-25-3073263-2027-01-01?utm_source=rss"
+        "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+        "content": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
+        "image": "https://th-i.thgim.com/public/incoming/jvwxeh/article71881490.ece/alternates/LANDSCAPE_1200/IMG-20270101-WA0034.JPG",
+        "published": "Sat, 02 Jan 2027 00:54:35 +0530",
+        "source_link": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece"
+    },
+    {
+        "category": "India",
+        "title": "NIA arrests key accused in Manipur ethnic violence from Odisha’s Angul",
+        "content": "The accused, identified as Sinthuingaam Kamei, alias S. Kamson, also known as Kish Kamson, was arrested in Nalco Nagar in Angul, they said",
+        "image": "https://th-i.thgim.com/public/incoming/ahpc81/article71881510.ece/alternates/LANDSCAPE_1200/PTI11_19_2025_000415B.jpg",
+        "published": "Sat, 02 Jan 2027 00:54:32 +0530",
+        "source_link": "https://www.thehindu.com/news/national/nia-arrests-key-accused-in-manipur-ethnic-violence-from-odishas-angul/article71881455.ece"
+    },
+    {
+        "category": "India",
+        "title": "Villages swallowed by snow, houses crushed: How avalanches ravaged Gurez",
+        "content": "Villages swallowed by snow houses crushed How avalanches ravaged Gurez",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/kashmir-valley-015123718-16x9_0.jpg?VersionId=TwpxtUur9agiRYczsjPdeIgTUJKdcRAJ",
+        "published": "Fri, 01 Jan 2027 19:30:29 +0530",
+        "source_link": "https://www.indiatoday.in/india/story/jammu-kashmir-gurez-valley-avalanches-64-dead-23-missing-3073323-2027-01-01?utm_source=rss"
+    },
+    {
+        "category": "India",
+        "title": "Train ticket bookings set for big upgrade as Railways revamps 40-year-old system",
+        "content": "Train ticket bookings set for big upgrade as Railways revamps yearold system",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/indian-railways-will-overhaul-its-reservation-system-and-introduce-24-new-amrit-bharat-services-012749947-16x9_0.jpg?VersionId=LMp0PXcKVoorimAPdAH14MITihQZZVSp",
+        "published": "Fri, 01 Jan 2027 19:46:18 +0530",
+        "source_link": "https://www.indiatoday.in/india/story/indian-railways-prs-overhaul-six-fold-ticket-booking-boost-amrit-bharat-trains-3073352-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
@@ -409,51 +409,51 @@
     },
     {
         "category": "India",
-        "title": "Gurez avalanche toll rises to 51; rescue team battle snow, Army choppers deployed",
-        "content": "Gurez avalanche toll rises to  rescue team battle snow Army choppers deployed",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/rescue-personnel-clear-snow-during-ongoing-rescue-and-relief-operations-following-a-massive-avalanch-013614204-16x9_0.jpg?VersionId=McY2oyaIhjQ82lUVZ8Bvn1dYp_97JZNM",
-        "published": "Fri, 01 Jan 2027 07:13:54 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/gurez-avalanche-deaths-rescue-missing-search-operations-ndrf-army-jammu-and-kashmir-snow-weather-warning-3072942-2027-01-01?utm_source=rss"
+        "title": "India's Asia Cup uncertainty leaves ACC chief Mohsin Naqvi frustrated",
+        "content": "Indias Asia Cup uncertainty leaves ACC chief Mohsin Naqvi frustrated",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/mohsin-naqvi-142608987-16x9.jpg?VersionId=S_VMfd0RY5cvlYkQ8cF76tvK7_F2IO4O",
+        "published": "Fri, 01 Jan 2027 16:38:35 +0530",
+        "source_link": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-asia-cup-2026-participation-bangladesh-asian-cricket-council-3073177-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "CM, yet using such language: SP slams Himanta over Aurangzeb remark on Akhilesh",
-        "content": "CM yet using such language SP slams Himanta over Aurangzeb remark on Akhilesh",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/cm--yet-using-such-language-sp-slams-himanta-biswa-sarma-over-aurangzeb-remark-on-akhilesh-yadav-011417526-16x9_0.jpg?VersionId=mkEC49gE1lKI0FzEMvRkdYY1VdQVC0yv",
-        "published": "Fri, 01 Jan 2027 17:01:12 +0530",
-        "source_link": "https://www.indiatoday.in/elections/assembly/story/rajeev-rai-slams-himanta-biswa-sarma-akhilesh-yadav-aurangzeb-comparison-samajwadi-party-bjp-3073162-2027-01-01?utm_source=rss"
+        "title": "Will settle score in UP polls: Neha Bora joins students' protest in Prayagraj",
+        "content": "Will settle score in UP polls Neha Bora joins students protest in Prayagraj",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/will-settle-score-in-up-polls-neha-bora-joins-protest-over-alleged-ai-use-in-exams-011449957-16x9_0.png?VersionId=YzuuvA7U2PTVbUKJQ5m1TBNWoq49mFEc",
+        "published": "Fri, 01 Jan 2027 23:46:15 +0530",
+        "source_link": "https://www.indiatoday.in/elections/assembly/story/up-tgt-pgt-exams-students-protest-demand-cancellation-over-ai-question-paper-claims-neha-bora-threaten-electoral-backlash-prayagraj-uttar-pradeshptag-3073431-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "Gurez residents warned of avalanche, appealed to administration a month before",
-        "content": "Gurez residents warned of avalanche appealed to administration a month before",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/in-the-video--the-residents-said-their-demand-for-protective-barriers-had-been-pending-for-a-long-ti-01254637-16x9_0.png?VersionId=85VgTT23mtTib3CWlJKbG7uZKaF7KfpG",
-        "published": "Fri, 01 Jan 2027 09:56:30 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/gurez-avalanche-kills-65-after-villagers-sought-snow-barriers-3072979-2027-01-01?utm_source=rss"
+        "title": "Salman Khan shares bruised-eye pic after affectionate Iulia Vantur photo, fans react",
+        "content": "Salman Khan shares bruisedeye pic after affectionate Iulia Vantur photo fans react",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/salman-khan-shares-bruised-eye-pic-after-affectionate-iulia-vantur-photo--fans-react-014243627-16x9_0.jpg?VersionId=x80A2p1zTOZbxk27F0NJMKhljr8JIZZn",
+        "published": "Fri, 01 Jan 2027 22:15:26 +0530",
+        "source_link": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-bruised-eye-photo-iulia-vantur-hug-fan-reactions-3073487-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "AI-made question paper? UP job aspirants protest, Yogi steps in amid Oppn heat",
-        "content": "AImade question paper UP job aspirants protest Yogi steps in amid Oppn heat",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/police-stop-tgt-pgt-aspirants-marching-towards-the-upessc-headquarters-in-prayagraj-on-december-30-011319107-16x9_0.jpg?VersionId=ztTJ5KD3yhyKUAb5fKqdz709_em8upU3",
-        "published": "Fri, 01 Jan 2027 16:36:08 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/up-tgt-pgt-teacher-recruitment-exam-ai-question-paper-protest-prayagraj-yogi-adityanath-akhilesh-rahul-itspc-3073122-2027-01-01?utm_source=rss"
+        "title": "Close neighbours: PM Modi replies to Tarique Rahman's New Year message",
+        "content": "Close neighbours PM Modi replies to Tarique Rahmans New Year message",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/ties-to-reset-in-2027-pm-modi-responds-to-bangladesh-counterpart-012507377-16x9_0.png?VersionId=3CTNADePk4FQG7CcJgv_TSkrgiO5PpZd",
+        "published": "Fri, 01 Jan 2027 18:52:29 +0530",
+        "source_link": "https://www.indiatoday.in/india/story/close-neighbours-bound-by-deep-rooted-ties-pm-modi-replies-to-tarique-rahmans-new-year-message-3073321-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "To the men dancing shirtless in the snow, please stop",
-        "content": "To the men dancing shirtless in the snow please stop",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/videos-of-men-dancing-shirtless-in-snow-is-going-viral-013635827-16x9_0.jpg?VersionId=SnjCMGn2NMNnH2n_UR1B1xcc56HOF4iG",
-        "published": "Fri, 01 Jan 2027 12:07:50 +0530",
-        "source_link": "https://www.indiatoday.in/lifestyle/society/story/to-the-men-dancing-shirtless-in-the-snow-please-stop-3072661-2027-01-01?utm_source=rss"
+        "title": "7 Sabarimala pilgrims burnt alive as container truck rams cars in Andhra",
+        "content": "Sabarimala pilgrims burnt alive as container truck rams cars in Andhra",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/andhra-pradesh-01434739-16x9_0.png?VersionId=gC3FeWpoiohTjhcDYhb3hhZOK198d_YS",
+        "published": "Fri, 01 Jan 2027 22:16:19 +0530",
+        "source_link": "https://www.indiatoday.in/india/andhra-pradesh/story/andhra-pradesh-road-accident-seven-sabarimala-pilgrims-killed-vehicle-fire-3073488-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
-        "title": "Bank of Maharashtra cyber fraud accused linked to Chinese national, crypto trail emerges",
-        "content": "Bank of Maharashtra cyber fraud accused linked to Chinese national crypto trail emerges",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/cyber-fraud-at-bank-of-maharashtra-015457250-16x9_0.png?VersionId=adyvv8UNhiGa3ptc3CcyIGgBnfg0.YjG",
-        "published": "Fri, 01 Jan 2027 16:21:56 +0530",
-        "source_link": "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyberattack-accused-linked-to-chinese-national-converted-stolen-funds-into-cryptocurrency-3073156-2027-01-01?utm_source=rss"
+        "title": "Zero balance after salary SMS: Bank of Maharashtra explains New Year glitch",
+        "content": "Zero balance after salary SMS Bank of Maharashtra explains New Year glitch",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/bom-shares-were-down-621-per-cent-at-8816-apiece--taking-their-one-week-fall-to-1387-per-cent-215314250-16x9.png?VersionId=Q0WmUc8WOoQMA2S4UW5I5Yiaamks07Rg",
+        "published": "Fri, 01 Jan 2027 16:17:28 +0530",
+        "source_link": "https://www.indiatoday.in/technology/news/story/salary-sms-received-balance-shows-zero-bank-of-maharashtra-explains-what-went-wrong-with-employee-accounts-3073141-2027-01-01?utm_source=rss"
     },
     {
         "category": "India",
@@ -481,99 +481,115 @@
     },
     {
         "category": "India",
-        "title": "Sikkim rolls out online permit system for tourists visiting protected areas",
-        "content": "Sikkim rolls out online permit system for tourists visiting protected areas",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/India_News_Parliament_Generic_1797498126882_LUQI_1797498168542_j981_31e3255f-73dd-41f6-9e64-cf6fb349f09d_RlXQ.png",
-        "published": "Fri, 01 Jan 2027 17:44:58 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/sikkim-rolls-out-online-permit-system-for-tourists-visiting-protected-areas-101798805698385.html"
+        "title": "BJP earned 5.8 times over Cong, spent 3.3 times more in FY26",
+        "content": "BJP reported  ₹3,178 crore income and  ₹1,789 crore spending in 2025-26, far above Congress, as both parties’ finances fell from election-year highs.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/The-breakup-of-expenses-shows-that-the-three-bigge_1798831591789_jz8W.jpg",
+        "published": "Sat, 02 Jan 2027 00:51:39 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/bjp-earned-five-times-over-cong-spent-3-3-times-more-in-fy26-101798831299632.html"
     },
     {
         "category": "India",
-        "title": "13 killed, 1 missing in another avalanche-hit village in J-K's Gurez valley, says police",
-        "content": "13 killed, 1 missing in another avalanche-hit village in J-K's Gurez valley, says police",
-        "image": "https://images.hindustantimes.com/static/breaking-news/BreakingNews_1600x900.jpg",
-        "published": "Fri, 01 Jan 2027 17:44:02 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/13-killed-1-missing-in-another-avalanche-hit-village-in-j-ks-gurez-valley-says-police-101798805356305.html"
+        "title": "NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats",
+        "content": "The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/NBEMS_1798805314906_P0DW_1798805335835_MmZn_b8ffd738-d40d-40af-999e-70d963ad2a67_ifyP.png",
+        "published": "Fri, 01 Jan 2027 23:29:24 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/neetpg-cut-off-lowered-by-10-percentile-for-all-categories-to-fill-vacant-pg-seats-101798804462381.html"
     },
     {
         "category": "India",
-        "title": "Alliance works when it’s respectable, weak ones don’t last: Congress leader amid SP seat talks",
-        "content": "\"An alliance only works and delivers results when it is respectable; a weak, one-sided alliance does not last,” he told reporters.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/UP_Congress_1798804976353_f4Yk_1798804976470_aVM6_6e13e167-cc69-41df-b271-c5a61ecf4a5a_jh4C.png",
-        "published": "Fri, 01 Jan 2027 17:34:45 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/congress-samajwadi-party-uttar-pradesh-elections-2027-alliance-seat-sharing-news-rajendra-pal-gautam-101798804920597.html"
+        "title": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+        "content": "The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/ANI-20261128537-0_1798823424490_5ZdO_1798823448509_M22l_a0eee9c6-7989-4d71-b7c6-cfa020804546_4enA.jpg",
+        "published": "Fri, 01 Jan 2027 23:06:31 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/change-of-govt-can-t-end-trial-rajasthan-hc-reopens-1988-case-against-bjp-state-president-ex-mla-101798822977667.html"
     },
     {
         "category": "India",
-        "title": "Pregnant woman, husband killed as SUV crashes into car, trailer in Rajasthan’s Nagaur, 5 injured",
-        "content": "The couple was travelling to Nagaur for a pregnancy check-up when their SUV collided with a car and an oncoming trailer, leaving five others injured.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Five-Jaipur-residents-were-injured-after-an-SUV-co_1798805066933_w029.jpg",
-        "published": "Fri, 01 Jan 2027 17:34:33 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/pregnant-woman-husband-killed-as-suv-crashes-into-car-trailer-in-rajasthan-s-nagaur-5-injured-101798805073982.html"
+        "title": "Kerala court sentences man to 10 years in jail for sexually abusing daughter",
+        "content": "Thiruvananthapuram Fast Track Special Court judge Anju Meera Birla also imposed a fine of  ₹27,000 on the accused.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/court_gavel_1752679063598_1752679063858_1798824653001_veeT_4e6c92ff-fe31-49bd-a1be-5f2bd4882133_Yrsq.jpg",
+        "published": "Fri, 01 Jan 2027 23:03:04 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/kerala-court-sentences-man-to-10-years-in-jail-for-sexually-abusing-daughter-101798824122806.html"
     },
     {
         "category": "India",
-        "title": "Three killed as motorcycle collides head-on with ambulance in Assam’s Biswanath: Police",
-        "content": "Three men were killed in Assam’s Biswanath district after their motorcycle collided head-on with an ambulance while returning from a New Year party.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Police-said-the-three-men-were-riding-without-helm_1798804046811_dgB1.jpg",
-        "published": "Fri, 01 Jan 2027 17:16:33 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/three-killed-as-motorcycle-collides-head-on-with-ambulance-in-assam-s-biswanath-police-101798803993998.html"
+        "title": "TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in",
+        "content": "A second breach can bring up to 14 days off air and a sixth can mean cancellation, but action is not automatic and the Centre decides after a hearing.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/photo-1560169897-fc_1798822017095_CFFN_1798822017264_J2MY_5dd2deba-553c-47e2-b65f-5f4893aad049_gt7n.jpg",
+        "published": "Fri, 01 Jan 2027 22:58:23 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/tv-radio-broadcasters-can-face-suspension-of-up-to-7-days-for-first-breach-as-centres-new-telecom-rules-kick-in-101798821678266.html"
     },
     {
         "category": "India",
-        "title": "Four engineering students killed as car hits motorcycle, rams tractor in Andhra Pradesh’s Nandyal: Police",
-        "content": "Four engineering students from Kurnool died after their Hyundai Creta hit a motorcycle and rammed into a tractor near Brahmanakotkur in Nandyal.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/The-students-were-travelling-to-Rollapadu-Bird-San_1798802846534_y52T.jpg",
-        "published": "Fri, 01 Jan 2027 16:57:29 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/four-engineering-students-killed-as-car-hits-motorcycle-rams-tractor-in-andhra-pradesh-s-nandyal-101798802849851.html"
+        "title": "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers",
+        "content": "\"First, we have to wipe out the BJP. If our candidates do not win, how will anyone move forward?\" Akhilesh Yadav said.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/akhilesh_yadav_1798823096997_Dnkn_1798823097132_GabQ_85be0c5d-e30c-412b-a3a7-e9d1e4066210_Swb0.jpg",
+        "published": "Fri, 01 Jan 2027 22:39:46 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/akhilesh-yadav-takes-dig-at-congress-stresses-winnability-as-rift-over-uttar-pradesh-elections-2027-pact-simmers-seat-sharing-101798822925377.html"
     },
     {
         "category": "India",
-        "title": "858 illegal immigrants from Bangladesh apprehended in 2026: Himanta",
-        "content": "858 illegal immigrants from Bangladesh apprehended in 2026: Himanta",
-        "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/India_News_Parliament_Generic_1797498126882_LUQI_1797498168542_j981_31e3255f-73dd-41f6-9e64-cf6fb349f09d_RlXQ.png",
-        "published": "Fri, 01 Jan 2027 16:56:34 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/858-illegal-immigrants-from-bangladesh-apprehended-in-2026-himanta-101798802795030.html"
+        "title": "7 charred to death as truck collides with two cars on Andhra highway, CM Naidu condoles demise",
+        "content": "The truck reportedly lost control following a tyre burst and rammed into two cars and a motorcycle on the national highway.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/PTI01-01-2027-000435B-0_1798822265048_7yK8_1798822283680_qrhU_b1bd37df-8c4c-44f9-bc5a-3b38f5f8da86_RJrT.jpg",
+        "published": "Fri, 01 Jan 2027 22:24:32 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/7-charred-to-death-as-truck-collides-with-two-cars-on-andhra-highway-cm-naidu-condoles-demise-101798822096379.html"
     },
     {
         "category": "India",
-        "title": "New rules for WhatsApp, banking, farm loans; 10 changes in New Year 2027",
-        "content": "From January 1, 2027, new rules will affect messaging apps, banking, air travel, e-commerce, telecom services, vehicle resale and farm loans.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/78bcccc1-b230-4d9c-beec-e72b94935967_1798798235669_Gz3A_1798798239987_FYtU_ac3bfa9c-9a0d-4389-835b-c0a089a3b435_rlfS.png",
-        "published": "Fri, 01 Jan 2027 16:49:52 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/new-year-2027-new-rules-for-whatsapp-banking-farm-loans-10-changes-you-should-know-101798795871956.html"
+        "title": "72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops",
+        "content": "A total of 120 people were evacuated as search and rescue operations were carried out over Thursday and Friday amid extremely bad weather conditions.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Gurez_1798815873600_2Pyn_1798815873756_55Kf_4c5e411f-309a-42ec-9ba8-00ad2878a213_0Oyp.jpg",
+        "published": "Fri, 01 Jan 2027 22:01:20 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-avalanche-in-multiple-villages-of-gurez-and-tulail-death-toll-missing-rescue-ops-police-101798814314253.html"
     },
     {
         "category": "India",
-        "title": "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD",
-        "content": "The IMD has issued a warning for heavy rainfall and snowfall in Jammu and Kashmir and Himachal Pradesh on January 3.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/khuhk_1798797031196_yEGi_1798797031459_E8ux_401bd5fe-1091-48a3-90a8-cc0cf1956d5d_wgQc.jpg",
-        "published": "Fri, 01 Jan 2027 16:44:01 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-likely-to-see-heavy-snowfall-on-january-3-due-to-western-disturbances-temp-to-rise-in-nct-delhi-imd-101798795041671.html"
+        "title": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+        "content": "Ten of the 13 victims came from Assam, and two belonged to Meghalaya; one is yet to be identified. The last three bodies were recovered on December 31.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/PTI12-31-2026-000380B-0_1798817739755_Jdba_1798817757149_OE4L_72abc9ca-1f3d-468a-a445-52f35bdea346_2zPk.jpg",
+        "published": "Fri, 01 Jan 2027 21:42:17 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html"
     },
     {
         "category": "India",
-        "title": "Four killed, two injured as pickup truck collides with SUV in Rajasthan’s Jhunjhunu: Police",
-        "content": "Four people were killed and two injured after a pickup truck carrying four people collided with a Scorpio SUV on Bagad Road in Rajasthan’s Jhunjhunu.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Four-killed--two-injured-in-a-collision-between-a-_1798800746193_NakP.jpg",
-        "published": "Fri, 01 Jan 2027 16:21:33 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/four-killed-two-injured-as-pickup-truck-collides-with-suv-in-rajasthan-s-jhunjhunu-police-101798800693706.html"
+        "title": "Sikkim rolls out online permit system for tourists visiting protected areas; offline applications no longer accepted",
+        "content": "Permits were approved for 3,730 tourists, including 56 foreign visitors, on day one; 2,204 are bound for East Sikkim, 1,510 for North and 16 for Dzongu.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/pexels-photo-40975800_1798812709600_WfW3_1798812726468_e6gQ_7835f081-40cb-4ec7-9d3a-47a0d116f8ef_iJ1H.jpeg",
+        "published": "Fri, 01 Jan 2027 21:37:01 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/sikkim-rolls-out-online-permit-system-for-tourists-visiting-protected-areas-offline-applications-no-longer-accepted-101798812567500.html"
     },
     {
         "category": "India",
-        "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
-        "content": "“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027,\" Rahman said.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/india_bdesh_1798799324031_bdVR_1798799324155_lwxV_3a250a2a-29f0-4f8b-9de2-8f04fb1121d4_L4OU.png",
-        "published": "Fri, 01 Jan 2027 15:52:55 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html"
+        "title": "No deal with SP yet, Congress calls for screening panel meet tomorrow, may pick candidates for UP elections",
+        "content": "The Congress has scaled down its seat demand to 76 from the 181 it had initially sought.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/congress_1798818917403_YYqT_1798818917551_lvvD_432e965b-d962-4a5f-aebe-72d9125ec6ba_GyZg.jpg",
+        "published": "Fri, 01 Jan 2027 21:29:03 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/uttar-pradesh-elections-congress-samajwadi-party-candidates-list-seat-sharing-news-101798818536418.html"
     },
     {
         "category": "India",
-        "title": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash",
-        "content": "Police have arrested 10 people and are investigating an alleged  ₹92.54 crore theft from Bank of Maharashtra involving 1,113 transactions and mule accounts.",
-        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/PTI01-16-2025-000023B-0_1737015306746_1798804927378_5yAx_0ea70658-ef19-48bd-992d-67c537e4cfad_b3J0.jpg",
-        "published": "Fri, 01 Jan 2027 15:40:35 +0530",
-        "source_link": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash-101798798235573.html"
+        "title": "Traffic violations may raise car, bike insurance premiums under Centre’s new draft rules",
+        "content": "Centre proposes a 1-2% surcharge for vehicles with traffic offences and discounts of up to 2% for those with a clean driving record.",
+        "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Over-speeding--drunken-driving-and-other-traffic-v_1798817369151_avbz.jpg",
+        "published": "Fri, 01 Jan 2027 20:59:35 +0530",
+        "source_link": "https://www.hindustantimes.com/india-news/traffic-violations-may-raise-car-bike-insurance-premiums-under-centre-s-new-draft-rules-101798817376308.html"
+    },
+    {
+        "category": "Tech",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "content": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+        "source_link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+        "category": "Tech",
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "content": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 17:00:00 +0000",
+        "source_link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
     },
     {
         "category": "Tech",
@@ -657,19 +673,51 @@
     },
     {
         "category": "Tech",
-        "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 30 Dec 2026 15:27:00 +0000",
-        "source_link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "content": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2027-01-01T16:08:31-05:00",
+        "source_link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     },
     {
         "category": "Tech",
-        "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-        "content": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Wed, 30 Dec 2026 15:00:00 +0000",
-        "source_link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "content": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2027-01-01T13:03:32-05:00",
+        "source_link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+    },
+    {
+        "category": "Tech",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "content": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2027-01-01T11:56:47-05:00",
+        "source_link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+        "category": "Tech",
+        "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+        "content": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2027-01-01T09:00:00-05:00",
+        "source_link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+    },
+    {
+        "category": "Tech",
+        "title": "Meet the new tech laws of 2027",
+        "content": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2027-01-01T08:00:00-05:00",
+        "source_link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+        "category": "Tech",
+        "title": "What to expect at CES 2027",
+        "content": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope [&#8230;]",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "published": "2027-01-01T08:00:00-05:00",
+        "source_link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
     },
     {
         "category": "Tech",
@@ -704,52 +752,20 @@
         "source_link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
     },
     {
-        "category": "Tech",
-        "title": "The EPA won’t pull the plug on its online archive just yet",
-        "content": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-30T17:59:07-05:00",
-        "source_link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+        "category": "Business",
+        "title": "FMCG grows at its best in seven quarters",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Sat, 02 Jan 2027 00:17:22 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/fmcg-grows-at-its-best-in-seven-quarters-last-quarter-remains/articleshow/137232756.cms"
     },
     {
-        "category": "Tech",
-        "title": "Trump signs ban on prediction market gambling involving war and death",
-        "content": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-30T13:25:25-05:00",
-        "source_link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
-    },
-    {
-        "category": "Tech",
-        "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-        "content": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-30T10:23:46-05:00",
-        "source_link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
-    },
-    {
-        "category": "Tech",
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-30T09:28:47-05:00",
-        "source_link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-    },
-    {
-        "category": "Tech",
-        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-        "content": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-30T09:00:00-05:00",
-        "source_link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
-    },
-    {
-        "category": "Tech",
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "content": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "published": "2026-12-30T08:00:00-05:00",
-        "source_link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        "category": "Business",
+        "title": "Dunkin’ done in India as Jubilant shuts all its stores",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 16:53:47 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/food/dunkin-exits-india-after-jubilant-foodworks-shuts-all-its-stores/articleshow/137223050.cms"
     },
     {
         "category": "Business",
@@ -761,6 +777,62 @@
     },
     {
         "category": "Business",
+        "title": "‘Reject, condemn’: India hits back at Pak over B'desh",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 17:57:28 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/india/we-reject-refute-and-condemn-india-slams-pakistan-over-allegations-of-meddling-in-bangladesh-fuelling-instability/articleshow/137224390.cms"
+    },
+    {
+        "category": "Business",
+        "title": "BYD's global sales growth hits six-year low",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 23:50:14 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms"
+    },
+    {
+        "category": "Business",
+        "title": "India eyes $60 billion textile exports by FY28",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 23:26:53 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms"
+    },
+    {
+        "category": "Business",
+        "title": "Tata Steel flags iron ore supply challenge after 2030",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 21:43:15 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms"
+    },
+    {
+        "category": "Business",
+        "title": "India Inc strengthens in-house M&amp;A muscle",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 07:53:08 +0530",
+        "source_link": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/corporate-india-builds-in-house-muscle-to-handle-ma-deals-arcelormittal-adani-mahindra-ev-business-mergers-and-acquisitions/articleshow/137213344.cms"
+    },
+    {
+        "category": "Business",
+        "title": "India stood shy of 12% growth metric since covid",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 05:59:24 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms"
+    },
+    {
+        "category": "Business",
+        "title": "RBI leaves little room for Tata Sons listing delay",
+        "content": "",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
+        "published": "Fri, 01 Jan 2027 12:48:45 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-dilemma-rbi-governor-sanjay-malhotra-says-five-years-was-enough-leaves-little-room-for-delay/articleshow/137217615.cms"
+    },
+    {
+        "category": "Business",
         "title": "Coal India fires up supplies with record Dec run",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
@@ -769,83 +841,59 @@
     },
     {
         "category": "Business",
-        "title": "Tata Motors PV sales jump 34% in 2026",
+        "title": "RBI backs banks' resilience amid rising cyber threats",
         "content": "",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 17:01:06 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-pv-sales-jump-34-in-2026-to-nearly-7-84-lakh-units-december-volumes-rise-20/articleshow/137223232.cms"
+        "published": "Fri, 01 Jan 2027 17:44:57 +0530",
+        "source_link": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms"
     },
     {
-        "category": "Business",
-        "title": "Jewellers look beyond gold amid high price volatility",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 06:55:16 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/volatile-gold-prices-dampen-2027-outlook-for-jewellers/articleshow/137213599.cms"
+        "category": "Sports",
+        "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+        "content": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/412800/412865.jpg",
+        "published": "Fri, 01 Jan 2027 18:18:59 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS"
     },
     {
-        "category": "Business",
-        "title": "Sunil Kumar Singh takes charge as CBDT chair",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 16:48:36 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/banking/finance/sunil-kumar-singh-takes-charge-as-cbdt-chairman-succeeds-agrawal/articleshow/137222941.cms"
+        "category": "Sports",
+        "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
+        "content": "\"If somebody gets attacked with the short ball, a perception starts to build, but that's not always the truth and in Shreyas' case it's not\"",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/424900/424938.jpg",
+        "published": "Fri, 01 Jan 2027 16:33:13 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS"
     },
     {
-        "category": "Business",
-        "title": "Binance suspends Relay cross-chain bridge services",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 16:38:36 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/international/business/binance-suspends-relay-cross-chain-bridge-services-across-networks-after-security-incident/articleshow/137222508.cms"
+        "category": "Sports",
+        "title": "Atkinson ready to shoulder load as England approach series summit",
+        "content": "Tourists hoping to shake off Centurion batting malfunction in the shadow of Table Mountain",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427322.jpg",
+        "published": "Fri, 01 Jan 2027 16:30:25 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1570035.html?ex_cid=OTC-RSS"
     },
     {
-        "category": "Business",
-        "title": "Bangladesh resumes Benapole train services",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 16:09:19 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/india/bangladesh-resumes-benapole-train-services-after-six-day-suspension/articleshow/137221984.cms"
+        "category": "Sports",
+        "title": "South Africa aiming to peak at right time again in Test summer finale",
+        "content": "Settled hosts pondering spin options for \"iconic\" series decider at Newlands",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427563.jpg",
+        "published": "Fri, 01 Jan 2027 15:33:14 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS"
     },
     {
-        "category": "Business",
-        "title": "Bank of Maharashtra fraud: Cops find China link",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 15:51:39 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms"
+        "category": "Sports",
+        "title": "Ayub registers highest Pakistan List A score with 264*",
+        "content": "He made the joint-third highest individual score in 50-overs cricket to seal a 335-run win for Hyderabad Kingsmen Academy",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/412700/412765.jpg",
+        "published": "Fri, 01 Jan 2027 14:02:49 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1570030.html?ex_cid=OTC-RSS"
     },
     {
-        "category": "Business",
-        "title": "India to get its own mobile brand in 2027: Vaishnaw",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 15:46:02 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-ashwini-vaishnaw/articleshow/137221287.cms"
-    },
-    {
-        "category": "Business",
-        "title": "Man orders Rs 1.02l 24-karat gold coin on New Year",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 15:00:38 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms"
-    },
-    {
-        "category": "Business",
-        "title": "India's tax office is swamped with a new question",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 06:50:52 +0530",
-        "source_link": "https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms"
-    },
-    {
-        "category": "Business",
-        "title": "Deals &amp; bills drive Rs 32.4 lakh cr e-trade in Dec",
-        "content": "",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1280&q=90",
-        "published": "Fri, 01 Jan 2027 11:31:59 +0530",
-        "source_link": "https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms"
+        "category": "Sports",
+        "title": "Ashley de Silva steps down as SLC CEO after 14 years",
+        "content": "Chinthaka Edirimanne has been named acting CEO amid sweeping governance reforms",
+        "image": "http://p.imgci.com/db/PICTURES/CMS/330900/330912.jpg",
+        "published": "Fri, 01 Jan 2027 12:38:13 GMT",
+        "source_link": "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS"
     },
     {
         "category": "Sports",
@@ -894,53 +942,5 @@
         "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427532.jpg",
         "published": "Thu, 31 Dec 2026 12:30:54 GMT",
         "source_link": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Sir Kane Williamson: Former NZ captain set to receive knighthood",
-        "content": "He becomes the second New Zealand cricketer to receive a knighthood, after Richard Hadlee",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/417700/417722.jpg",
-        "published": "Thu, 31 Dec 2026 03:46:33 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Nathan Smith's landmark year capped with 'quickest spell I've bowled in my life'",
-        "content": "The allrounder has finished 2026 as the leading Test wicket-taker in the world and, despite his workload, has shown no signs of slowing down",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427491.jpg",
-        "published": "Thu, 31 Dec 2026 03:19:51 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1568988.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Allan Border Medal on fifth day of Sydney Test as CA make award voting changes",
-        "content": "From 2027, awards will move to calendar-year voting and be made public in real time",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/420800/420827.jpg",
-        "published": "Thu, 31 Dec 2026 02:42:39 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1569768.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Lyon 'in the plans' for India tour as Australia juggle spin options",
-        "content": "Head coach Andrew McDonald also said Todd Murphy's impressive showing at the MCG has added another dimension to Australia's spin selection debate",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/425700/425799.jpg",
-        "published": "Thu, 31 Dec 2026 01:07:55 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1568876.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Hyderabad Kingsmen set to drop Jason Gillespie as head coach",
-        "content": "New Zealand's Martin Guptill is understood to be the frontrunner for the position",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/385200/385241.jpg",
-        "published": "Fri, 01 Jan 2027 09:33:41 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1568881.html?ex_cid=OTC-RSS"
-    },
-    {
-        "category": "Sports",
-        "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
-        "content": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
-        "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427526.jpg",
-        "published": "Thu, 31 Dec 2026 08:55:13 GMT",
-        "source_link": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS"
     }
 ]
